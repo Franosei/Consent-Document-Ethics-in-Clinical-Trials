@@ -1,0 +1,871 @@
+2025-12-05 12:32:00,925 [INFO] Extracting text from icf_2\completed\NCT05121675.pdf
+2025-12-05 12:32:05,129 [INFO] (28/322) Computing LCS for NCT05123027
+2025-12-05 12:32:05,130 [INFO] Extracting text from icf_2\completed\NCT05123027.pdf
+2025-12-05 12:32:11,706 [INFO] (29/322) Computing LCS for NCT05142306
+2025-12-05 12:32:11,707 [INFO] Extracting text from icf_2\completed\NCT05142306.pdf
+2025-12-05 12:32:18,631 [INFO] Truncating sentences for semantic coherence from 423 to 300
+2025-12-05 12:32:21,175 [INFO] (30/322) Computing LCS for NCT05145257
+2025-12-05 12:32:21,175 [INFO] Extracting text from icf_2\completed\NCT05145257.pdf
+2025-12-05 12:32:23,138 [INFO] (31/322) Computing LCS for NCT05150990
+2025-12-05 12:32:23,139 [INFO] Extracting text from icf_2\completed\NCT05150990.pdf
+2025-12-05 12:32:25,092 [INFO] (32/322) Computing LCS for NCT05160363
+2025-12-05 12:32:25,094 [INFO] Extracting text from icf_2\completed\NCT05160363.pdf
+2025-12-05 12:32:35,224 [INFO] Truncating sentences for semantic coherence from 614 to 300
+2025-12-05 12:32:39,987 [INFO] (33/322) Computing LCS for NCT05168657
+2025-12-05 12:32:39,989 [INFO] Extracting text from icf_2\completed\NCT05168657.pdf
+2025-12-05 12:32:44,269 [INFO] Truncating sentences for semantic coherence from 725 to 300
+2025-12-05 12:32:46,471 [INFO] (34/322) Computing LCS for NCT05172544
+2025-12-05 12:32:46,472 [INFO] Extracting text from icf_2\completed\NCT05172544.pdf
+2025-12-05 12:32:46,491 [WARNING] pdfplumber failed for icf_2\completed\NCT05172544.pdf: not enough values to unpack (expected 2, got 0)
+2025-12-05 12:32:50,650 [INFO] (35/322) Computing LCS for NCT05198518
+2025-12-05 12:32:50,651 [INFO] Extracting text from icf_2\completed\NCT05198518.pdf
+2025-12-05 12:32:57,297 [INFO] (36/322) Computing LCS for NCT05200858
+2025-12-05 12:32:57,300 [INFO] Extracting text from icf_2\completed\NCT05200858.pdf
+2025-12-05 12:33:00,911 [INFO] (37/322) Computing LCS for NCT05205941
+2025-12-05 12:33:00,912 [INFO] Extracting text from icf_2\completed\NCT05205941.pdf
+2025-12-05 12:33:06,664 [WARNING] Cannot set gray non-stroke color because /'Pattern1' is an invalid float value
+2025-12-05 12:33:06,665 [WARNING] Cannot set gray non-stroke color because /'Pattern2' is an invalid float value
+2025-12-05 12:33:06,676 [WARNING] Cannot set gray non-stroke color because /'Pattern3' is an invalid float value
+2025-12-05 12:33:06,677 [WARNING] Cannot set gray non-stroke color because /'Pattern4' is an invalid float value
+2025-12-05 12:33:06,750 [WARNING] Cannot set gray non-stroke color because /'Pattern1' is an invalid float value
+2025-12-05 12:33:06,750 [WARNING] Cannot set gray non-stroke color because /'Pattern2' is an invalid float value
+2025-12-05 12:33:06,765 [WARNING] Cannot set gray non-stroke color because /'Pattern3' is an invalid float value
+2025-12-05 12:33:06,766 [WARNING] Cannot set gray non-stroke color because /'Pattern4' is an invalid float value
+2025-12-05 12:33:06,880 [INFO] Truncating sentences for semantic coherence from 646 to 300
+2025-12-05 12:33:09,641 [INFO] (38/322) Computing LCS for NCT05247866
+2025-12-05 12:33:09,641 [INFO] Extracting text from icf_2\completed\NCT05247866.pdf
+2025-12-05 12:33:12,617 [INFO] Truncating sentences for semantic coherence from 369 to 300
+2025-12-05 12:33:15,987 [INFO] (39/322) Computing LCS for NCT05252858
+2025-12-05 12:33:15,989 [INFO] Extracting text from icf_2\completed\NCT05252858.pdf
+2025-12-05 12:33:21,512 [INFO] (40/322) Computing LCS for NCT05274321
+2025-12-05 12:33:21,513 [INFO] Extracting text from icf_2\completed\NCT05274321.pdf
+2025-12-05 12:33:25,532 [INFO] (41/322) Computing LCS for NCT05276804
+2025-12-05 12:33:25,533 [INFO] Extracting text from icf_2\completed\NCT05276804.pdf
+2025-12-05 12:33:28,097 [INFO] (42/322) Computing LCS for NCT05293717
+2025-12-05 12:33:28,097 [INFO] Extracting text from icf_2\completed\NCT05293717.pdf
+2025-12-05 12:33:32,809 [INFO] (43/322) Computing LCS for NCT05318287
+2025-12-05 12:33:32,811 [INFO] Extracting text from icf_2\completed\NCT05318287.pdf
+2025-12-05 12:33:34,470 [INFO] (44/322) Computing LCS for NCT05323994
+2025-12-05 12:33:34,471 [INFO] Extracting text from icf_2\completed\NCT05323994.pdf
+2025-12-05 12:33:36,302 [INFO] (45/322) Computing LCS for NCT05332340
+2025-12-05 12:33:36,303 [INFO] Extracting text from icf_2\completed\NCT05332340.pdf
+2025-12-05 12:33:42,138 [INFO] (46/322) Computing LCS for NCT05358353
+2025-12-05 12:33:42,139 [INFO] Extracting text from icf_2\completed\NCT05358353.pdf
+2025-12-05 12:33:50,002 [INFO] (47/322) Computing LCS for NCT05394844
+2025-12-05 12:33:50,003 [INFO] Extracting text from icf_2\completed\NCT05394844.pdf
+2025-12-05 12:33:53,869 [INFO] (48/322) Computing LCS for NCT05399771
+2025-12-05 12:33:53,871 [INFO] Extracting text from icf_2\completed\NCT05399771.pdf
+2025-12-05 12:33:56,719 [INFO] (49/322) Computing LCS for NCT05408663
+2025-12-05 12:33:56,721 [INFO] Extracting text from icf_2\completed\NCT05408663.pdf
+2025-12-05 12:34:02,104 [INFO] (50/322) Computing LCS for NCT05418296
+2025-12-05 12:34:02,107 [INFO] Extracting text from icf_2\completed\NCT05418296.pdf
+2025-12-05 12:34:07,548 [INFO] Truncating sentences for semantic coherence from 389 to 300
+2025-12-05 12:34:10,687 [INFO] (51/322) Computing LCS for NCT05420012
+2025-12-05 12:34:10,688 [INFO] Extracting text from icf_2\completed\NCT05420012.pdf
+2025-12-05 12:34:14,957 [INFO] (52/322) Computing LCS for NCT05421754
+2025-12-05 12:34:14,958 [INFO] Extracting text from icf_2\completed\NCT05421754.pdf
+2025-12-05 12:34:18,304 [INFO] (53/322) Computing LCS for NCT05422339
+2025-12-05 12:34:18,305 [INFO] Extracting text from icf_2\completed\NCT05422339.pdf
+2025-12-05 12:34:22,826 [INFO] (54/322) Computing LCS for NCT05425927
+2025-12-05 12:34:22,827 [INFO] Extracting text from icf_2\completed\NCT05425927.pdf
+2025-12-05 12:34:35,492 [INFO] Truncating sentences for semantic coherence from 1021 to 300
+2025-12-05 12:34:41,146 [INFO] (55/322) Computing LCS for NCT05436067
+2025-12-05 12:34:41,147 [INFO] Extracting text from icf_2\completed\NCT05436067.pdf
+2025-12-05 12:34:45,509 [INFO] (56/322) Computing LCS for NCT05442853
+2025-12-05 12:34:45,510 [INFO] Extracting text from icf_2\completed\NCT05442853.pdf
+2025-12-05 12:34:51,460 [INFO] (57/322) Computing LCS for NCT05454813
+2025-12-05 12:34:51,462 [INFO] Extracting text from icf_2\completed\NCT05454813.pdf
+2025-12-05 12:34:55,524 [INFO] (58/322) Computing LCS for NCT05467007
+2025-12-05 12:34:55,525 [INFO] Extracting text from icf_2\completed\NCT05467007.pdf
+2025-12-05 12:34:58,908 [INFO] (59/322) Computing LCS for NCT05478135
+2025-12-05 12:34:58,910 [INFO] Extracting text from icf_2\completed\NCT05478135.pdf
+2025-12-05 12:34:59,592 [INFO] (60/322) Computing LCS for NCT05486091
+2025-12-05 12:34:59,593 [INFO] Extracting text from icf_2\completed\NCT05486091.pdf
+2025-12-05 12:35:02,854 [INFO] (61/322) Computing LCS for NCT05506956
+2025-12-05 12:35:02,854 [INFO] Extracting text from icf_2\completed\NCT05506956.pdf
+2025-12-05 12:35:14,609 [INFO] (62/322) Computing LCS for NCT05515562
+2025-12-05 12:35:14,612 [INFO] Extracting text from icf_2\completed\NCT05515562.pdf
+2025-12-05 12:35:20,101 [INFO] (63/322) Computing LCS for NCT05522153
+2025-12-05 12:35:20,102 [INFO] Extracting text from icf_2\completed\NCT05522153.pdf
+2025-12-05 12:35:20,165 [INFO] No text extracted from icf_2\completed\NCT05522153.pdf; attempting OCR
+2025-12-05 12:35:20,167 [WARNING] OCR extraction failed for icf_2\completed\NCT05522153.pdf: Unable to get page count. Is poppler installed and in PATH?
+2025-12-05 12:35:20,167 [WARNING] Failed to extract any text from icf_2\completed\NCT05522153.pdf
+2025-12-05 12:35:20,168 [INFO] (64/322) Computing LCS for NCT05549726
+2025-12-05 12:35:20,168 [INFO] Extracting text from icf_2\completed\NCT05549726.pdf
+2025-12-05 12:35:27,828 [INFO] (65/322) Computing LCS for NCT05552027
+2025-12-05 12:35:27,830 [INFO] Extracting text from icf_2\completed\NCT05552027.pdf
+2025-12-05 12:35:29,388 [INFO] (66/322) Computing LCS for NCT05569850
+2025-12-05 12:35:29,389 [INFO] Extracting text from icf_2\completed\NCT05569850.pdf
+2025-12-05 12:35:33,402 [INFO] (67/322) Computing LCS for NCT05573672
+2025-12-05 12:35:33,403 [INFO] Extracting text from icf_2\completed\NCT05573672.pdf
+2025-12-05 12:35:38,608 [INFO] (68/322) Computing LCS for NCT05584176
+2025-12-05 12:35:38,609 [INFO] Extracting text from icf_2\completed\NCT05584176.pdf
+2025-12-05 12:35:45,764 [INFO] (69/322) Computing LCS for NCT05584189
+2025-12-05 12:35:45,769 [INFO] Extracting text from icf_2\completed\NCT05584189.pdf
+2025-12-05 12:35:52,432 [INFO] (70/322) Computing LCS for NCT05592223
+2025-12-05 12:35:52,433 [INFO] Extracting text from icf_2\completed\NCT05592223.pdf
+2025-12-05 12:35:54,756 [INFO] Truncating sentences for semantic coherence from 309 to 300
+2025-12-05 12:35:58,207 [INFO] (71/322) Computing LCS for NCT05604794
+2025-12-05 12:35:58,208 [INFO] Extracting text from icf_2\completed\NCT05604794.pdf
+2025-12-05 12:36:04,061 [INFO] Truncating sentences for semantic coherence from 372 to 300
+2025-12-05 12:36:07,541 [INFO] (72/322) Computing LCS for NCT05612217
+2025-12-05 12:36:07,542 [INFO] Extracting text from icf_2\completed\NCT05612217.pdf
+2025-12-05 12:36:10,479 [INFO] (73/322) Computing LCS for NCT05613257
+2025-12-05 12:36:10,480 [INFO] Extracting text from icf_2\completed\NCT05613257.pdf
+2025-12-05 12:36:14,064 [INFO] (74/322) Computing LCS for NCT05614011
+2025-12-05 12:36:14,064 [INFO] Extracting text from icf_2\completed\NCT05614011.pdf
+2025-12-05 12:36:14,114 [INFO] No text extracted from icf_2\completed\NCT05614011.pdf; attempting OCR
+2025-12-05 12:36:14,116 [WARNING] OCR extraction failed for icf_2\completed\NCT05614011.pdf: Unable to get page count. Is poppler installed and in PATH?
+2025-12-05 12:36:14,116 [WARNING] Failed to extract any text from icf_2\completed\NCT05614011.pdf
+2025-12-05 12:36:14,118 [INFO] (75/322) Computing LCS for NCT05646251
+2025-12-05 12:36:14,119 [INFO] Extracting text from icf_2\completed\NCT05646251.pdf
+2025-12-05 12:36:16,243 [INFO] (76/322) Computing LCS for NCT05655377
+2025-12-05 12:36:16,245 [INFO] Extracting text from icf_2\completed\NCT05655377.pdf
+2025-12-05 12:36:19,677 [INFO] (77/322) Computing LCS for NCT05673876
+2025-12-05 12:36:19,679 [INFO] Extracting text from icf_2\completed\NCT05673876.pdf
+2025-12-05 12:36:27,514 [INFO] (78/322) Computing LCS for NCT05709860
+2025-12-05 12:36:27,515 [INFO] Extracting text from icf_2\completed\NCT05709860.pdf
+2025-12-05 12:36:32,301 [INFO] (79/322) Computing LCS for NCT05723822
+2025-12-05 12:36:32,302 [INFO] Extracting text from icf_2\completed\NCT05723822.pdf
+2025-12-05 12:36:36,742 [INFO] (80/322) Computing LCS for NCT05756348
+2025-12-05 12:36:36,744 [INFO] Extracting text from icf_2\completed\NCT05756348.pdf
+2025-12-05 12:36:40,064 [INFO] (81/322) Computing LCS for NCT05763147
+2025-12-05 12:36:40,066 [INFO] Extracting text from icf_2\completed\NCT05763147.pdf
+2025-12-05 12:36:44,412 [INFO] (82/322) Computing LCS for NCT05764785
+2025-12-05 12:36:44,414 [INFO] Extracting text from icf_2\completed\NCT05764785.pdf
+2025-12-05 12:36:49,481 [INFO] (83/322) Computing LCS for NCT05780047
+2025-12-05 12:36:49,482 [INFO] Extracting text from icf_2\completed\NCT05780047.pdf
+2025-12-05 12:36:54,538 [INFO] (84/322) Computing LCS for NCT05780268
+2025-12-05 12:36:54,538 [INFO] Extracting text from icf_2\completed\NCT05780268.pdf
+2025-12-05 12:37:00,699 [INFO] (85/322) Computing LCS for NCT05780281
+2025-12-05 12:37:00,700 [INFO] Extracting text from icf_2\completed\NCT05780281.pdf
+2025-12-05 12:37:00,773 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:37:00,776 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:37:00,779 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:37:00,886 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:37:00,890 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:37:00,892 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:37:02,993 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:37:03,000 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:37:03,238 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:37:03,240 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:37:03,244 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:37:03,248 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:37:07,073 [INFO] (86/322) Computing LCS for NCT05780424
+2025-12-05 12:37:07,075 [INFO] Extracting text from icf_2\completed\NCT05780424.pdf
+2025-12-05 12:37:07,156 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:37:07,159 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:37:07,162 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:37:07,165 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:37:07,167 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:37:07,170 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:37:09,166 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:37:09,170 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:37:09,471 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:37:09,474 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:37:09,477 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:37:09,610 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:37:12,410 [INFO] (87/322) Computing LCS for NCT05780437
+2025-12-05 12:37:12,412 [INFO] Extracting text from icf_2\completed\NCT05780437.pdf
+2025-12-05 12:37:12,461 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:37:12,464 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:37:12,466 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:37:12,468 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:37:12,469 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:37:12,471 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:37:13,830 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:37:13,834 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:37:13,971 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:37:13,973 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:37:13,975 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:37:14,103 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:37:17,015 [INFO] (88/322) Computing LCS for NCT05780463
+2025-12-05 12:37:17,016 [INFO] Extracting text from icf_2\completed\NCT05780463.pdf
+2025-12-05 12:37:17,095 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:37:17,101 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:37:17,104 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:37:17,106 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:37:17,108 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:37:17,111 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:37:18,011 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:37:19,150 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:37:19,335 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:37:19,338 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:37:19,341 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:37:19,511 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:37:24,310 [INFO] (89/322) Computing LCS for NCT05787860
+2025-12-05 12:37:24,315 [INFO] Extracting text from icf_2\completed\NCT05787860.pdf
+2025-12-05 12:37:29,511 [INFO] Truncating sentences for semantic coherence from 320 to 300
+2025-12-05 12:37:33,347 [INFO] (90/322) Computing LCS for NCT05789875
+2025-12-05 12:37:33,350 [INFO] Extracting text from icf_2\completed\NCT05789875.pdf
+2025-12-05 12:37:34,944 [INFO] (91/322) Computing LCS for NCT05797155
+2025-12-05 12:37:34,945 [INFO] Extracting text from icf_2\completed\NCT05797155.pdf
+2025-12-05 12:37:36,440 [INFO] (92/322) Computing LCS for NCT05906368
+2025-12-05 12:37:36,442 [INFO] Extracting text from icf_2\completed\NCT05906368.pdf
+2025-12-05 12:37:40,061 [INFO] (93/322) Computing LCS for NCT05908344
+2025-12-05 12:37:40,062 [INFO] Extracting text from icf_2\completed\NCT05908344.pdf
+2025-12-05 12:37:48,035 [INFO] (94/322) Computing LCS for NCT05908526
+2025-12-05 12:37:48,036 [INFO] Extracting text from icf_2\completed\NCT05908526.pdf
+2025-12-05 12:37:52,738 [INFO] (95/322) Computing LCS for NCT06023082
+2025-12-05 12:37:52,740 [INFO] Extracting text from icf_2\completed\NCT06023082.pdf
+2025-12-05 12:37:56,532 [INFO] (96/322) Computing LCS for NCT06027619
+2025-12-05 12:37:56,534 [INFO] Extracting text from icf_2\completed\NCT06027619.pdf
+2025-12-05 12:37:59,090 [INFO] (97/322) Computing LCS for NCT06072170
+2025-12-05 12:37:59,091 [INFO] Extracting text from icf_2\completed\NCT06072170.pdf
+2025-12-05 12:38:02,919 [INFO] Truncating sentences for semantic coherence from 401 to 300
+2025-12-05 12:38:06,464 [INFO] (98/322) Computing LCS for NCT06083506
+2025-12-05 12:38:06,467 [INFO] Extracting text from icf_2\completed\NCT06083506.pdf
+2025-12-05 12:38:10,629 [INFO] (99/322) Computing LCS for NCT06098729
+2025-12-05 12:38:10,631 [INFO] Extracting text from icf_2\completed\NCT06098729.pdf
+2025-12-05 12:38:16,258 [INFO] (100/322) Computing LCS for NCT06128954
+2025-12-05 12:38:16,258 [INFO] Extracting text from icf_2\completed\NCT06128954.pdf
+2025-12-05 12:38:22,179 [INFO] Truncating sentences for semantic coherence from 379 to 300
+2025-12-05 12:38:25,137 [INFO] (101/322) Computing LCS for NCT06142578
+2025-12-05 12:38:25,138 [INFO] Extracting text from icf_2\completed\NCT06142578.pdf
+2025-12-05 12:38:32,976 [INFO] (102/322) Computing LCS for NCT06142643
+2025-12-05 12:38:32,978 [INFO] Extracting text from icf_2\completed\NCT06142643.pdf
+2025-12-05 12:38:49,026 [INFO] (103/322) Computing LCS for NCT06191393
+2025-12-05 12:38:49,027 [INFO] Extracting text from icf_2\completed\NCT06191393.pdf
+2025-12-05 12:38:55,766 [INFO] (104/322) Computing LCS for NCT06281171
+2025-12-05 12:38:55,766 [INFO] Extracting text from icf_2\completed\NCT06281171.pdf
+2025-12-05 12:38:57,469 [INFO] (105/322) Computing LCS for NCT06316973
+2025-12-05 12:38:57,471 [INFO] Extracting text from icf_2\completed\NCT06316973.pdf
+2025-12-05 12:39:02,697 [INFO] Truncating sentences for semantic coherence from 474 to 300
+2025-12-05 12:39:06,246 [INFO] (106/322) Computing LCS for NCT06359080
+2025-12-05 12:39:06,247 [INFO] Extracting text from icf_2\completed\NCT06359080.pdf
+2025-12-05 12:39:09,776 [INFO] (107/322) Computing LCS for NCT06366087
+2025-12-05 12:39:09,778 [INFO] Extracting text from icf_2\completed\NCT06366087.pdf
+2025-12-05 12:39:14,970 [INFO] Truncating sentences for semantic coherence from 398 to 300
+2025-12-05 12:39:17,639 [INFO] (108/322) Computing LCS for NCT06377358
+2025-12-05 12:39:17,642 [INFO] Extracting text from icf_2\completed\NCT06377358.pdf
+2025-12-05 12:39:20,647 [INFO] (109/322) Computing LCS for NCT06393088
+2025-12-05 12:39:20,648 [INFO] Extracting text from icf_2\completed\NCT06393088.pdf
+2025-12-05 12:39:23,581 [INFO] (110/322) Computing LCS for NCT06400979
+2025-12-05 12:39:23,583 [INFO] Extracting text from icf_2\completed\NCT06400979.pdf
+2025-12-05 12:39:27,352 [INFO] (111/322) Computing LCS for NCT06633965
+2025-12-05 12:39:27,357 [INFO] Extracting text from icf_2\completed\NCT06633965.pdf
+2025-12-05 12:39:34,095 [INFO] Truncating sentences for semantic coherence from 427 to 300
+2025-12-05 12:39:37,265 [INFO] (112/322) Computing LCS for NCT06665919
+2025-12-05 12:39:37,268 [INFO] Extracting text from icf_2\completed\NCT06665919.pdf
+2025-12-05 12:39:41,685 [INFO] (113/322) Computing LCS for NCT06704178
+2025-12-05 12:39:41,692 [INFO] Extracting text from icf_2\completed\NCT06704178.pdf
+2025-12-05 12:39:46,364 [INFO] (114/322) Computing LCS for NCT06729593
+2025-12-05 12:39:46,364 [INFO] Extracting text from icf_2\completed\NCT06729593.pdf
+2025-12-05 12:39:46,464 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:39:46,467 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:39:46,470 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:39:46,813 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:39:47,828 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:39:48,517 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:39:51,449 [INFO] Truncating sentences for semantic coherence from 341 to 300
+2025-12-05 12:39:56,354 [INFO] (115/322) Computing LCS for NCT06729606
+2025-12-05 12:39:56,355 [INFO] Extracting text from icf_2\completed\NCT06729606.pdf
+2025-12-05 12:39:56,429 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:39:56,433 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:39:56,435 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:39:56,802 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:39:57,218 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:39:57,603 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:39:59,310 [INFO] Truncating sentences for semantic coherence from 341 to 300
+2025-12-05 12:40:02,086 [INFO] (116/322) Computing LCS for NCT06988800
+2025-12-05 12:40:02,088 [INFO] Extracting text from icf_2\completed\NCT06988800.pdf
+2025-12-05 12:40:03,022 [INFO] (117/322) Computing LCS for NCT07025837
+2025-12-05 12:40:03,025 [INFO] Extracting text from icf_2\completed\NCT07025837.pdf
+2025-12-05 12:40:05,490 [INFO] (118/322) Computing LCS for NCT07072962
+2025-12-05 12:40:05,492 [INFO] Extracting text from icf_2\completed\NCT07072962.pdf
+2025-12-05 12:40:09,322 [INFO] (119/322) Computing LCS for NCT07145541
+2025-12-05 12:40:09,330 [INFO] Extracting text from icf_2\completed\NCT07145541.pdf
+2025-12-05 12:40:14,099 [INFO] (120/322) Computing LCS for NCT07182617
+2025-12-05 12:40:14,100 [INFO] Extracting text from icf_2\completed\NCT07182617.pdf
+2025-12-05 12:40:19,663 [INFO] (121/322) Computing LCS for NCT00323063
+2025-12-05 12:40:19,664 [INFO] Extracting text from icf_2\terminated\NCT00323063.pdf
+2025-12-05 12:40:26,921 [INFO] (122/322) Computing LCS for NCT00966979
+2025-12-05 12:40:26,923 [INFO] Extracting text from icf_2\terminated\NCT00966979.pdf
+2025-12-05 12:40:50,983 [INFO] No text extracted from icf_2\terminated\NCT00966979.pdf; attempting OCR
+2025-12-05 12:40:50,985 [WARNING] OCR extraction failed for icf_2\terminated\NCT00966979.pdf: Unable to get page count. Is poppler installed and in PATH?
+2025-12-05 12:40:50,985 [WARNING] Failed to extract any text from icf_2\terminated\NCT00966979.pdf
+2025-12-05 12:40:50,985 [INFO] (123/322) Computing LCS for NCT01258933
+2025-12-05 12:40:50,985 [INFO] Extracting text from icf_2\terminated\NCT01258933.pdf
+2025-12-05 12:40:53,703 [INFO] (124/322) Computing LCS for NCT01567722
+2025-12-05 12:40:53,704 [INFO] Extracting text from icf_2\terminated\NCT01567722.pdf
+2025-12-05 12:40:56,885 [INFO] (125/322) Computing LCS for NCT01757067
+2025-12-05 12:40:56,888 [INFO] Extracting text from icf_2\terminated\NCT01757067.pdf
+2025-12-05 12:40:56,927 [INFO] No text extracted from icf_2\terminated\NCT01757067.pdf; attempting OCR
+2025-12-05 12:40:56,929 [WARNING] OCR extraction failed for icf_2\terminated\NCT01757067.pdf: Unable to get page count. Is poppler installed and in PATH?
+2025-12-05 12:40:56,929 [WARNING] Failed to extract any text from icf_2\terminated\NCT01757067.pdf
+2025-12-05 12:40:56,929 [INFO] (126/322) Computing LCS for NCT01790594
+2025-12-05 12:40:56,930 [INFO] Extracting text from icf_2\terminated\NCT01790594.pdf
+2025-12-05 12:40:59,211 [INFO] (127/322) Computing LCS for NCT01958593
+2025-12-05 12:40:59,212 [INFO] Extracting text from icf_2\terminated\NCT01958593.pdf
+2025-12-05 12:41:03,753 [INFO] Truncating sentences for semantic coherence from 375 to 300
+2025-12-05 12:41:08,299 [INFO] (128/322) Computing LCS for NCT02089230
+2025-12-05 12:41:08,300 [INFO] Extracting text from icf_2\terminated\NCT02089230.pdf
+2025-12-05 12:41:47,462 [INFO] No text extracted from icf_2\terminated\NCT02089230.pdf; attempting OCR
+2025-12-05 12:41:47,464 [WARNING] OCR extraction failed for icf_2\terminated\NCT02089230.pdf: Unable to get page count. Is poppler installed and in PATH?
+2025-12-05 12:41:47,464 [WARNING] Failed to extract any text from icf_2\terminated\NCT02089230.pdf
+2025-12-05 12:41:47,464 [INFO] (129/322) Computing LCS for NCT02137837
+2025-12-05 12:41:47,465 [INFO] Extracting text from icf_2\terminated\NCT02137837.pdf
+2025-12-05 12:43:08,680 [INFO] No text extracted from icf_2\terminated\NCT02137837.pdf; attempting OCR
+2025-12-05 12:43:08,682 [WARNING] OCR extraction failed for icf_2\terminated\NCT02137837.pdf: Unable to get page count. Is poppler installed and in PATH?
+2025-12-05 12:43:08,682 [WARNING] Failed to extract any text from icf_2\terminated\NCT02137837.pdf
+2025-12-05 12:43:08,682 [INFO] (130/322) Computing LCS for NCT02224599
+2025-12-05 12:43:08,682 [INFO] Extracting text from icf_2\terminated\NCT02224599.pdf
+2025-12-05 12:43:12,935 [INFO] (131/322) Computing LCS for NCT02269670
+2025-12-05 12:43:12,938 [INFO] Extracting text from icf_2\terminated\NCT02269670.pdf
+2025-12-05 12:43:18,468 [INFO] (132/322) Computing LCS for NCT02343549
+2025-12-05 12:43:18,471 [INFO] Extracting text from icf_2\terminated\NCT02343549.pdf
+2025-12-05 12:43:18,569 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:43:18,573 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:43:18,576 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:43:18,579 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:43:26,694 [INFO] (133/322) Computing LCS for NCT02475369
+2025-12-05 12:43:26,695 [INFO] Extracting text from icf_2\terminated\NCT02475369.pdf
+2025-12-05 12:43:34,470 [INFO] (134/322) Computing LCS for NCT02521051
+2025-12-05 12:43:34,472 [INFO] Extracting text from icf_2\terminated\NCT02521051.pdf
+2025-12-05 12:43:38,295 [INFO] (135/322) Computing LCS for NCT02590588
+2025-12-05 12:43:38,298 [INFO] Extracting text from icf_2\terminated\NCT02590588.pdf
+2025-12-05 12:43:41,968 [INFO] (136/322) Computing LCS for NCT02605616
+2025-12-05 12:43:41,971 [INFO] Extracting text from icf_2\terminated\NCT02605616.pdf
+2025-12-05 12:43:49,368 [INFO] (137/322) Computing LCS for NCT02612194
+2025-12-05 12:43:49,371 [INFO] Extracting text from icf_2\terminated\NCT02612194.pdf
+2025-12-05 12:43:56,365 [INFO] (138/322) Computing LCS for NCT02650284
+2025-12-05 12:43:56,366 [INFO] Extracting text from icf_2\terminated\NCT02650284.pdf
+2025-12-05 12:44:00,039 [INFO] (139/322) Computing LCS for NCT02661646
+2025-12-05 12:44:00,042 [INFO] Extracting text from icf_2\terminated\NCT02661646.pdf
+2025-12-05 12:44:04,504 [INFO] (140/322) Computing LCS for NCT02694393
+2025-12-05 12:44:04,506 [INFO] Extracting text from icf_2\terminated\NCT02694393.pdf
+2025-12-05 12:44:12,420 [INFO] (141/322) Computing LCS for NCT02706353
+2025-12-05 12:44:12,427 [INFO] Extracting text from icf_2\terminated\NCT02706353.pdf
+2025-12-05 12:44:18,937 [INFO] Truncating sentences for semantic coherence from 310 to 300
+2025-12-05 12:44:24,064 [INFO] (142/322) Computing LCS for NCT02706626
+2025-12-05 12:44:24,065 [INFO] Extracting text from icf_2\terminated\NCT02706626.pdf
+2025-12-05 12:44:28,377 [INFO] Truncating sentences for semantic coherence from 314 to 300
+2025-12-05 12:44:31,501 [INFO] (143/322) Computing LCS for NCT02720211
+2025-12-05 12:44:31,503 [INFO] Extracting text from icf_2\terminated\NCT02720211.pdf
+2025-12-05 12:44:33,317 [INFO] (144/322) Computing LCS for NCT02721979
+2025-12-05 12:44:33,319 [INFO] Extracting text from icf_2\terminated\NCT02721979.pdf
+2025-12-05 12:44:35,131 [INFO] Truncating sentences for semantic coherence from 368 to 300
+2025-12-05 12:44:36,872 [INFO] (145/322) Computing LCS for NCT02724631
+2025-12-05 12:44:36,873 [INFO] Extracting text from icf_2\terminated\NCT02724631.pdf
+2025-12-05 12:44:40,125 [INFO] (146/322) Computing LCS for NCT02755818
+2025-12-05 12:44:40,128 [INFO] Extracting text from icf_2\terminated\NCT02755818.pdf
+2025-12-05 12:44:47,196 [INFO] (147/322) Computing LCS for NCT02757326
+2025-12-05 12:44:47,200 [INFO] Extracting text from icf_2\terminated\NCT02757326.pdf
+2025-12-05 12:44:55,243 [INFO] (148/322) Computing LCS for NCT02787083
+2025-12-05 12:44:55,245 [INFO] Extracting text from icf_2\terminated\NCT02787083.pdf
+2025-12-05 12:44:55,274 [INFO] No text extracted from icf_2\terminated\NCT02787083.pdf; attempting OCR
+2025-12-05 12:44:55,275 [WARNING] OCR extraction failed for icf_2\terminated\NCT02787083.pdf: Unable to get page count. Is poppler installed and in PATH?
+2025-12-05 12:44:55,276 [WARNING] Failed to extract any text from icf_2\terminated\NCT02787083.pdf
+2025-12-05 12:44:55,276 [INFO] (149/322) Computing LCS for NCT02796300
+2025-12-05 12:44:55,276 [INFO] Extracting text from icf_2\terminated\NCT02796300.pdf
+2025-12-05 12:44:56,811 [INFO] (150/322) Computing LCS for NCT02844582
+2025-12-05 12:44:56,814 [INFO] Extracting text from icf_2\terminated\NCT02844582.pdf
+2025-12-05 12:44:59,155 [INFO] Truncating sentences for semantic coherence from 303 to 300
+2025-12-05 12:45:02,341 [INFO] (151/322) Computing LCS for NCT02892201
+2025-12-05 12:45:02,348 [INFO] Extracting text from icf_2\terminated\NCT02892201.pdf
+2025-12-05 12:45:11,116 [INFO] (152/322) Computing LCS for NCT02924038
+2025-12-05 12:45:11,117 [INFO] Extracting text from icf_2\terminated\NCT02924038.pdf
+2025-12-05 12:45:15,610 [INFO] Truncating sentences for semantic coherence from 347 to 300
+2025-12-05 12:45:18,547 [INFO] (153/322) Computing LCS for NCT02954159
+2025-12-05 12:45:18,549 [INFO] Extracting text from icf_2\terminated\NCT02954159.pdf
+2025-12-05 12:45:23,654 [INFO] (154/322) Computing LCS for NCT02975557
+2025-12-05 12:45:23,657 [INFO] Extracting text from icf_2\terminated\NCT02975557.pdf
+2025-12-05 12:45:28,730 [INFO] (155/322) Computing LCS for NCT02981082
+2025-12-05 12:45:28,733 [INFO] Extracting text from icf_2\terminated\NCT02981082.pdf
+2025-12-05 12:45:34,308 [INFO] Truncating sentences for semantic coherence from 328 to 300
+2025-12-05 12:45:38,307 [INFO] (156/322) Computing LCS for NCT03007719
+2025-12-05 12:45:38,308 [INFO] Extracting text from icf_2\terminated\NCT03007719.pdf
+2025-12-05 12:45:44,669 [INFO] (157/322) Computing LCS for NCT03063203
+2025-12-05 12:45:44,671 [INFO] Extracting text from icf_2\terminated\NCT03063203.pdf
+2025-12-05 12:45:46,685 [INFO] Truncating sentences for semantic coherence from 309 to 300
+2025-12-05 12:45:49,015 [INFO] (158/322) Computing LCS for NCT03121417
+2025-12-05 12:45:49,017 [INFO] Extracting text from icf_2\terminated\NCT03121417.pdf
+2025-12-05 12:45:56,733 [INFO] (159/322) Computing LCS for NCT03137537
+2025-12-05 12:45:56,736 [INFO] Extracting text from icf_2\terminated\NCT03137537.pdf
+2025-12-05 12:46:04,941 [INFO] (160/322) Computing LCS for NCT03153982
+2025-12-05 12:46:04,942 [INFO] Extracting text from icf_2\terminated\NCT03153982.pdf
+2025-12-05 12:46:06,965 [INFO] Truncating sentences for semantic coherence from 311 to 300
+2025-12-05 12:46:09,208 [INFO] (161/322) Computing LCS for NCT03231228
+2025-12-05 12:46:09,211 [INFO] Extracting text from icf_2\terminated\NCT03231228.pdf
+2025-12-05 12:46:12,692 [INFO] (162/322) Computing LCS for NCT03232892
+2025-12-05 12:46:12,693 [INFO] Extracting text from icf_2\terminated\NCT03232892.pdf
+2025-12-05 12:46:15,288 [INFO] Truncating sentences for semantic coherence from 334 to 300
+2025-12-05 12:46:18,508 [INFO] (163/322) Computing LCS for NCT03257722
+2025-12-05 12:46:18,511 [INFO] Extracting text from icf_2\terminated\NCT03257722.pdf
+2025-12-05 12:48:08,879 [INFO] No text extracted from icf_2\terminated\NCT03257722.pdf; attempting OCR
+2025-12-05 12:48:08,881 [WARNING] OCR extraction failed for icf_2\terminated\NCT03257722.pdf: Unable to get page count. Is poppler installed and in PATH?
+2025-12-05 12:48:08,881 [WARNING] Failed to extract any text from icf_2\terminated\NCT03257722.pdf
+2025-12-05 12:48:08,881 [INFO] (164/322) Computing LCS for NCT03279731
+2025-12-05 12:48:08,886 [INFO] Extracting text from icf_2\terminated\NCT03279731.pdf
+2025-12-05 12:48:12,893 [INFO] (165/322) Computing LCS for NCT03280121
+2025-12-05 12:48:12,894 [INFO] Extracting text from icf_2\terminated\NCT03280121.pdf
+2025-12-05 12:49:38,766 [INFO] No text extracted from icf_2\terminated\NCT03280121.pdf; attempting OCR
+2025-12-05 12:49:38,769 [WARNING] OCR extraction failed for icf_2\terminated\NCT03280121.pdf: Unable to get page count. Is poppler installed and in PATH?
+2025-12-05 12:49:38,770 [WARNING] Failed to extract any text from icf_2\terminated\NCT03280121.pdf
+2025-12-05 12:49:38,770 [INFO] (166/322) Computing LCS for NCT03286114
+2025-12-05 12:49:38,772 [INFO] Extracting text from icf_2\terminated\NCT03286114.pdf
+2025-12-05 12:49:40,791 [INFO] Truncating sentences for semantic coherence from 348 to 300
+2025-12-05 12:49:43,599 [INFO] (167/322) Computing LCS for NCT03287947
+2025-12-05 12:49:43,601 [INFO] Extracting text from icf_2\terminated\NCT03287947.pdf
+2025-12-05 12:49:48,802 [INFO] (168/322) Computing LCS for NCT03316573
+2025-12-05 12:49:48,805 [INFO] Extracting text from icf_2\terminated\NCT03316573.pdf
+2025-12-05 12:49:54,083 [INFO] Truncating sentences for semantic coherence from 319 to 300
+2025-12-05 12:49:58,797 [INFO] (169/322) Computing LCS for NCT03336372
+2025-12-05 12:49:58,798 [INFO] Extracting text from icf_2\terminated\NCT03336372.pdf
+2025-12-05 12:50:04,038 [INFO] (170/322) Computing LCS for NCT03340103
+2025-12-05 12:50:04,040 [INFO] Extracting text from icf_2\terminated\NCT03340103.pdf
+2025-12-05 12:50:06,161 [INFO] (171/322) Computing LCS for NCT03349476
+2025-12-05 12:50:06,162 [INFO] Extracting text from icf_2\terminated\NCT03349476.pdf
+2025-12-05 12:50:09,564 [INFO] (172/322) Computing LCS for NCT03361189
+2025-12-05 12:50:09,566 [INFO] Extracting text from icf_2\terminated\NCT03361189.pdf
+2025-12-05 12:50:12,570 [INFO] Truncating sentences for semantic coherence from 323 to 300
+2025-12-05 12:50:16,380 [INFO] (173/322) Computing LCS for NCT03369756
+2025-12-05 12:50:16,382 [INFO] Extracting text from icf_2\terminated\NCT03369756.pdf
+2025-12-05 12:50:22,080 [INFO] (174/322) Computing LCS for NCT03389893
+2025-12-05 12:50:22,081 [INFO] Extracting text from icf_2\terminated\NCT03389893.pdf
+2025-12-05 12:50:26,073 [INFO] Truncating sentences for semantic coherence from 362 to 300
+2025-12-05 12:50:28,581 [INFO] (175/322) Computing LCS for NCT03420846
+2025-12-05 12:50:28,584 [INFO] Extracting text from icf_2\terminated\NCT03420846.pdf
+2025-12-05 12:50:29,061 [INFO] (176/322) Computing LCS for NCT03432897
+2025-12-05 12:50:29,062 [INFO] Extracting text from icf_2\terminated\NCT03432897.pdf
+2025-12-05 12:51:41,448 [INFO] No text extracted from icf_2\terminated\NCT03432897.pdf; attempting OCR
+2025-12-05 12:51:41,452 [WARNING] OCR extraction failed for icf_2\terminated\NCT03432897.pdf: Unable to get page count. Is poppler installed and in PATH?
+2025-12-05 12:51:41,452 [WARNING] Failed to extract any text from icf_2\terminated\NCT03432897.pdf
+2025-12-05 12:51:41,452 [INFO] (177/322) Computing LCS for NCT03461354
+2025-12-05 12:51:41,453 [INFO] Extracting text from icf_2\terminated\NCT03461354.pdf
+2025-12-05 12:51:46,703 [INFO] (178/322) Computing LCS for NCT03464851
+2025-12-05 12:51:46,706 [INFO] Extracting text from icf_2\terminated\NCT03464851.pdf
+2025-12-05 12:51:48,886 [INFO] (179/322) Computing LCS for NCT03514017
+2025-12-05 12:51:48,889 [INFO] Extracting text from icf_2\terminated\NCT03514017.pdf
+2025-12-05 12:52:06,318 [INFO] (180/322) Computing LCS for NCT03532425
+2025-12-05 12:52:06,321 [INFO] Extracting text from icf_2\terminated\NCT03532425.pdf
+2025-12-05 12:52:09,878 [INFO] (181/322) Computing LCS for NCT03570476
+2025-12-05 12:52:09,879 [INFO] Extracting text from icf_2\terminated\NCT03570476.pdf
+2025-12-05 12:52:11,655 [INFO] Truncating sentences for semantic coherence from 311 to 300
+2025-12-05 12:52:13,964 [INFO] (182/322) Computing LCS for NCT03574818
+2025-12-05 12:52:13,965 [INFO] Extracting text from icf_2\terminated\NCT03574818.pdf
+2025-12-05 12:52:55,436 [INFO] No text extracted from icf_2\terminated\NCT03574818.pdf; attempting OCR
+2025-12-05 12:52:55,438 [WARNING] OCR extraction failed for icf_2\terminated\NCT03574818.pdf: Unable to get page count. Is poppler installed and in PATH?
+2025-12-05 12:52:55,438 [WARNING] Failed to extract any text from icf_2\terminated\NCT03574818.pdf
+2025-12-05 12:52:55,438 [INFO] (183/322) Computing LCS for NCT03575975
+2025-12-05 12:52:55,440 [INFO] Extracting text from icf_2\terminated\NCT03575975.pdf
+2025-12-05 12:52:57,071 [INFO] (184/322) Computing LCS for NCT03627403
+2025-12-05 12:52:57,073 [INFO] Extracting text from icf_2\terminated\NCT03627403.pdf
+2025-12-05 12:53:00,808 [INFO] (185/322) Computing LCS for NCT03638947
+2025-12-05 12:53:00,810 [INFO] Extracting text from icf_2\terminated\NCT03638947.pdf
+2025-12-05 12:53:04,878 [INFO] (186/322) Computing LCS for NCT03642990
+2025-12-05 12:53:04,879 [INFO] Extracting text from icf_2\terminated\NCT03642990.pdf
+2025-12-05 12:53:04,974 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:53:04,977 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:53:10,162 [INFO] (187/322) Computing LCS for NCT03651076
+2025-12-05 12:53:10,163 [INFO] Extracting text from icf_2\terminated\NCT03651076.pdf
+2025-12-05 12:55:03,927 [INFO] No text extracted from icf_2\terminated\NCT03651076.pdf; attempting OCR
+2025-12-05 12:55:03,928 [WARNING] OCR extraction failed for icf_2\terminated\NCT03651076.pdf: Unable to get page count. Is poppler installed and in PATH?
+2025-12-05 12:55:03,928 [WARNING] Failed to extract any text from icf_2\terminated\NCT03651076.pdf
+2025-12-05 12:55:03,929 [INFO] (188/322) Computing LCS for NCT03660930
+2025-12-05 12:55:03,930 [INFO] Extracting text from icf_2\terminated\NCT03660930.pdf
+2025-12-05 12:55:08,738 [INFO] (189/322) Computing LCS for NCT03670030
+2025-12-05 12:55:08,741 [INFO] Extracting text from icf_2\terminated\NCT03670030.pdf
+2025-12-05 12:55:12,756 [INFO] (190/322) Computing LCS for NCT03670069
+2025-12-05 12:55:12,757 [INFO] Extracting text from icf_2\terminated\NCT03670069.pdf
+2025-12-05 12:55:21,195 [INFO] (191/322) Computing LCS for NCT03678948
+2025-12-05 12:55:21,198 [INFO] Extracting text from icf_2\terminated\NCT03678948.pdf
+2025-12-05 12:55:26,943 [INFO] (192/322) Computing LCS for NCT03705169
+2025-12-05 12:55:26,946 [INFO] Extracting text from icf_2\terminated\NCT03705169.pdf
+2025-12-05 12:56:42,209 [INFO] No text extracted from icf_2\terminated\NCT03705169.pdf; attempting OCR
+2025-12-05 12:56:42,211 [WARNING] OCR extraction failed for icf_2\terminated\NCT03705169.pdf: Unable to get page count. Is poppler installed and in PATH?
+2025-12-05 12:56:42,211 [WARNING] Failed to extract any text from icf_2\terminated\NCT03705169.pdf
+2025-12-05 12:56:42,211 [INFO] (193/322) Computing LCS for NCT03711318
+2025-12-05 12:56:42,213 [INFO] Extracting text from icf_2\terminated\NCT03711318.pdf
+2025-12-05 12:56:56,956 [INFO] No text extracted from icf_2\terminated\NCT03711318.pdf; attempting OCR
+2025-12-05 12:56:56,958 [WARNING] OCR extraction failed for icf_2\terminated\NCT03711318.pdf: Unable to get page count. Is poppler installed and in PATH?
+2025-12-05 12:56:56,958 [WARNING] Failed to extract any text from icf_2\terminated\NCT03711318.pdf
+2025-12-05 12:56:56,959 [INFO] (194/322) Computing LCS for NCT03714555
+2025-12-05 12:56:56,960 [INFO] Extracting text from icf_2\terminated\NCT03714555.pdf
+2025-12-05 12:57:06,894 [INFO] (195/322) Computing LCS for NCT03747484
+2025-12-05 12:57:06,904 [INFO] Extracting text from icf_2\terminated\NCT03747484.pdf
+2025-12-05 12:57:12,297 [INFO] Truncating sentences for semantic coherence from 425 to 300
+2025-12-05 12:57:17,115 [INFO] (196/322) Computing LCS for NCT03759340
+2025-12-05 12:57:17,116 [INFO] Extracting text from icf_2\terminated\NCT03759340.pdf
+2025-12-05 12:57:23,760 [INFO] (197/322) Computing LCS for NCT03817606
+2025-12-05 12:57:23,762 [INFO] Extracting text from icf_2\terminated\NCT03817606.pdf
+2025-12-05 12:57:27,126 [INFO] (198/322) Computing LCS for NCT03901573
+2025-12-05 12:57:27,127 [INFO] Extracting text from icf_2\terminated\NCT03901573.pdf
+2025-12-05 12:57:31,313 [INFO] (199/322) Computing LCS for NCT03912818
+2025-12-05 12:57:31,316 [INFO] Extracting text from icf_2\terminated\NCT03912818.pdf
+2025-12-05 12:57:38,951 [INFO] Truncating sentences for semantic coherence from 512 to 300
+2025-12-05 12:57:41,795 [INFO] (200/322) Computing LCS for NCT03980249
+2025-12-05 12:57:41,796 [INFO] Extracting text from icf_2\terminated\NCT03980249.pdf
+2025-12-05 12:57:44,784 [INFO] (201/322) Computing LCS for NCT03988842
+2025-12-05 12:57:44,785 [INFO] Extracting text from icf_2\terminated\NCT03988842.pdf
+2025-12-05 12:57:53,120 [INFO] (202/322) Computing LCS for NCT03999515
+2025-12-05 12:57:53,121 [INFO] Extracting text from icf_2\terminated\NCT03999515.pdf
+2025-12-05 12:57:58,223 [INFO] Truncating sentences for semantic coherence from 332 to 300
+2025-12-05 12:58:06,361 [INFO] (203/322) Computing LCS for NCT04003896
+2025-12-05 12:58:06,364 [INFO] Extracting text from icf_2\terminated\NCT04003896.pdf
+2025-12-05 12:58:14,977 [INFO] (204/322) Computing LCS for NCT04007094
+2025-12-05 12:58:14,979 [INFO] Extracting text from icf_2\terminated\NCT04007094.pdf
+2025-12-05 12:58:19,082 [INFO] (205/322) Computing LCS for NCT04017910
+2025-12-05 12:58:19,085 [INFO] Extracting text from icf_2\terminated\NCT04017910.pdf
+2025-12-05 12:58:19,248 [INFO] (206/322) Computing LCS for NCT04019288
+2025-12-05 12:58:19,249 [INFO] Extracting text from icf_2\terminated\NCT04019288.pdf
+2025-12-05 12:58:25,788 [INFO] (207/322) Computing LCS for NCT04051996
+2025-12-05 12:58:25,791 [INFO] Extracting text from icf_2\terminated\NCT04051996.pdf
+2025-12-05 12:58:25,839 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:58:29,765 [INFO] Truncating sentences for semantic coherence from 322 to 300
+2025-12-05 12:58:32,716 [INFO] (208/322) Computing LCS for NCT04070157
+2025-12-05 12:58:32,718 [INFO] Extracting text from icf_2\terminated\NCT04070157.pdf
+2025-12-05 12:58:32,784 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:58:32,786 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:58:32,787 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:58:32,866 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 12:58:37,044 [INFO] (209/322) Computing LCS for NCT04078191
+2025-12-05 12:58:37,045 [INFO] Extracting text from icf_2\terminated\NCT04078191.pdf
+2025-12-05 12:58:41,572 [INFO] (210/322) Computing LCS for NCT04089761
+2025-12-05 12:58:41,575 [INFO] Extracting text from icf_2\terminated\NCT04089761.pdf
+2025-12-05 12:58:47,887 [INFO] (211/322) Computing LCS for NCT04095039
+2025-12-05 12:58:47,888 [INFO] Extracting text from icf_2\terminated\NCT04095039.pdf
+2025-12-05 12:58:52,581 [INFO] (212/322) Computing LCS for NCT04108481
+2025-12-05 12:58:52,585 [INFO] Extracting text from icf_2\terminated\NCT04108481.pdf
+2025-12-05 12:59:02,446 [INFO] (213/322) Computing LCS for NCT04111497
+2025-12-05 12:59:02,447 [INFO] Extracting text from icf_2\terminated\NCT04111497.pdf
+2025-12-05 12:59:07,049 [INFO] (214/322) Computing LCS for NCT04123093
+2025-12-05 12:59:07,050 [INFO] Extracting text from icf_2\terminated\NCT04123093.pdf
+2025-12-05 12:59:12,353 [INFO] (215/322) Computing LCS for NCT04125745
+2025-12-05 12:59:12,354 [INFO] Extracting text from icf_2\terminated\NCT04125745.pdf
+2025-12-05 12:59:17,212 [INFO] Truncating sentences for semantic coherence from 413 to 300
+2025-12-05 12:59:20,508 [INFO] (216/322) Computing LCS for NCT04134494
+2025-12-05 12:59:20,519 [INFO] Extracting text from icf_2\terminated\NCT04134494.pdf
+2025-12-05 12:59:27,386 [INFO] (217/322) Computing LCS for NCT04155840
+2025-12-05 12:59:27,388 [INFO] Extracting text from icf_2\terminated\NCT04155840.pdf
+2025-12-05 12:59:32,249 [INFO] (218/322) Computing LCS for NCT04156828
+2025-12-05 12:59:32,252 [INFO] Extracting text from icf_2\terminated\NCT04156828.pdf
+2025-12-05 12:59:37,890 [INFO] (219/322) Computing LCS for NCT04190056
+2025-12-05 12:59:37,890 [INFO] Extracting text from icf_2\terminated\NCT04190056.pdf
+2025-12-05 12:59:41,387 [INFO] Truncating sentences for semantic coherence from 423 to 300
+2025-12-05 12:59:44,485 [INFO] (220/322) Computing LCS for NCT04194528
+2025-12-05 12:59:44,488 [INFO] Extracting text from icf_2\terminated\NCT04194528.pdf
+2025-12-05 13:00:29,135 [INFO] No text extracted from icf_2\terminated\NCT04194528.pdf; attempting OCR
+2025-12-05 13:00:29,138 [WARNING] OCR extraction failed for icf_2\terminated\NCT04194528.pdf: Unable to get page count. Is poppler installed and in PATH?
+2025-12-05 13:00:29,138 [WARNING] Failed to extract any text from icf_2\terminated\NCT04194528.pdf
+2025-12-05 13:00:29,139 [INFO] (221/322) Computing LCS for NCT04198818
+2025-12-05 13:00:29,139 [INFO] Extracting text from icf_2\terminated\NCT04198818.pdf
+2025-12-05 13:00:33,123 [INFO] Truncating sentences for semantic coherence from 506 to 300
+2025-12-05 13:00:38,019 [INFO] (222/322) Computing LCS for NCT04200651
+2025-12-05 13:00:38,021 [INFO] Extracting text from icf_2\terminated\NCT04200651.pdf
+2025-12-05 13:00:45,263 [INFO] (223/322) Computing LCS for NCT04220229
+2025-12-05 13:00:45,271 [INFO] Extracting text from icf_2\terminated\NCT04220229.pdf
+2025-12-05 13:00:50,233 [INFO] Truncating sentences for semantic coherence from 306 to 300
+2025-12-05 13:01:03,230 [INFO] (224/322) Computing LCS for NCT04227405
+2025-12-05 13:01:03,230 [INFO] Extracting text from icf_2\terminated\NCT04227405.pdf
+2025-12-05 13:01:12,435 [INFO] (225/322) Computing LCS for NCT04237584
+2025-12-05 13:01:12,438 [INFO] Extracting text from icf_2\terminated\NCT04237584.pdf
+2025-12-05 13:01:21,882 [INFO] (226/322) Computing LCS for NCT04240210
+2025-12-05 13:01:21,883 [INFO] Extracting text from icf_2\terminated\NCT04240210.pdf
+2025-12-05 13:01:21,921 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 13:01:21,924 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 13:01:21,925 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 13:01:21,927 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 13:01:21,928 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 13:01:21,987 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 13:01:22,465 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 13:01:24,026 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 13:01:24,130 [INFO] Truncating sentences for semantic coherence from 335 to 300
+2025-12-05 13:01:26,630 [INFO] (227/322) Computing LCS for NCT04242173
+2025-12-05 13:01:26,631 [INFO] Extracting text from icf_2\terminated\NCT04242173.pdf
+2025-12-05 13:01:29,115 [INFO] Truncating sentences for semantic coherence from 353 to 300
+2025-12-05 13:01:32,088 [INFO] (228/322) Computing LCS for NCT04261738
+2025-12-05 13:01:32,091 [INFO] Extracting text from icf_2\terminated\NCT04261738.pdf
+2025-12-05 13:01:37,519 [INFO] (229/322) Computing LCS for NCT04264156
+2025-12-05 13:01:37,521 [INFO] Extracting text from icf_2\terminated\NCT04264156.pdf
+2025-12-05 13:01:45,692 [INFO] (230/322) Computing LCS for NCT04272242
+2025-12-05 13:01:45,694 [INFO] Extracting text from icf_2\terminated\NCT04272242.pdf
+2025-12-05 13:02:45,984 [INFO] No text extracted from icf_2\terminated\NCT04272242.pdf; attempting OCR
+2025-12-05 13:02:45,985 [WARNING] OCR extraction failed for icf_2\terminated\NCT04272242.pdf: Unable to get page count. Is poppler installed and in PATH?
+2025-12-05 13:02:45,985 [WARNING] Failed to extract any text from icf_2\terminated\NCT04272242.pdf
+2025-12-05 13:02:45,986 [INFO] (231/322) Computing LCS for NCT04298983
+2025-12-05 13:02:45,987 [INFO] Extracting text from icf_2\terminated\NCT04298983.pdf
+2025-12-05 13:02:49,067 [INFO] (232/322) Computing LCS for NCT04305236
+2025-12-05 13:02:49,068 [INFO] Extracting text from icf_2\terminated\NCT04305236.pdf
+2025-12-05 13:03:58,955 [INFO] No text extracted from icf_2\terminated\NCT04305236.pdf; attempting OCR
+2025-12-05 13:03:58,958 [WARNING] OCR extraction failed for icf_2\terminated\NCT04305236.pdf: Unable to get page count. Is poppler installed and in PATH?
+2025-12-05 13:03:58,958 [WARNING] Failed to extract any text from icf_2\terminated\NCT04305236.pdf
+2025-12-05 13:03:58,958 [INFO] (233/322) Computing LCS for NCT04317586
+2025-12-05 13:03:58,960 [INFO] Extracting text from icf_2\terminated\NCT04317586.pdf
+2025-12-05 13:04:02,064 [INFO] (234/322) Computing LCS for NCT04336943
+2025-12-05 13:04:02,066 [INFO] Extracting text from icf_2\terminated\NCT04336943.pdf
+2025-12-05 13:04:04,522 [INFO] Truncating sentences for semantic coherence from 347 to 300
+2025-12-05 13:04:07,768 [INFO] (235/322) Computing LCS for NCT04358068
+2025-12-05 13:04:07,773 [INFO] Extracting text from icf_2\terminated\NCT04358068.pdf
+2025-12-05 13:04:16,485 [INFO] (236/322) Computing LCS for NCT04372927
+2025-12-05 13:04:16,486 [INFO] Extracting text from icf_2\terminated\NCT04372927.pdf
+2025-12-05 13:04:21,910 [INFO] (237/322) Computing LCS for NCT04375085
+2025-12-05 13:04:21,913 [INFO] Extracting text from icf_2\terminated\NCT04375085.pdf
+2025-12-05 13:04:41,359 [INFO] No text extracted from icf_2\terminated\NCT04375085.pdf; attempting OCR
+2025-12-05 13:04:41,362 [WARNING] OCR extraction failed for icf_2\terminated\NCT04375085.pdf: Unable to get page count. Is poppler installed and in PATH?
+2025-12-05 13:04:41,362 [WARNING] Failed to extract any text from icf_2\terminated\NCT04375085.pdf
+2025-12-05 13:04:41,362 [INFO] (238/322) Computing LCS for NCT04401410
+2025-12-05 13:04:41,363 [INFO] Extracting text from icf_2\terminated\NCT04401410.pdf
+2025-12-05 13:04:43,859 [INFO] (239/322) Computing LCS for NCT04407442
+2025-12-05 13:04:43,861 [INFO] Extracting text from icf_2\terminated\NCT04407442.pdf
+2025-12-05 13:04:46,310 [INFO] Truncating sentences for semantic coherence from 499 to 300
+2025-12-05 13:04:49,751 [INFO] (240/322) Computing LCS for NCT04441138
+2025-12-05 13:04:49,755 [INFO] Extracting text from icf_2\terminated\NCT04441138.pdf
+2025-12-05 13:04:51,908 [INFO] (241/322) Computing LCS for NCT04442581
+2025-12-05 13:04:51,912 [INFO] Extracting text from icf_2\terminated\NCT04442581.pdf
+2025-12-05 13:05:01,115 [INFO] (242/322) Computing LCS for NCT04497038
+2025-12-05 13:05:01,118 [INFO] Extracting text from icf_2\terminated\NCT04497038.pdf
+2025-12-05 13:05:04,462 [INFO] Truncating sentences for semantic coherence from 352 to 300
+2025-12-05 13:05:06,878 [INFO] (243/322) Computing LCS for NCT04504331
+2025-12-05 13:05:06,879 [INFO] Extracting text from icf_2\terminated\NCT04504331.pdf
+2025-12-05 13:05:12,097 [INFO] Truncating sentences for semantic coherence from 544 to 300
+2025-12-05 13:05:14,685 [INFO] (244/322) Computing LCS for NCT04526288
+2025-12-05 13:05:14,686 [INFO] Extracting text from icf_2\terminated\NCT04526288.pdf
+2025-12-05 13:05:18,017 [INFO] (245/322) Computing LCS for NCT04536077
+2025-12-05 13:05:18,019 [INFO] Extracting text from icf_2\terminated\NCT04536077.pdf
+2025-12-05 13:05:18,069 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 13:05:18,071 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 13:05:18,073 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 13:05:18,074 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 13:05:18,321 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 13:05:21,893 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 13:05:26,811 [INFO] (246/322) Computing LCS for NCT04544410
+2025-12-05 13:05:26,814 [INFO] Extracting text from icf_2\terminated\NCT04544410.pdf
+2025-12-05 13:05:33,391 [INFO] Truncating sentences for semantic coherence from 473 to 300
+2025-12-05 13:05:35,817 [INFO] (247/322) Computing LCS for NCT04551092
+2025-12-05 13:05:35,819 [INFO] Extracting text from icf_2\terminated\NCT04551092.pdf
+2025-12-05 13:05:35,881 [INFO] (248/322) Computing LCS for NCT04556084
+2025-12-05 13:05:35,882 [INFO] Extracting text from icf_2\terminated\NCT04556084.pdf
+2025-12-05 13:05:41,456 [INFO] (249/322) Computing LCS for NCT04558125
+2025-12-05 13:05:41,458 [INFO] Extracting text from icf_2\terminated\NCT04558125.pdf
+2025-12-05 13:05:47,896 [INFO] (250/322) Computing LCS for NCT04582864
+2025-12-05 13:05:47,899 [INFO] Extracting text from icf_2\terminated\NCT04582864.pdf
+2025-12-05 13:05:53,421 [INFO] Truncating sentences for semantic coherence from 420 to 300
+2025-12-05 13:05:56,737 [INFO] (251/322) Computing LCS for NCT04598321
+2025-12-05 13:05:56,739 [INFO] Extracting text from icf_2\terminated\NCT04598321.pdf
+2025-12-05 13:06:45,216 [INFO] No text extracted from icf_2\terminated\NCT04598321.pdf; attempting OCR
+2025-12-05 13:06:45,219 [WARNING] OCR extraction failed for icf_2\terminated\NCT04598321.pdf: Unable to get page count. Is poppler installed and in PATH?
+2025-12-05 13:06:45,219 [WARNING] Failed to extract any text from icf_2\terminated\NCT04598321.pdf
+2025-12-05 13:06:45,219 [INFO] (252/322) Computing LCS for NCT04599101
+2025-12-05 13:06:45,220 [INFO] Extracting text from icf_2\terminated\NCT04599101.pdf
+2025-12-05 13:06:46,019 [INFO] (253/322) Computing LCS for NCT04601532
+2025-12-05 13:06:46,024 [INFO] Extracting text from icf_2\terminated\NCT04601532.pdf
+2025-12-05 13:07:46,039 [INFO] No text extracted from icf_2\terminated\NCT04601532.pdf; attempting OCR
+2025-12-05 13:07:46,041 [WARNING] OCR extraction failed for icf_2\terminated\NCT04601532.pdf: Unable to get page count. Is poppler installed and in PATH?
+2025-12-05 13:07:46,041 [WARNING] Failed to extract any text from icf_2\terminated\NCT04601532.pdf
+2025-12-05 13:07:46,041 [INFO] (254/322) Computing LCS for NCT04605588
+2025-12-05 13:07:46,043 [INFO] Extracting text from icf_2\terminated\NCT04605588.pdf
+2025-12-05 13:07:49,611 [INFO] (255/322) Computing LCS for NCT04618770
+2025-12-05 13:07:49,612 [INFO] Extracting text from icf_2\terminated\NCT04618770.pdf
+2025-12-05 13:07:49,661 [WARNING] Cannot set gray non-stroke color because /'P0' is an invalid float value
+2025-12-05 13:07:49,671 [WARNING] Cannot set gray non-stroke color because /'P1' is an invalid float value
+2025-12-05 13:07:49,700 [WARNING] Cannot set gray non-stroke color because /'P0' is an invalid float value
+2025-12-05 13:07:49,823 [WARNING] Cannot set gray non-stroke color because /'P0' is an invalid float value
+2025-12-05 13:07:50,053 [WARNING] Cannot set gray non-stroke color because /'P0' is an invalid float value
+2025-12-05 13:07:50,341 [WARNING] Cannot set gray non-stroke color because /'P0' is an invalid float value
+2025-12-05 13:07:50,693 [WARNING] Cannot set gray non-stroke color because /'P0' is an invalid float value
+2025-12-05 13:07:50,971 [WARNING] Cannot set gray non-stroke color because /'P0' is an invalid float value
+2025-12-05 13:07:51,209 [WARNING] Cannot set gray non-stroke color because /'P0' is an invalid float value
+2025-12-05 13:07:53,427 [INFO] (256/322) Computing LCS for NCT04626947
+2025-12-05 13:07:53,430 [INFO] Extracting text from icf_2\terminated\NCT04626947.pdf
+2025-12-05 13:08:02,506 [INFO] Truncating sentences for semantic coherence from 326 to 300
+2025-12-05 13:08:06,020 [INFO] (257/322) Computing LCS for NCT04631211
+2025-12-05 13:08:06,022 [INFO] Extracting text from icf_2\terminated\NCT04631211.pdf
+2025-12-05 13:08:10,875 [INFO] (258/322) Computing LCS for NCT04633837
+2025-12-05 13:08:10,876 [INFO] Extracting text from icf_2\terminated\NCT04633837.pdf
+2025-12-05 13:08:13,371 [INFO] (259/322) Computing LCS for NCT04639245
+2025-12-05 13:08:13,372 [INFO] Extracting text from icf_2\terminated\NCT04639245.pdf
+2025-12-05 13:08:16,297 [INFO] Truncating sentences for semantic coherence from 376 to 300
+2025-12-05 13:08:19,431 [INFO] (260/322) Computing LCS for NCT04645797
+2025-12-05 13:08:19,434 [INFO] Extracting text from icf_2\terminated\NCT04645797.pdf
+2025-12-05 13:08:24,984 [INFO] Truncating sentences for semantic coherence from 410 to 300
+2025-12-05 13:08:29,381 [INFO] (261/322) Computing LCS for NCT04661540
+2025-12-05 13:08:29,382 [INFO] Extracting text from icf_2\terminated\NCT04661540.pdf
+2025-12-05 13:08:35,454 [INFO] (262/322) Computing LCS for NCT04668209
+2025-12-05 13:08:35,456 [INFO] Extracting text from icf_2\terminated\NCT04668209.pdf
+2025-12-05 13:08:39,252 [INFO] (263/322) Computing LCS for NCT04676126
+2025-12-05 13:08:39,255 [INFO] Extracting text from icf_2\terminated\NCT04676126.pdf
+2025-12-05 13:08:41,397 [INFO] (264/322) Computing LCS for NCT04678661
+2025-12-05 13:08:41,400 [INFO] Extracting text from icf_2\terminated\NCT04678661.pdf
+2025-12-05 13:08:41,446 [INFO] No text extracted from icf_2\terminated\NCT04678661.pdf; attempting OCR
+2025-12-05 13:08:41,448 [WARNING] OCR extraction failed for icf_2\terminated\NCT04678661.pdf: Unable to get page count. Is poppler installed and in PATH?
+2025-12-05 13:08:41,449 [WARNING] Failed to extract any text from icf_2\terminated\NCT04678661.pdf
+2025-12-05 13:08:41,449 [INFO] (265/322) Computing LCS for NCT04703855
+2025-12-05 13:08:41,449 [INFO] Extracting text from icf_2\terminated\NCT04703855.pdf
+2025-12-05 13:08:46,604 [INFO] (266/322) Computing LCS for NCT04709068
+2025-12-05 13:08:46,608 [INFO] Extracting text from icf_2\terminated\NCT04709068.pdf
+2025-12-05 13:09:21,621 [INFO] No text extracted from icf_2\terminated\NCT04709068.pdf; attempting OCR
+2025-12-05 13:09:21,623 [WARNING] OCR extraction failed for icf_2\terminated\NCT04709068.pdf: Unable to get page count. Is poppler installed and in PATH?
+2025-12-05 13:09:21,623 [WARNING] Failed to extract any text from icf_2\terminated\NCT04709068.pdf
+2025-12-05 13:09:21,624 [INFO] (267/322) Computing LCS for NCT04715230
+2025-12-05 13:09:21,626 [INFO] Extracting text from icf_2\terminated\NCT04715230.pdf
+2025-12-05 13:09:27,950 [INFO] (268/322) Computing LCS for NCT04725812
+2025-12-05 13:09:27,952 [INFO] Extracting text from icf_2\terminated\NCT04725812.pdf
+2025-12-05 13:09:36,458 [INFO] (269/322) Computing LCS for NCT04729946
+2025-12-05 13:09:36,461 [INFO] Extracting text from icf_2\terminated\NCT04729946.pdf
+2025-12-05 13:09:36,571 [INFO] No text extracted from icf_2\terminated\NCT04729946.pdf; attempting OCR
+2025-12-05 13:09:36,574 [WARNING] OCR extraction failed for icf_2\terminated\NCT04729946.pdf: Unable to get page count. Is poppler installed and in PATH?
+2025-12-05 13:09:36,575 [WARNING] Failed to extract any text from icf_2\terminated\NCT04729946.pdf
+2025-12-05 13:09:36,575 [INFO] (270/322) Computing LCS for NCT04758403
+2025-12-05 13:09:36,575 [INFO] Extracting text from icf_2\terminated\NCT04758403.pdf
+2025-12-05 13:09:43,161 [INFO] (271/322) Computing LCS for NCT04780061
+2025-12-05 13:09:43,162 [INFO] Extracting text from icf_2\terminated\NCT04780061.pdf
+2025-12-05 13:09:48,267 [INFO] (272/322) Computing LCS for NCT04785924
+2025-12-05 13:09:48,270 [INFO] Extracting text from icf_2\terminated\NCT04785924.pdf
+2025-12-05 13:09:48,415 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 13:09:48,418 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 13:09:48,420 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 13:09:48,422 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 13:09:48,424 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 13:09:48,782 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 13:09:48,785 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 13:09:49,168 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 13:09:49,416 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 13:09:53,451 [INFO] (273/322) Computing LCS for NCT04788953
+2025-12-05 13:09:53,453 [INFO] Extracting text from icf_2\terminated\NCT04788953.pdf
+2025-12-05 13:09:55,318 [INFO] Truncating sentences for semantic coherence from 313 to 300
+2025-12-05 13:09:57,510 [INFO] (274/322) Computing LCS for NCT04809766
+2025-12-05 13:09:57,513 [INFO] Extracting text from icf_2\terminated\NCT04809766.pdf
+2025-12-05 13:09:59,983 [INFO] Truncating sentences for semantic coherence from 387 to 300
+2025-12-05 13:10:03,360 [INFO] (275/322) Computing LCS for NCT04901481
+2025-12-05 13:10:03,360 [INFO] Extracting text from icf_2\terminated\NCT04901481.pdf
+2025-12-05 13:10:08,427 [INFO] (276/322) Computing LCS for NCT04910152
+2025-12-05 13:10:08,430 [INFO] Extracting text from icf_2\terminated\NCT04910152.pdf
+2025-12-05 13:10:12,125 [INFO] Truncating sentences for semantic coherence from 311 to 300
+2025-12-05 13:10:15,093 [INFO] (277/322) Computing LCS for NCT04918147
+2025-12-05 13:10:15,095 [INFO] Extracting text from icf_2\terminated\NCT04918147.pdf
+2025-12-05 13:10:18,322 [INFO] Truncating sentences for semantic coherence from 503 to 300
+2025-12-05 13:10:20,432 [INFO] (278/322) Computing LCS for NCT04926324
+2025-12-05 13:10:20,433 [INFO] Extracting text from icf_2\terminated\NCT04926324.pdf
+2025-12-05 13:10:22,969 [INFO] Truncating sentences for semantic coherence from 368 to 300
+2025-12-05 13:10:26,194 [INFO] (279/322) Computing LCS for NCT04934670
+2025-12-05 13:10:26,197 [INFO] Extracting text from icf_2\terminated\NCT04934670.pdf
+2025-12-05 13:10:32,879 [INFO] Truncating sentences for semantic coherence from 329 to 300
+2025-12-05 13:10:36,102 [INFO] (280/322) Computing LCS for NCT04951492
+2025-12-05 13:10:36,105 [INFO] Extracting text from icf_2\terminated\NCT04951492.pdf
+2025-12-05 13:10:38,327 [INFO] Truncating sentences for semantic coherence from 327 to 300
+2025-12-05 13:10:40,762 [INFO] (281/322) Computing LCS for NCT05000216
+2025-12-05 13:10:40,763 [INFO] Extracting text from icf_2\terminated\NCT05000216.pdf
+2025-12-05 13:10:45,587 [INFO] Truncating sentences for semantic coherence from 399 to 300
+2025-12-05 13:10:48,229 [INFO] (282/322) Computing LCS for NCT05034874
+2025-12-05 13:10:48,230 [INFO] Extracting text from icf_2\terminated\NCT05034874.pdf
+2025-12-05 13:10:52,177 [INFO] (283/322) Computing LCS for NCT05038878
+2025-12-05 13:10:52,180 [INFO] Extracting text from icf_2\terminated\NCT05038878.pdf
+2025-12-05 13:10:52,238 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 13:10:52,241 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 13:10:52,243 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 13:10:52,245 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 13:10:52,249 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 13:10:53,226 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 13:10:54,838 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 13:10:59,022 [INFO] (284/322) Computing LCS for NCT05077969
+2025-12-05 13:10:59,026 [INFO] Extracting text from icf_2\terminated\NCT05077969.pdf
+2025-12-05 13:11:05,491 [INFO] (285/322) Computing LCS for NCT05101798
+2025-12-05 13:11:05,494 [INFO] Extracting text from icf_2\terminated\NCT05101798.pdf
+2025-12-05 13:11:11,997 [INFO] (286/322) Computing LCS for NCT05111002
+2025-12-05 13:11:11,998 [INFO] Extracting text from icf_2\terminated\NCT05111002.pdf
+2025-12-05 13:11:14,568 [INFO] (287/322) Computing LCS for NCT05135650
+2025-12-05 13:11:14,569 [INFO] Extracting text from icf_2\terminated\NCT05135650.pdf
+2025-12-05 13:11:17,846 [INFO] Truncating sentences for semantic coherence from 347 to 300
+2025-12-05 13:11:24,607 [INFO] (288/322) Computing LCS for NCT05191472
+2025-12-05 13:11:24,608 [INFO] Extracting text from icf_2\terminated\NCT05191472.pdf
+2025-12-05 13:11:31,866 [INFO] (289/322) Computing LCS for NCT05191797
+2025-12-05 13:11:31,867 [INFO] Extracting text from icf_2\terminated\NCT05191797.pdf
+2025-12-05 13:11:41,270 [INFO] (290/322) Computing LCS for NCT05193370
+2025-12-05 13:11:41,272 [INFO] Extracting text from icf_2\terminated\NCT05193370.pdf
+2025-12-05 13:11:44,452 [INFO] (291/322) Computing LCS for NCT05243641
+2025-12-05 13:11:44,455 [INFO] Extracting text from icf_2\terminated\NCT05243641.pdf
+2025-12-05 13:11:51,175 [INFO] (292/322) Computing LCS for NCT05246280
+2025-12-05 13:11:51,179 [INFO] Extracting text from icf_2\terminated\NCT05246280.pdf
+2025-12-05 13:11:56,293 [INFO] (293/322) Computing LCS for NCT05280158
+2025-12-05 13:11:56,296 [INFO] Extracting text from icf_2\terminated\NCT05280158.pdf
+2025-12-05 13:12:00,169 [INFO] Truncating sentences for semantic coherence from 336 to 300
+2025-12-05 13:12:02,974 [INFO] (294/322) Computing LCS for NCT05310227
+2025-12-05 13:12:02,975 [INFO] Extracting text from icf_2\terminated\NCT05310227.pdf
+2025-12-05 13:12:07,036 [INFO] (295/322) Computing LCS for NCT05335980
+2025-12-05 13:12:07,037 [INFO] Extracting text from icf_2\terminated\NCT05335980.pdf
+2025-12-05 13:12:10,827 [INFO] (296/322) Computing LCS for NCT05337774
+2025-12-05 13:12:10,828 [INFO] Extracting text from icf_2\terminated\NCT05337774.pdf
+2025-12-05 13:12:15,664 [INFO] Truncating sentences for semantic coherence from 355 to 300
+2025-12-05 13:12:19,896 [INFO] (297/322) Computing LCS for NCT05370521
+2025-12-05 13:12:19,898 [INFO] Extracting text from icf_2\terminated\NCT05370521.pdf
+2025-12-05 13:12:24,366 [INFO] Truncating sentences for semantic coherence from 475 to 300
+2025-12-05 13:12:26,685 [INFO] (298/322) Computing LCS for NCT05376358
+2025-12-05 13:12:26,687 [INFO] Extracting text from icf_2\terminated\NCT05376358.pdf
+2025-12-05 13:12:29,245 [INFO] (299/322) Computing LCS for NCT05386368
+2025-12-05 13:12:29,247 [INFO] Extracting text from icf_2\terminated\NCT05386368.pdf
+2025-12-05 13:12:31,895 [INFO] (300/322) Computing LCS for NCT05394545
+2025-12-05 13:12:31,895 [INFO] Extracting text from icf_2\terminated\NCT05394545.pdf
+2025-12-05 13:12:36,212 [INFO] (301/322) Computing LCS for NCT05418010
+2025-12-05 13:12:36,216 [INFO] Extracting text from icf_2\terminated\NCT05418010.pdf
+2025-12-05 13:12:44,560 [INFO] (302/322) Computing LCS for NCT05546411
+2025-12-05 13:12:44,561 [INFO] Extracting text from icf_2\terminated\NCT05546411.pdf
+2025-12-05 13:14:00,083 [INFO] (303/322) Computing LCS for NCT05608499
+2025-12-05 13:14:00,084 [INFO] Extracting text from icf_2\terminated\NCT05608499.pdf
+2025-12-05 13:14:05,649 [INFO] (304/322) Computing LCS for NCT05660421
+2025-12-05 13:14:05,651 [INFO] Extracting text from icf_2\terminated\NCT05660421.pdf
+2025-12-05 13:14:15,349 [INFO] (305/322) Computing LCS for NCT05687721
+2025-12-05 13:14:15,352 [INFO] Extracting text from icf_2\terminated\NCT05687721.pdf
+2025-12-05 13:14:23,672 [INFO] (306/322) Computing LCS for NCT05693610
+2025-12-05 13:14:23,675 [INFO] Extracting text from icf_2\terminated\NCT05693610.pdf
+2025-12-05 13:14:29,797 [INFO] (307/322) Computing LCS for NCT05728736
+2025-12-05 13:14:29,799 [INFO] Extracting text from icf_2\terminated\NCT05728736.pdf
+2025-12-05 13:14:32,521 [INFO] Truncating sentences for semantic coherence from 417 to 300
+2025-12-05 13:14:35,543 [INFO] (308/322) Computing LCS for NCT05733351
+2025-12-05 13:14:35,544 [INFO] Extracting text from icf_2\terminated\NCT05733351.pdf
+2025-12-05 13:14:35,587 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 13:14:35,591 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 13:14:35,597 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 13:14:35,600 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 13:14:43,217 [INFO] (309/322) Computing LCS for NCT05751772
+2025-12-05 13:14:43,224 [INFO] Extracting text from icf_2\terminated\NCT05751772.pdf
+2025-12-05 13:14:43,343 [INFO] No text extracted from icf_2\terminated\NCT05751772.pdf; attempting OCR
+2025-12-05 13:14:43,347 [WARNING] OCR extraction failed for icf_2\terminated\NCT05751772.pdf: Unable to get page count. Is poppler installed and in PATH?
+2025-12-05 13:14:43,347 [WARNING] Failed to extract any text from icf_2\terminated\NCT05751772.pdf
+2025-12-05 13:14:43,348 [INFO] (310/322) Computing LCS for NCT05780541
+2025-12-05 13:14:43,348 [INFO] Extracting text from icf_2\terminated\NCT05780541.pdf
+2025-12-05 13:14:43,435 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 13:14:43,438 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 13:14:43,441 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 13:14:43,444 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 13:14:43,446 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 13:14:43,450 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 13:14:44,699 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 13:14:46,111 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 13:14:46,452 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 13:14:46,456 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 13:14:46,459 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 13:14:46,653 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 13:14:46,657 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 13:14:50,291 [INFO] (311/322) Computing LCS for NCT05799079
+2025-12-05 13:14:50,291 [INFO] Extracting text from icf_2\terminated\NCT05799079.pdf
+2025-12-05 13:14:58,022 [INFO] Truncating sentences for semantic coherence from 394 to 300
+2025-12-05 13:15:00,546 [INFO] (312/322) Computing LCS for NCT05833100
+2025-12-05 13:15:00,548 [INFO] Extracting text from icf_2\terminated\NCT05833100.pdf
+2025-12-05 13:15:07,825 [INFO] (313/322) Computing LCS for NCT05879458
+2025-12-05 13:15:07,829 [INFO] Extracting text from icf_2\terminated\NCT05879458.pdf
+2025-12-05 13:15:13,794 [INFO] Truncating sentences for semantic coherence from 424 to 300
+2025-12-05 13:15:19,160 [INFO] (314/322) Computing LCS for NCT06013371
+2025-12-05 13:15:19,162 [INFO] Extracting text from icf_2\terminated\NCT06013371.pdf
+2025-12-05 13:15:23,083 [INFO] Truncating sentences for semantic coherence from 304 to 300
+2025-12-05 13:15:26,661 [INFO] (315/322) Computing LCS for NCT06043713
+2025-12-05 13:15:26,662 [INFO] Extracting text from icf_2\terminated\NCT06043713.pdf
+2025-12-05 13:15:28,824 [INFO] Truncating sentences for semantic coherence from 440 to 300
+2025-12-05 13:15:31,243 [INFO] (316/322) Computing LCS for NCT06046482
+2025-12-05 13:15:31,245 [INFO] Extracting text from icf_2\terminated\NCT06046482.pdf
+2025-12-05 13:15:34,020 [INFO] Truncating sentences for semantic coherence from 329 to 300
+2025-12-05 13:15:38,739 [INFO] (317/322) Computing LCS for NCT06092216
+2025-12-05 13:15:38,742 [INFO] Extracting text from icf_2\terminated\NCT06092216.pdf
+2025-12-05 13:15:46,540 [INFO] (318/322) Computing LCS for NCT06140407
+2025-12-05 13:15:46,541 [INFO] Extracting text from icf_2\terminated\NCT06140407.pdf
+2025-12-05 13:15:49,908 [INFO] Truncating sentences for semantic coherence from 320 to 300
+2025-12-05 13:15:52,552 [INFO] (319/322) Computing LCS for NCT06263114
+2025-12-05 13:15:52,553 [INFO] Extracting text from icf_2\terminated\NCT06263114.pdf
+2025-12-05 13:15:57,056 [INFO] (320/322) Computing LCS for NCT06264479
+2025-12-05 13:15:57,057 [INFO] Extracting text from icf_2\terminated\NCT06264479.pdf
+2025-12-05 13:16:01,086 [INFO] (321/322) Computing LCS for NCT06324344
+2025-12-05 13:16:01,087 [INFO] Extracting text from icf_2\terminated\NCT06324344.pdf
+2025-12-05 13:16:06,414 [INFO] (322/322) Computing LCS for NCT06612255
+2025-12-05 13:16:06,415 [INFO] Extracting text from icf_2\terminated\NCT06612255.pdf
+2025-12-05 13:16:14,446 [INFO] Truncating sentences for semantic coherence from 562 to 300
+2025-12-05 13:16:17,396 [INFO] Updated master file with Linguistic Comprehensibility Scores for 322 records: icf_2\tabular_data\trials_with_operational_duration.json

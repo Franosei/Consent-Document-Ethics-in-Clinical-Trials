@@ -1,0 +1,4 @@
+overall_status_clean,count,median,q1,q3,min,max
+COMPLETED,119,448.0,220.0,755.5,10,1654
+TERMINATED_accrual,109,725.0,410.0,1277.0,56,4868
+TERMINATED_other,93,679.0,397.0,1074.0,0,3299

@@ -4,3 +4,4 @@ pandas
 numpy
 spacy
 PyPDF2
+openai

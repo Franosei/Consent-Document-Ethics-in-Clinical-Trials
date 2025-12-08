@@ -1,0 +1,927 @@
+esult in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 08:43:11,339 [INFO] ICF text is very long (46246 chars); truncating to 20000 characters
+2025-12-05 08:43:12,999 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 08:43:13,003 [INFO] (115/322) Scoring ethical clarity for NCT06729606
+2025-12-05 08:43:13,007 [INFO] Extracting text from icf_2\completed\NCT06729606.pdf
+2025-12-05 08:43:13,157 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 08:43:13,161 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 08:43:13,164 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 08:43:13,537 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 08:43:14,141 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 08:43:15,045 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 08:43:17,725 [INFO] ICF text is very long (46246 chars); truncating to 20000 characters
+2025-12-05 08:43:19,602 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 08:43:19,616 [INFO] (116/322) Scoring ethical clarity for NCT06988800
+2025-12-05 08:43:19,618 [INFO] Extracting text from icf_2\completed\NCT06988800.pdf
+2025-12-05 08:43:21,986 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 08:43:21,989 [INFO] (117/322) Scoring ethical clarity for NCT07025837
+2025-12-05 08:43:21,990 [INFO] Extracting text from icf_2\completed\NCT07025837.pdf
+2025-12-05 08:43:25,182 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 08:43:25,186 [INFO] (118/322) Scoring ethical clarity for NCT07072962
+2025-12-05 08:43:25,187 [INFO] Extracting text from icf_2\completed\NCT07072962.pdf
+2025-12-05 08:43:26,832 [INFO] ICF text is very long (24296 chars); truncating to 20000 characters
+2025-12-05 08:43:28,622 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 08:43:28,626 [INFO] (119/322) Scoring ethical clarity for NCT07145541
+2025-12-05 08:43:28,631 [INFO] Extracting text from icf_2\completed\NCT07145541.pdf
+2025-12-05 08:43:31,943 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 08:43:31,952 [INFO] (120/322) Scoring ethical clarity for NCT07182617
+2025-12-05 08:43:31,957 [INFO] Extracting text from icf_2\completed\NCT07182617.pdf
+2025-12-05 08:43:35,413 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 08:43:35,417 [INFO] (121/322) Scoring ethical clarity for NCT00323063
+2025-12-05 08:43:35,419 [INFO] Extracting text from icf_2\terminated\NCT00323063.pdf
+2025-12-05 08:43:39,120 [INFO] ICF text is very long (34682 chars); truncating to 20000 characters
+2025-12-05 08:43:41,057 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 08:43:41,061 [INFO] (122/322) Scoring ethical clarity for NCT00966979
+2025-12-05 08:43:41,069 [INFO] Extracting text from icf_2\terminated\NCT00966979.pdf
+2025-12-05 08:44:35,139 [INFO] No text extracted from icf_2\terminated\NCT00966979.pdf; attempting OCR
+2025-12-05 08:44:35,144 [WARNING] OCR extraction failed for icf_2\terminated\NCT00966979.pdf: Unable to get page count. Is poppler installed and in PATH?
+2025-12-05 08:44:35,145 [WARNING] Failed to extract any text from icf_2\terminated\NCT00966979.pdf
+2025-12-05 08:44:35,145 [WARNING] No text extracted from icf_2\terminated\NCT00966979.pdf; ethical_clarity_score will be null       
+2025-12-05 08:44:35,145 [INFO] (123/322) Scoring ethical clarity for NCT01258933
+2025-12-05 08:44:35,145 [INFO] Extracting text from icf_2\terminated\NCT01258933.pdf
+2025-12-05 08:44:39,365 [INFO] ICF text is very long (78203 chars); truncating to 20000 characters
+2025-12-05 08:44:42,410 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 08:44:42,426 [INFO] (124/322) Scoring ethical clarity for NCT01567722
+2025-12-05 08:44:42,434 [INFO] Extracting text from icf_2\terminated\NCT01567722.pdf
+2025-12-05 08:44:45,237 [INFO] ICF text is very long (27634 chars); truncating to 20000 characters
+2025-12-05 08:44:47,270 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 08:44:47,272 [INFO] (125/322) Scoring ethical clarity for NCT01757067
+2025-12-05 08:44:47,273 [INFO] Extracting text from icf_2\terminated\NCT01757067.pdf
+2025-12-05 08:44:47,324 [INFO] No text extracted from icf_2\terminated\NCT01757067.pdf; attempting OCR
+2025-12-05 08:44:47,326 [WARNING] OCR extraction failed for icf_2\terminated\NCT01757067.pdf: Unable to get page count. Is poppler installed and in PATH?
+2025-12-05 08:44:47,327 [WARNING] Failed to extract any text from icf_2\terminated\NCT01757067.pdf
+2025-12-05 08:44:47,327 [WARNING] No text extracted from icf_2\terminated\NCT01757067.pdf; ethical_clarity_score will be null       
+2025-12-05 08:44:47,328 [INFO] (126/322) Scoring ethical clarity for NCT01790594
+2025-12-05 08:44:47,328 [INFO] Extracting text from icf_2\terminated\NCT01790594.pdf
+2025-12-05 08:44:51,995 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 08:44:52,001 [INFO] (127/322) Scoring ethical clarity for NCT01958593
+2025-12-05 08:44:52,002 [INFO] Extracting text from icf_2\terminated\NCT01958593.pdf
+2025-12-05 08:44:55,845 [INFO] ICF text is very long (52986 chars); truncating to 20000 characters
+2025-12-05 08:44:57,855 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 08:44:57,861 [INFO] (128/322) Scoring ethical clarity for NCT02089230
+2025-12-05 08:44:57,862 [INFO] Extracting text from icf_2\terminated\NCT02089230.pdf
+2025-12-05 08:46:15,128 [INFO] No text extracted from icf_2\terminated\NCT02089230.pdf; attempting OCR
+2025-12-05 08:46:15,130 [WARNING] OCR extraction failed for icf_2\terminated\NCT02089230.pdf: Unable to get page count. Is poppler installed and in PATH?
+2025-12-05 08:46:15,131 [WARNING] Failed to extract any text from icf_2\terminated\NCT02089230.pdf
+2025-12-05 08:46:15,131 [WARNING] No text extracted from icf_2\terminated\NCT02089230.pdf; ethical_clarity_score will be null       
+2025-12-05 08:46:15,131 [INFO] (129/322) Scoring ethical clarity for NCT02137837
+2025-12-05 08:46:15,132 [INFO] Extracting text from icf_2\terminated\NCT02137837.pdf
+2025-12-05 08:48:24,668 [INFO] No text extracted from icf_2\terminated\NCT02137837.pdf; attempting OCR
+2025-12-05 08:48:24,671 [WARNING] OCR extraction failed for icf_2\terminated\NCT02137837.pdf: Unable to get page count. Is poppler installed and in PATH?
+2025-12-05 08:48:24,672 [WARNING] Failed to extract any text from icf_2\terminated\NCT02137837.pdf
+2025-12-05 08:48:24,672 [WARNING] No text extracted from icf_2\terminated\NCT02137837.pdf; ethical_clarity_score will be null       
+2025-12-05 08:48:24,672 [INFO] (130/322) Scoring ethical clarity for NCT02224599
+2025-12-05 08:48:24,672 [INFO] Extracting text from icf_2\terminated\NCT02224599.pdf
+2025-12-05 08:48:26,805 [INFO] ICF text is very long (36688 chars); truncating to 20000 characters
+2025-12-05 08:48:29,435 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 08:48:29,441 [INFO] (131/322) Scoring ethical clarity for NCT02269670
+2025-12-05 08:48:29,442 [INFO] Extracting text from icf_2\terminated\NCT02269670.pdf
+2025-12-05 08:48:31,165 [INFO] ICF text is very long (32871 chars); truncating to 20000 characters
+2025-12-05 08:48:33,013 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 08:48:33,020 [INFO] (132/322) Scoring ethical clarity for NCT02343549
+2025-12-05 08:48:33,025 [INFO] Extracting text from icf_2\terminated\NCT02343549.pdf
+2025-12-05 08:48:33,089 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 08:48:33,091 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 08:48:33,093 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 08:48:33,095 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 08:48:35,141 [INFO] ICF text is very long (37604 chars); truncating to 20000 characters
+2025-12-05 08:48:37,820 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 08:48:37,825 [INFO] (133/322) Scoring ethical clarity for NCT02475369
+2025-12-05 08:48:37,826 [INFO] Extracting text from icf_2\terminated\NCT02475369.pdf
+2025-12-05 08:48:41,168 [INFO] ICF text is very long (47056 chars); truncating to 20000 characters
+2025-12-05 08:48:43,009 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 08:48:43,014 [INFO] (134/322) Scoring ethical clarity for NCT02521051
+2025-12-05 08:48:43,018 [INFO] Extracting text from icf_2\terminated\NCT02521051.pdf
+2025-12-05 08:48:47,578 [INFO] ICF text is very long (38957 chars); truncating to 20000 characters
+2025-12-05 08:48:50,004 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 08:48:50,008 [INFO] (135/322) Scoring ethical clarity for NCT02590588
+2025-12-05 08:48:50,008 [INFO] Extracting text from icf_2\terminated\NCT02590588.pdf
+2025-12-05 08:48:51,129 [INFO] ICF text is very long (25655 chars); truncating to 20000 characters
+2025-12-05 08:48:54,722 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 08:48:54,728 [INFO] (136/322) Scoring ethical clarity for NCT02605616
+2025-12-05 08:48:54,729 [INFO] Extracting text from icf_2\terminated\NCT02605616.pdf
+2025-12-05 08:48:58,882 [INFO] ICF text is very long (29283 chars); truncating to 20000 characters
+2025-12-05 08:49:01,177 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 08:49:01,183 [INFO] (137/322) Scoring ethical clarity for NCT02612194
+2025-12-05 08:49:01,185 [INFO] Extracting text from icf_2\terminated\NCT02612194.pdf
+2025-12-05 08:49:03,960 [INFO] ICF text is very long (26335 chars); truncating to 20000 characters
+2025-12-05 08:49:06,700 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 08:49:06,703 [INFO] (138/322) Scoring ethical clarity for NCT02650284
+2025-12-05 08:49:06,704 [INFO] Extracting text from icf_2\terminated\NCT02650284.pdf
+2025-12-05 08:49:10,086 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 08:49:10,089 [INFO] (139/322) Scoring ethical clarity for NCT02661646
+2025-12-05 08:49:10,091 [INFO] Extracting text from icf_2\terminated\NCT02661646.pdf
+2025-12-05 08:49:14,053 [INFO] ICF text is very long (26738 chars); truncating to 20000 characters
+2025-12-05 08:49:16,124 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 08:49:16,127 [INFO] (140/322) Scoring ethical clarity for NCT02694393
+2025-12-05 08:49:16,129 [INFO] Extracting text from icf_2\terminated\NCT02694393.pdf
+2025-12-05 08:49:22,199 [INFO] ICF text is very long (34547 chars); truncating to 20000 characters
+2025-12-05 08:49:24,626 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 08:49:24,631 [INFO] (141/322) Scoring ethical clarity for NCT02706353
+2025-12-05 08:49:24,632 [INFO] Extracting text from icf_2\terminated\NCT02706353.pdf
+2025-12-05 08:49:31,642 [INFO] ICF text is very long (40778 chars); truncating to 20000 characters
+2025-12-05 08:49:33,842 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 08:49:33,848 [INFO] (142/322) Scoring ethical clarity for NCT02706626
+2025-12-05 08:49:33,853 [INFO] Extracting text from icf_2\terminated\NCT02706626.pdf
+2025-12-05 08:49:38,688 [INFO] ICF text is very long (52215 chars); truncating to 20000 characters
+2025-12-05 08:49:40,910 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 08:49:40,918 [INFO] (143/322) Scoring ethical clarity for NCT02720211
+2025-12-05 08:49:40,923 [INFO] Extracting text from icf_2\terminated\NCT02720211.pdf
+2025-12-05 08:49:44,447 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 08:49:44,453 [INFO] (144/322) Scoring ethical clarity for NCT02721979
+2025-12-05 08:49:44,454 [INFO] Extracting text from icf_2\terminated\NCT02721979.pdf
+2025-12-05 08:49:48,980 [INFO] ICF text is very long (40217 chars); truncating to 20000 characters
+2025-12-05 08:49:51,051 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 08:49:51,056 [INFO] (145/322) Scoring ethical clarity for NCT02724631
+2025-12-05 08:49:51,057 [INFO] Extracting text from icf_2\terminated\NCT02724631.pdf
+2025-12-05 08:49:54,043 [INFO] ICF text is very long (27258 chars); truncating to 20000 characters
+2025-12-05 08:49:56,677 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 08:49:56,681 [INFO] (146/322) Scoring ethical clarity for NCT02755818
+2025-12-05 08:49:56,685 [INFO] Extracting text from icf_2\terminated\NCT02755818.pdf
+2025-12-05 08:50:00,286 [INFO] ICF text is very long (55532 chars); truncating to 20000 characters
+2025-12-05 08:50:02,623 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 08:50:02,628 [INFO] (147/322) Scoring ethical clarity for NCT02757326
+2025-12-05 08:50:02,629 [INFO] Extracting text from icf_2\terminated\NCT02757326.pdf
+2025-12-05 08:50:10,426 [INFO] ICF text is very long (32738 chars); truncating to 20000 characters
+2025-12-05 08:50:12,248 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 08:50:12,253 [INFO] (148/322) Scoring ethical clarity for NCT02787083
+2025-12-05 08:50:12,256 [INFO] Extracting text from icf_2\terminated\NCT02787083.pdf
+2025-12-05 08:50:12,329 [INFO] No text extracted from icf_2\terminated\NCT02787083.pdf; attempting OCR
+2025-12-05 08:50:12,332 [WARNING] OCR extraction failed for icf_2\terminated\NCT02787083.pdf: Unable to get page count. Is poppler installed and in PATH?
+2025-12-05 08:50:12,332 [WARNING] Failed to extract any text from icf_2\terminated\NCT02787083.pdf
+2025-12-05 08:50:12,332 [WARNING] No text extracted from icf_2\terminated\NCT02787083.pdf; ethical_clarity_score will be null       
+2025-12-05 08:50:12,332 [INFO] (149/322) Scoring ethical clarity for NCT02796300
+2025-12-05 08:50:12,333 [INFO] Extracting text from icf_2\terminated\NCT02796300.pdf
+2025-12-05 08:50:15,218 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 08:50:15,222 [INFO] (150/322) Scoring ethical clarity for NCT02844582
+2025-12-05 08:50:15,224 [INFO] Extracting text from icf_2\terminated\NCT02844582.pdf
+2025-12-05 08:50:22,684 [INFO] ICF text is very long (44156 chars); truncating to 20000 characters
+2025-12-05 08:50:24,742 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 08:50:24,747 [INFO] (151/322) Scoring ethical clarity for NCT02892201
+2025-12-05 08:50:24,749 [INFO] Extracting text from icf_2\terminated\NCT02892201.pdf
+2025-12-05 08:50:29,193 [INFO] ICF text is very long (195114 chars); truncating to 20000 characters
+2025-12-05 08:50:31,410 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 08:50:31,423 [INFO] (152/322) Scoring ethical clarity for NCT02924038
+2025-12-05 08:50:31,424 [INFO] Extracting text from icf_2\terminated\NCT02924038.pdf
+2025-12-05 08:50:34,958 [INFO] ICF text is very long (51031 chars); truncating to 20000 characters
+2025-12-05 08:50:37,018 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 08:50:37,025 [INFO] (153/322) Scoring ethical clarity for NCT02954159
+2025-12-05 08:50:37,030 [INFO] Extracting text from icf_2\terminated\NCT02954159.pdf
+2025-12-05 08:50:43,388 [INFO] ICF text is very long (39044 chars); truncating to 20000 characters
+2025-12-05 08:50:45,605 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 08:50:45,621 [INFO] (154/322) Scoring ethical clarity for NCT02975557
+2025-12-05 08:50:45,623 [INFO] Extracting text from icf_2\terminated\NCT02975557.pdf
+2025-12-05 08:50:50,241 [INFO] ICF text is very long (33875 chars); truncating to 20000 characters
+2025-12-05 08:50:52,287 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 08:50:52,292 [INFO] (155/322) Scoring ethical clarity for NCT02981082
+2025-12-05 08:50:52,300 [INFO] Extracting text from icf_2\terminated\NCT02981082.pdf
+2025-12-05 08:50:57,991 [INFO] ICF text is very long (44232 chars); truncating to 20000 characters
+2025-12-05 08:51:00,273 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 08:51:00,278 [INFO] (156/322) Scoring ethical clarity for NCT03007719
+2025-12-05 08:51:00,280 [INFO] Extracting text from icf_2\terminated\NCT03007719.pdf
+2025-12-05 08:51:06,172 [INFO] ICF text is very long (36069 chars); truncating to 20000 characters
+2025-12-05 08:51:08,158 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 08:51:08,168 [INFO] (157/322) Scoring ethical clarity for NCT03063203
+2025-12-05 08:51:08,232 [INFO] Extracting text from icf_2\terminated\NCT03063203.pdf
+2025-12-05 08:51:14,031 [INFO] ICF text is very long (46165 chars); truncating to 20000 characters
+2025-12-05 08:51:16,082 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 08:51:16,085 [INFO] (158/322) Scoring ethical clarity for NCT03121417
+2025-12-05 08:51:16,085 [INFO] Extracting text from icf_2\terminated\NCT03121417.pdf
+2025-12-05 08:51:21,736 [INFO] ICF text is very long (37469 chars); truncating to 20000 characters
+2025-12-05 08:51:24,745 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 08:51:24,749 [INFO] (159/322) Scoring ethical clarity for NCT03137537
+2025-12-05 08:51:24,751 [INFO] Extracting text from icf_2\terminated\NCT03137537.pdf
+2025-12-05 08:51:30,407 [INFO] ICF text is very long (38833 chars); truncating to 20000 characters
+2025-12-05 08:51:33,245 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 08:51:33,250 [INFO] (160/322) Scoring ethical clarity for NCT03153982
+2025-12-05 08:51:33,251 [INFO] Extracting text from icf_2\terminated\NCT03153982.pdf
+2025-12-05 08:51:37,288 [INFO] ICF text is very long (37408 chars); truncating to 20000 characters
+2025-12-05 08:51:40,310 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 08:51:40,314 [INFO] (161/322) Scoring ethical clarity for NCT03231228
+2025-12-05 08:51:40,358 [INFO] Extracting text from icf_2\terminated\NCT03231228.pdf
+2025-12-05 08:51:44,292 [INFO] ICF text is very long (28874 chars); truncating to 20000 characters
+2025-12-05 08:51:46,356 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 08:51:46,360 [INFO] (162/322) Scoring ethical clarity for NCT03232892
+2025-12-05 08:51:46,365 [INFO] Extracting text from icf_2\terminated\NCT03232892.pdf
+2025-12-05 08:51:50,711 [INFO] ICF text is very long (44414 chars); truncating to 20000 characters
+2025-12-05 08:51:53,626 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 08:51:53,633 [INFO] (163/322) Scoring ethical clarity for NCT03257722
+2025-12-05 08:51:53,637 [INFO] Extracting text from icf_2\terminated\NCT03257722.pdf
+2025-12-05 08:57:32,119 [INFO] No text extracted from icf_2\terminated\NCT03257722.pdf; attempting OCR
+2025-12-05 08:57:32,122 [WARNING] OCR extraction failed for icf_2\terminated\NCT03257722.pdf: Unable to get page count. Is poppler installed and in PATH?
+2025-12-05 08:57:32,123 [WARNING] Failed to extract any text from icf_2\terminated\NCT03257722.pdf
+2025-12-05 08:57:32,123 [WARNING] No text extracted from icf_2\terminated\NCT03257722.pdf; ethical_clarity_score will be null       
+2025-12-05 08:57:32,123 [INFO] (164/322) Scoring ethical clarity for NCT03279731
+2025-12-05 08:57:32,124 [INFO] Extracting text from icf_2\terminated\NCT03279731.pdf
+2025-12-05 08:57:36,922 [INFO] ICF text is very long (35908 chars); truncating to 20000 characters
+2025-12-05 08:57:38,832 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 08:57:38,835 [INFO] (165/322) Scoring ethical clarity for NCT03280121
+2025-12-05 08:57:38,839 [INFO] Extracting text from icf_2\terminated\NCT03280121.pdf
+2025-12-05 09:00:12,602 [INFO] No text extracted from icf_2\terminated\NCT03280121.pdf; attempting OCR
+2025-12-05 09:00:12,604 [WARNING] OCR extraction failed for icf_2\terminated\NCT03280121.pdf: Unable to get page count. Is poppler installed and in PATH?
+2025-12-05 09:00:12,604 [WARNING] Failed to extract any text from icf_2\terminated\NCT03280121.pdf
+2025-12-05 09:00:12,604 [WARNING] No text extracted from icf_2\terminated\NCT03280121.pdf; ethical_clarity_score will be null       
+2025-12-05 09:00:12,604 [INFO] (166/322) Scoring ethical clarity for NCT03286114
+2025-12-05 09:00:12,605 [INFO] Extracting text from icf_2\terminated\NCT03286114.pdf
+2025-12-05 09:00:15,076 [INFO] ICF text is very long (57062 chars); truncating to 20000 characters
+2025-12-05 09:00:19,606 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:00:19,610 [INFO] (167/322) Scoring ethical clarity for NCT03287947
+2025-12-05 09:00:19,615 [INFO] Extracting text from icf_2\terminated\NCT03287947.pdf
+2025-12-05 09:00:21,750 [INFO] ICF text is very long (30363 chars); truncating to 20000 characters
+2025-12-05 09:00:25,440 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:00:25,444 [INFO] (168/322) Scoring ethical clarity for NCT03316573
+2025-12-05 09:00:25,445 [INFO] Extracting text from icf_2\terminated\NCT03316573.pdf
+2025-12-05 09:00:27,918 [INFO] ICF text is very long (54692 chars); truncating to 20000 characters
+2025-12-05 09:00:33,533 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:00:33,539 [INFO] (169/322) Scoring ethical clarity for NCT03336372
+2025-12-05 09:00:33,541 [INFO] Extracting text from icf_2\terminated\NCT03336372.pdf
+2025-12-05 09:00:36,558 [INFO] ICF text is very long (37525 chars); truncating to 20000 characters
+2025-12-05 09:00:39,167 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:00:39,172 [INFO] (170/322) Scoring ethical clarity for NCT03340103
+2025-12-05 09:00:39,173 [INFO] Extracting text from icf_2\terminated\NCT03340103.pdf
+2025-12-05 09:00:42,553 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:00:42,557 [INFO] (171/322) Scoring ethical clarity for NCT03349476
+2025-12-05 09:00:42,558 [INFO] Extracting text from icf_2\terminated\NCT03349476.pdf
+2025-12-05 09:00:44,232 [INFO] ICF text is very long (28915 chars); truncating to 20000 characters
+2025-12-05 09:00:50,122 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:00:50,128 [INFO] (172/322) Scoring ethical clarity for NCT03361189
+2025-12-05 09:00:50,132 [INFO] Extracting text from icf_2\terminated\NCT03361189.pdf
+2025-12-05 09:00:52,307 [INFO] ICF text is very long (39648 chars); truncating to 20000 characters
+2025-12-05 09:00:59,957 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:00:59,963 [INFO] (173/322) Scoring ethical clarity for NCT03369756
+2025-12-05 09:00:59,968 [INFO] Extracting text from icf_2\terminated\NCT03369756.pdf
+2025-12-05 09:01:02,178 [INFO] ICF text is very long (23698 chars); truncating to 20000 characters
+2025-12-05 09:01:04,460 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:01:04,464 [INFO] (174/322) Scoring ethical clarity for NCT03389893
+2025-12-05 09:01:04,466 [INFO] Extracting text from icf_2\terminated\NCT03389893.pdf
+2025-12-05 09:01:10,732 [INFO] ICF text is very long (53472 chars); truncating to 20000 characters
+2025-12-05 09:01:12,958 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:01:12,961 [INFO] (175/322) Scoring ethical clarity for NCT03420846
+2025-12-05 09:01:12,963 [INFO] Extracting text from icf_2\terminated\NCT03420846.pdf
+2025-12-05 09:01:16,132 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:01:16,137 [INFO] (176/322) Scoring ethical clarity for NCT03432897
+2025-12-05 09:01:16,138 [INFO] Extracting text from icf_2\terminated\NCT03432897.pdf
+2025-12-05 09:04:10,824 [INFO] No text extracted from icf_2\terminated\NCT03432897.pdf; attempting OCR
+2025-12-05 09:04:10,828 [WARNING] OCR extraction failed for icf_2\terminated\NCT03432897.pdf: Unable to get page count. Is poppler installed and in PATH?
+2025-12-05 09:04:10,828 [WARNING] Failed to extract any text from icf_2\terminated\NCT03432897.pdf
+2025-12-05 09:04:10,828 [WARNING] No text extracted from icf_2\terminated\NCT03432897.pdf; ethical_clarity_score will be null       
+2025-12-05 09:04:10,828 [INFO] (177/322) Scoring ethical clarity for NCT03461354
+2025-12-05 09:04:10,829 [INFO] Extracting text from icf_2\terminated\NCT03461354.pdf
+2025-12-05 09:04:14,211 [INFO] ICF text is very long (23723 chars); truncating to 20000 characters
+2025-12-05 09:04:19,428 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:04:19,431 [INFO] (178/322) Scoring ethical clarity for NCT03464851
+2025-12-05 09:04:19,431 [INFO] Extracting text from icf_2\terminated\NCT03464851.pdf
+2025-12-05 09:04:23,161 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:04:23,167 [INFO] (179/322) Scoring ethical clarity for NCT03514017
+2025-12-05 09:04:23,168 [INFO] Extracting text from icf_2\terminated\NCT03514017.pdf
+2025-12-05 09:04:30,801 [INFO] ICF text is very long (56602 chars); truncating to 20000 characters
+2025-12-05 09:04:35,408 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:04:35,411 [INFO] (180/322) Scoring ethical clarity for NCT03532425
+2025-12-05 09:04:35,412 [INFO] Extracting text from icf_2\terminated\NCT03532425.pdf
+2025-12-05 09:04:41,452 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:04:41,457 [INFO] (181/322) Scoring ethical clarity for NCT03570476
+2025-12-05 09:04:41,459 [INFO] Extracting text from icf_2\terminated\NCT03570476.pdf
+2025-12-05 09:04:45,295 [INFO] ICF text is very long (35437 chars); truncating to 20000 characters
+2025-12-05 09:04:49,235 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:04:49,241 [INFO] (182/322) Scoring ethical clarity for NCT03574818
+2025-12-05 09:04:49,245 [INFO] Extracting text from icf_2\terminated\NCT03574818.pdf
+2025-12-05 09:06:52,813 [INFO] No text extracted from icf_2\terminated\NCT03574818.pdf; attempting OCR
+2025-12-05 09:06:52,816 [WARNING] OCR extraction failed for icf_2\terminated\NCT03574818.pdf: Unable to get page count. Is poppler installed and in PATH?
+2025-12-05 09:06:52,816 [WARNING] Failed to extract any text from icf_2\terminated\NCT03574818.pdf
+2025-12-05 09:06:52,817 [WARNING] No text extracted from icf_2\terminated\NCT03574818.pdf; ethical_clarity_score will be null       
+2025-12-05 09:06:52,817 [INFO] (183/322) Scoring ethical clarity for NCT03575975
+2025-12-05 09:06:52,817 [INFO] Extracting text from icf_2\terminated\NCT03575975.pdf
+2025-12-05 09:06:57,038 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:06:57,042 [INFO] (184/322) Scoring ethical clarity for NCT03627403
+2025-12-05 09:06:57,044 [INFO] Extracting text from icf_2\terminated\NCT03627403.pdf
+2025-12-05 09:07:01,581 [INFO] ICF text is very long (36159 chars); truncating to 20000 characters
+2025-12-05 09:07:04,718 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:07:04,723 [INFO] (185/322) Scoring ethical clarity for NCT03638947
+2025-12-05 09:07:04,725 [INFO] Extracting text from icf_2\terminated\NCT03638947.pdf
+2025-12-05 09:07:09,529 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:07:09,536 [INFO] (186/322) Scoring ethical clarity for NCT03642990
+2025-12-05 09:07:09,538 [INFO] Extracting text from icf_2\terminated\NCT03642990.pdf
+2025-12-05 09:07:09,674 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 09:07:09,678 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 09:07:12,144 [INFO] ICF text is very long (20891 chars); truncating to 20000 characters
+2025-12-05 09:07:14,748 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:07:14,754 [INFO] (187/322) Scoring ethical clarity for NCT03651076
+2025-12-05 09:07:14,755 [INFO] Extracting text from icf_2\terminated\NCT03651076.pdf
+2025-12-05 09:12:15,156 [INFO] No text extracted from icf_2\terminated\NCT03651076.pdf; attempting OCR
+2025-12-05 09:12:15,160 [WARNING] OCR extraction failed for icf_2\terminated\NCT03651076.pdf: Unable to get page count. Is poppler installed and in PATH?
+2025-12-05 09:12:15,160 [WARNING] Failed to extract any text from icf_2\terminated\NCT03651076.pdf
+2025-12-05 09:12:15,161 [WARNING] No text extracted from icf_2\terminated\NCT03651076.pdf; ethical_clarity_score will be null       
+2025-12-05 09:12:15,161 [INFO] (188/322) Scoring ethical clarity for NCT03660930
+2025-12-05 09:12:15,162 [INFO] Extracting text from icf_2\terminated\NCT03660930.pdf
+2025-12-05 09:12:23,279 [INFO] ICF text is very long (47644 chars); truncating to 20000 characters
+2025-12-05 09:12:26,379 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:12:26,384 [INFO] (189/322) Scoring ethical clarity for NCT03670030
+2025-12-05 09:12:26,386 [INFO] Extracting text from icf_2\terminated\NCT03670030.pdf
+2025-12-05 09:12:29,564 [INFO] ICF text is very long (30150 chars); truncating to 20000 characters
+2025-12-05 09:12:32,309 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:12:32,313 [INFO] (190/322) Scoring ethical clarity for NCT03670069
+2025-12-05 09:12:32,314 [INFO] Extracting text from icf_2\terminated\NCT03670069.pdf
+2025-12-05 09:12:37,106 [INFO] ICF text is very long (39924 chars); truncating to 20000 characters
+2025-12-05 09:12:39,991 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:12:39,997 [INFO] (191/322) Scoring ethical clarity for NCT03678948
+2025-12-05 09:12:39,998 [INFO] Extracting text from icf_2\terminated\NCT03678948.pdf
+2025-12-05 09:12:43,680 [INFO] ICF text is very long (24235 chars); truncating to 20000 characters
+2025-12-05 09:12:45,925 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:12:45,930 [INFO] (192/322) Scoring ethical clarity for NCT03705169
+2025-12-05 09:12:45,935 [INFO] Extracting text from icf_2\terminated\NCT03705169.pdf
+2025-12-05 09:16:28,453 [INFO] No text extracted from icf_2\terminated\NCT03705169.pdf; attempting OCR
+2025-12-05 09:16:28,458 [WARNING] OCR extraction failed for icf_2\terminated\NCT03705169.pdf: Unable to get page count. Is poppler installed and in PATH?
+2025-12-05 09:16:28,458 [WARNING] Failed to extract any text from icf_2\terminated\NCT03705169.pdf
+2025-12-05 09:16:28,459 [WARNING] No text extracted from icf_2\terminated\NCT03705169.pdf; ethical_clarity_score will be null       
+2025-12-05 09:16:28,459 [INFO] (193/322) Scoring ethical clarity for NCT03711318
+2025-12-05 09:16:28,461 [INFO] Extracting text from icf_2\terminated\NCT03711318.pdf
+2025-12-05 09:17:13,119 [INFO] No text extracted from icf_2\terminated\NCT03711318.pdf; attempting OCR
+2025-12-05 09:17:13,123 [WARNING] OCR extraction failed for icf_2\terminated\NCT03711318.pdf: Unable to get page count. Is poppler installed and in PATH?
+2025-12-05 09:17:13,124 [WARNING] Failed to extract any text from icf_2\terminated\NCT03711318.pdf
+2025-12-05 09:17:13,124 [WARNING] No text extracted from icf_2\terminated\NCT03711318.pdf; ethical_clarity_score will be null       
+2025-12-05 09:17:13,124 [INFO] (194/322) Scoring ethical clarity for NCT03714555
+2025-12-05 09:17:13,127 [INFO] Extracting text from icf_2\terminated\NCT03714555.pdf
+2025-12-05 09:17:19,484 [INFO] ICF text is very long (57687 chars); truncating to 20000 characters
+2025-12-05 09:17:23,955 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:17:23,960 [INFO] (195/322) Scoring ethical clarity for NCT03747484
+2025-12-05 09:17:23,961 [INFO] Extracting text from icf_2\terminated\NCT03747484.pdf
+2025-12-05 09:17:29,735 [INFO] ICF text is very long (54432 chars); truncating to 20000 characters
+2025-12-05 09:17:32,139 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:17:32,143 [INFO] (196/322) Scoring ethical clarity for NCT03759340
+2025-12-05 09:17:32,144 [INFO] Extracting text from icf_2\terminated\NCT03759340.pdf
+2025-12-05 09:17:35,641 [INFO] ICF text is very long (28546 chars); truncating to 20000 characters
+2025-12-05 09:17:38,045 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:17:38,048 [INFO] (197/322) Scoring ethical clarity for NCT03817606
+2025-12-05 09:17:38,048 [INFO] Extracting text from icf_2\terminated\NCT03817606.pdf
+2025-12-05 09:17:46,278 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:17:46,282 [INFO] (198/322) Scoring ethical clarity for NCT03901573
+2025-12-05 09:17:46,285 [INFO] Extracting text from icf_2\terminated\NCT03901573.pdf
+2025-12-05 09:17:48,706 [INFO] ICF text is very long (22671 chars); truncating to 20000 characters
+2025-12-05 09:17:52,075 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:17:52,077 [INFO] (199/322) Scoring ethical clarity for NCT03912818
+2025-12-05 09:17:52,077 [INFO] Extracting text from icf_2\terminated\NCT03912818.pdf
+2025-12-05 09:18:09,850 [INFO] ICF text is very long (95476 chars); truncating to 20000 characters
+2025-12-05 09:18:12,778 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:18:12,785 [INFO] (200/322) Scoring ethical clarity for NCT03980249
+2025-12-05 09:18:12,787 [INFO] Extracting text from icf_2\terminated\NCT03980249.pdf
+2025-12-05 09:18:17,924 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:18:17,928 [INFO] (201/322) Scoring ethical clarity for NCT03988842
+2025-12-05 09:18:17,929 [INFO] Extracting text from icf_2\terminated\NCT03988842.pdf
+2025-12-05 09:18:22,931 [INFO] ICF text is very long (41672 chars); truncating to 20000 characters
+2025-12-05 09:18:25,592 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:18:25,596 [INFO] (202/322) Scoring ethical clarity for NCT03999515
+2025-12-05 09:18:25,598 [INFO] Extracting text from icf_2\terminated\NCT03999515.pdf
+2025-12-05 09:18:31,257 [INFO] ICF text is very long (53517 chars); truncating to 20000 characters
+2025-12-05 09:18:33,692 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:18:33,698 [INFO] (203/322) Scoring ethical clarity for NCT04003896
+2025-12-05 09:18:33,700 [INFO] Extracting text from icf_2\terminated\NCT04003896.pdf
+2025-12-05 09:18:41,379 [INFO] ICF text is very long (41801 chars); truncating to 20000 characters
+2025-12-05 09:18:50,994 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:18:50,998 [INFO] (204/322) Scoring ethical clarity for NCT04007094
+2025-12-05 09:18:51,000 [INFO] Extracting text from icf_2\terminated\NCT04007094.pdf
+2025-12-05 09:18:56,392 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:18:56,398 [INFO] (205/322) Scoring ethical clarity for NCT04017910
+2025-12-05 09:18:56,399 [INFO] Extracting text from icf_2\terminated\NCT04017910.pdf
+2025-12-05 09:18:58,888 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:18:58,892 [INFO] (206/322) Scoring ethical clarity for NCT04019288
+2025-12-05 09:18:58,893 [INFO] Extracting text from icf_2\terminated\NCT04019288.pdf
+2025-12-05 09:19:03,759 [INFO] ICF text is very long (29818 chars); truncating to 20000 characters
+2025-12-05 09:19:06,871 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:19:06,876 [INFO] (207/322) Scoring ethical clarity for NCT04051996
+2025-12-05 09:19:06,877 [INFO] Extracting text from icf_2\terminated\NCT04051996.pdf
+2025-12-05 09:19:06,963 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 09:19:13,618 [INFO] ICF text is very long (64171 chars); truncating to 20000 characters
+2025-12-05 09:19:16,397 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:19:16,405 [INFO] (208/322) Scoring ethical clarity for NCT04070157
+2025-12-05 09:19:16,416 [INFO] Extracting text from icf_2\terminated\NCT04070157.pdf
+2025-12-05 09:19:16,628 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 09:19:16,634 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 09:19:16,640 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 09:19:17,061 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 09:19:22,061 [INFO] ICF text is very long (36193 chars); truncating to 20000 characters
+2025-12-05 09:19:24,769 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:19:24,774 [INFO] (209/322) Scoring ethical clarity for NCT04078191
+2025-12-05 09:19:24,775 [INFO] Extracting text from icf_2\terminated\NCT04078191.pdf
+2025-12-05 09:19:27,378 [INFO] ICF text is very long (24031 chars); truncating to 20000 characters
+2025-12-05 09:19:30,111 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:19:30,112 [INFO] (210/322) Scoring ethical clarity for NCT04089761
+2025-12-05 09:19:30,113 [INFO] Extracting text from icf_2\terminated\NCT04089761.pdf
+2025-12-05 09:19:31,517 [INFO] ICF text is very long (21891 chars); truncating to 20000 characters
+2025-12-05 09:19:33,801 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:19:33,806 [INFO] (211/322) Scoring ethical clarity for NCT04095039
+2025-12-05 09:19:33,807 [INFO] Extracting text from icf_2\terminated\NCT04095039.pdf
+2025-12-05 09:19:38,613 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:19:38,616 [INFO] (212/322) Scoring ethical clarity for NCT04108481
+2025-12-05 09:19:38,617 [INFO] Extracting text from icf_2\terminated\NCT04108481.pdf
+2025-12-05 09:19:43,576 [INFO] ICF text is very long (46815 chars); truncating to 20000 characters
+2025-12-05 09:19:45,988 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:19:45,992 [INFO] (213/322) Scoring ethical clarity for NCT04111497
+2025-12-05 09:19:45,994 [INFO] Extracting text from icf_2\terminated\NCT04111497.pdf
+2025-12-05 09:19:48,890 [INFO] ICF text is very long (24562 chars); truncating to 20000 characters
+2025-12-05 09:19:51,953 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:19:51,959 [INFO] (214/322) Scoring ethical clarity for NCT04123093
+2025-12-05 09:19:51,960 [INFO] Extracting text from icf_2\terminated\NCT04123093.pdf
+2025-12-05 09:19:57,710 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:19:57,715 [INFO] (215/322) Scoring ethical clarity for NCT04125745
+2025-12-05 09:19:57,716 [INFO] Extracting text from icf_2\terminated\NCT04125745.pdf
+2025-12-05 09:20:01,995 [INFO] ICF text is very long (51055 chars); truncating to 20000 characters
+2025-12-05 09:20:05,055 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:20:05,182 [INFO] (216/322) Scoring ethical clarity for NCT04134494
+2025-12-05 09:20:05,187 [INFO] Extracting text from icf_2\terminated\NCT04134494.pdf
+2025-12-05 09:20:06,704 [INFO] ICF text is very long (36409 chars); truncating to 20000 characters
+2025-12-05 09:20:10,666 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:20:10,671 [INFO] (217/322) Scoring ethical clarity for NCT04155840
+2025-12-05 09:20:10,672 [INFO] Extracting text from icf_2\terminated\NCT04155840.pdf
+2025-12-05 09:20:14,985 [INFO] ICF text is very long (30467 chars); truncating to 20000 characters
+2025-12-05 09:20:17,567 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:20:17,571 [INFO] (218/322) Scoring ethical clarity for NCT04156828
+2025-12-05 09:20:17,571 [INFO] Extracting text from icf_2\terminated\NCT04156828.pdf
+2025-12-05 09:20:22,480 [INFO] ICF text is very long (31393 chars); truncating to 20000 characters
+2025-12-05 09:20:25,413 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:20:25,416 [INFO] (219/322) Scoring ethical clarity for NCT04190056
+2025-12-05 09:20:25,417 [INFO] Extracting text from icf_2\terminated\NCT04190056.pdf
+2025-12-05 09:20:29,681 [INFO] ICF text is very long (55201 chars); truncating to 20000 characters
+2025-12-05 09:20:33,506 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:20:33,509 [INFO] (220/322) Scoring ethical clarity for NCT04194528
+2025-12-05 09:20:33,509 [INFO] Extracting text from icf_2\terminated\NCT04194528.pdf
+2025-12-05 09:21:45,010 [INFO] No text extracted from icf_2\terminated\NCT04194528.pdf; attempting OCR
+2025-12-05 09:21:45,024 [WARNING] OCR extraction failed for icf_2\terminated\NCT04194528.pdf: Unable to get page count. Is poppler installed and in PATH?
+2025-12-05 09:21:45,025 [WARNING] Failed to extract any text from icf_2\terminated\NCT04194528.pdf
+2025-12-05 09:21:45,025 [WARNING] No text extracted from icf_2\terminated\NCT04194528.pdf; ethical_clarity_score will be null       
+2025-12-05 09:21:45,025 [INFO] (221/322) Scoring ethical clarity for NCT04198818
+2025-12-05 09:21:45,025 [INFO] Extracting text from icf_2\terminated\NCT04198818.pdf
+2025-12-05 09:21:49,650 [INFO] ICF text is very long (80028 chars); truncating to 20000 characters
+2025-12-05 09:21:53,282 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:21:53,287 [INFO] (222/322) Scoring ethical clarity for NCT04200651
+2025-12-05 09:21:53,288 [INFO] Extracting text from icf_2\terminated\NCT04200651.pdf
+2025-12-05 09:21:54,673 [INFO] ICF text is very long (22098 chars); truncating to 20000 characters
+2025-12-05 09:21:56,757 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:21:56,761 [INFO] (223/322) Scoring ethical clarity for NCT04220229
+2025-12-05 09:21:56,761 [INFO] Extracting text from icf_2\terminated\NCT04220229.pdf
+2025-12-05 09:21:59,161 [INFO] ICF text is very long (45418 chars); truncating to 20000 characters
+2025-12-05 09:22:01,361 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:22:01,364 [INFO] (224/322) Scoring ethical clarity for NCT04227405
+2025-12-05 09:22:01,364 [INFO] Extracting text from icf_2\terminated\NCT04227405.pdf
+2025-12-05 09:22:02,634 [INFO] ICF text is very long (27361 chars); truncating to 20000 characters
+2025-12-05 09:22:05,166 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:22:05,172 [INFO] (225/322) Scoring ethical clarity for NCT04237584
+2025-12-05 09:22:05,173 [INFO] Extracting text from icf_2\terminated\NCT04237584.pdf
+2025-12-05 09:22:07,026 [INFO] ICF text is very long (37898 chars); truncating to 20000 characters
+2025-12-05 09:22:09,563 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:22:09,567 [INFO] (226/322) Scoring ethical clarity for NCT04240210
+2025-12-05 09:22:09,568 [INFO] Extracting text from icf_2\terminated\NCT04240210.pdf
+2025-12-05 09:22:09,681 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 09:22:09,684 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 09:22:09,685 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 09:22:09,688 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 09:22:09,690 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 09:22:09,783 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 09:22:10,141 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 09:22:11,956 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 09:22:12,032 [INFO] ICF text is very long (48437 chars); truncating to 20000 characters
+2025-12-05 09:22:14,468 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:22:14,474 [INFO] (227/322) Scoring ethical clarity for NCT04242173
+2025-12-05 09:22:14,475 [INFO] Extracting text from icf_2\terminated\NCT04242173.pdf
+2025-12-05 09:22:16,860 [INFO] ICF text is very long (50843 chars); truncating to 20000 characters
+2025-12-05 09:22:19,911 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:22:19,917 [INFO] (228/322) Scoring ethical clarity for NCT04261738
+2025-12-05 09:22:19,918 [INFO] Extracting text from icf_2\terminated\NCT04261738.pdf
+2025-12-05 09:22:21,428 [INFO] ICF text is very long (22212 chars); truncating to 20000 characters
+2025-12-05 09:22:23,901 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:22:23,906 [INFO] (229/322) Scoring ethical clarity for NCT04264156
+2025-12-05 09:22:23,910 [INFO] Extracting text from icf_2\terminated\NCT04264156.pdf
+2025-12-05 09:22:26,153 [INFO] ICF text is very long (38210 chars); truncating to 20000 characters
+2025-12-05 09:22:28,813 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:22:28,817 [INFO] (230/322) Scoring ethical clarity for NCT04272242
+2025-12-05 09:22:28,817 [INFO] Extracting text from icf_2\terminated\NCT04272242.pdf
+2025-12-05 09:24:14,642 [INFO] No text extracted from icf_2\terminated\NCT04272242.pdf; attempting OCR
+2025-12-05 09:24:14,648 [WARNING] OCR extraction failed for icf_2\terminated\NCT04272242.pdf: Unable to get page count. Is poppler installed and in PATH?
+2025-12-05 09:24:14,649 [WARNING] Failed to extract any text from icf_2\terminated\NCT04272242.pdf
+2025-12-05 09:24:14,649 [WARNING] No text extracted from icf_2\terminated\NCT04272242.pdf; ethical_clarity_score will be null       
+2025-12-05 09:24:14,650 [INFO] (231/322) Scoring ethical clarity for NCT04298983
+2025-12-05 09:24:14,651 [INFO] Extracting text from icf_2\terminated\NCT04298983.pdf
+2025-12-05 09:24:17,221 [INFO] ICF text is very long (35132 chars); truncating to 20000 characters
+2025-12-05 09:24:19,599 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:24:19,602 [INFO] (232/322) Scoring ethical clarity for NCT04305236
+2025-12-05 09:24:19,602 [INFO] Extracting text from icf_2\terminated\NCT04305236.pdf
+2025-12-05 09:27:12,296 [INFO] No text extracted from icf_2\terminated\NCT04305236.pdf; attempting OCR
+2025-12-05 09:27:12,302 [WARNING] OCR extraction failed for icf_2\terminated\NCT04305236.pdf: Unable to get page count. Is poppler installed and in PATH?
+2025-12-05 09:27:12,303 [WARNING] Failed to extract any text from icf_2\terminated\NCT04305236.pdf
+2025-12-05 09:27:12,303 [WARNING] No text extracted from icf_2\terminated\NCT04305236.pdf; ethical_clarity_score will be null       
+2025-12-05 09:27:12,304 [INFO] (233/322) Scoring ethical clarity for NCT04317586
+2025-12-05 09:27:12,305 [INFO] Extracting text from icf_2\terminated\NCT04317586.pdf
+2025-12-05 09:27:16,557 [INFO] ICF text is very long (20591 chars); truncating to 20000 characters
+2025-12-05 09:27:18,150 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:27:18,153 [INFO] (234/322) Scoring ethical clarity for NCT04336943
+2025-12-05 09:27:18,154 [INFO] Extracting text from icf_2\terminated\NCT04336943.pdf
+2025-12-05 09:27:24,100 [INFO] ICF text is very long (44430 chars); truncating to 20000 characters
+2025-12-05 09:27:26,160 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:27:26,166 [INFO] (235/322) Scoring ethical clarity for NCT04358068
+2025-12-05 09:27:26,167 [INFO] Extracting text from icf_2\terminated\NCT04358068.pdf
+2025-12-05 09:27:30,854 [INFO] ICF text is very long (40074 chars); truncating to 20000 characters
+2025-12-05 09:27:33,392 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:27:33,396 [INFO] (236/322) Scoring ethical clarity for NCT04372927
+2025-12-05 09:27:33,398 [INFO] Extracting text from icf_2\terminated\NCT04372927.pdf
+2025-12-05 09:27:36,266 [INFO] ICF text is very long (25489 chars); truncating to 20000 characters
+2025-12-05 09:27:39,736 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:27:39,742 [INFO] (237/322) Scoring ethical clarity for NCT04375085
+2025-12-05 09:27:39,744 [INFO] Extracting text from icf_2\terminated\NCT04375085.pdf
+2025-12-05 09:28:33,292 [INFO] No text extracted from icf_2\terminated\NCT04375085.pdf; attempting OCR
+2025-12-05 09:28:33,299 [WARNING] OCR extraction failed for icf_2\terminated\NCT04375085.pdf: Unable to get page count. Is poppler installed and in PATH?
+2025-12-05 09:28:33,300 [WARNING] Failed to extract any text from icf_2\terminated\NCT04375085.pdf
+2025-12-05 09:28:33,302 [WARNING] No text extracted from icf_2\terminated\NCT04375085.pdf; ethical_clarity_score will be null       
+2025-12-05 09:28:33,303 [INFO] (238/322) Scoring ethical clarity for NCT04401410
+2025-12-05 09:28:33,336 [INFO] Extracting text from icf_2\terminated\NCT04401410.pdf
+2025-12-05 09:28:35,648 [INFO] ICF text is very long (31965 chars); truncating to 20000 characters
+2025-12-05 09:28:37,613 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:28:37,618 [INFO] (239/322) Scoring ethical clarity for NCT04407442
+2025-12-05 09:28:37,618 [INFO] Extracting text from icf_2\terminated\NCT04407442.pdf
+2025-12-05 09:28:44,098 [INFO] ICF text is very long (69661 chars); truncating to 20000 characters
+2025-12-05 09:28:46,599 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:28:46,605 [INFO] (240/322) Scoring ethical clarity for NCT04441138
+2025-12-05 09:28:46,606 [INFO] Extracting text from icf_2\terminated\NCT04441138.pdf
+2025-12-05 09:28:50,371 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:28:50,375 [INFO] (241/322) Scoring ethical clarity for NCT04442581
+2025-12-05 09:28:50,377 [INFO] Extracting text from icf_2\terminated\NCT04442581.pdf
+2025-12-05 09:28:56,708 [INFO] ICF text is very long (43300 chars); truncating to 20000 characters
+2025-12-05 09:28:58,874 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:28:58,878 [INFO] (242/322) Scoring ethical clarity for NCT04497038
+2025-12-05 09:28:58,880 [INFO] Extracting text from icf_2\terminated\NCT04497038.pdf
+2025-12-05 09:29:04,837 [INFO] ICF text is very long (56188 chars); truncating to 20000 characters
+2025-12-05 09:29:07,168 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:29:07,172 [INFO] (243/322) Scoring ethical clarity for NCT04504331
+2025-12-05 09:29:07,172 [INFO] Extracting text from icf_2\terminated\NCT04504331.pdf
+2025-12-05 09:29:16,794 [INFO] ICF text is very long (93841 chars); truncating to 20000 characters
+2025-12-05 09:29:19,453 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:29:19,457 [INFO] (244/322) Scoring ethical clarity for NCT04526288
+2025-12-05 09:29:19,460 [INFO] Extracting text from icf_2\terminated\NCT04526288.pdf
+2025-12-05 09:29:21,391 [INFO] ICF text is very long (24838 chars); truncating to 20000 characters
+2025-12-05 09:29:23,642 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:29:23,643 [INFO] (245/322) Scoring ethical clarity for NCT04536077
+2025-12-05 09:29:23,643 [INFO] Extracting text from icf_2\terminated\NCT04536077.pdf
+2025-12-05 09:29:23,679 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 09:29:23,680 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 09:29:23,681 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 09:29:23,689 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 09:29:23,794 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 09:29:25,002 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 09:29:25,067 [INFO] ICF text is very long (43374 chars); truncating to 20000 characters
+2025-12-05 09:29:27,033 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:29:27,037 [INFO] (246/322) Scoring ethical clarity for NCT04544410
+2025-12-05 09:29:27,038 [INFO] Extracting text from icf_2\terminated\NCT04544410.pdf
+2025-12-05 09:29:35,862 [INFO] ICF text is very long (76948 chars); truncating to 20000 characters
+2025-12-05 09:29:38,486 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:29:38,491 [INFO] (247/322) Scoring ethical clarity for NCT04551092
+2025-12-05 09:29:38,493 [INFO] Extracting text from icf_2\terminated\NCT04551092.pdf
+2025-12-05 09:29:41,073 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:29:41,076 [INFO] (248/322) Scoring ethical clarity for NCT04556084
+2025-12-05 09:29:41,077 [INFO] Extracting text from icf_2\terminated\NCT04556084.pdf
+2025-12-05 09:29:48,262 [INFO] ICF text is very long (48128 chars); truncating to 20000 characters
+2025-12-05 09:29:50,313 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:29:50,317 [INFO] (249/322) Scoring ethical clarity for NCT04558125
+2025-12-05 09:29:50,318 [INFO] Extracting text from icf_2\terminated\NCT04558125.pdf
+2025-12-05 09:29:54,164 [INFO] ICF text is very long (39712 chars); truncating to 20000 characters
+2025-12-05 09:29:56,902 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:29:56,907 [INFO] (250/322) Scoring ethical clarity for NCT04582864
+2025-12-05 09:29:56,908 [INFO] Extracting text from icf_2\terminated\NCT04582864.pdf
+2025-12-05 09:30:03,291 [INFO] ICF text is very long (54428 chars); truncating to 20000 characters
+2025-12-05 09:30:06,013 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:30:06,017 [INFO] (251/322) Scoring ethical clarity for NCT04598321
+2025-12-05 09:30:06,018 [INFO] Extracting text from icf_2\terminated\NCT04598321.pdf
+2025-12-05 09:32:22,736 [INFO] No text extracted from icf_2\terminated\NCT04598321.pdf; attempting OCR
+2025-12-05 09:32:22,741 [WARNING] OCR extraction failed for icf_2\terminated\NCT04598321.pdf: Unable to get page count. Is poppler installed and in PATH?
+2025-12-05 09:32:22,741 [WARNING] Failed to extract any text from icf_2\terminated\NCT04598321.pdf
+2025-12-05 09:32:22,742 [WARNING] No text extracted from icf_2\terminated\NCT04598321.pdf; ethical_clarity_score will be null       
+2025-12-05 09:32:22,742 [INFO] (252/322) Scoring ethical clarity for NCT04599101
+2025-12-05 09:32:22,744 [INFO] Extracting text from icf_2\terminated\NCT04599101.pdf
+2025-12-05 09:32:26,445 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:32:26,451 [INFO] (253/322) Scoring ethical clarity for NCT04601532
+2025-12-05 09:32:26,454 [INFO] Extracting text from icf_2\terminated\NCT04601532.pdf
+2025-12-05 09:35:39,696 [INFO] No text extracted from icf_2\terminated\NCT04601532.pdf; attempting OCR
+2025-12-05 09:35:39,699 [WARNING] OCR extraction failed for icf_2\terminated\NCT04601532.pdf: Unable to get page count. Is poppler installed and in PATH?
+2025-12-05 09:35:39,699 [WARNING] Failed to extract any text from icf_2\terminated\NCT04601532.pdf
+2025-12-05 09:35:39,700 [WARNING] No text extracted from icf_2\terminated\NCT04601532.pdf; ethical_clarity_score will be null       
+2025-12-05 09:35:39,700 [INFO] (254/322) Scoring ethical clarity for NCT04605588
+2025-12-05 09:35:39,700 [INFO] Extracting text from icf_2\terminated\NCT04605588.pdf
+2025-12-05 09:35:44,192 [INFO] ICF text is very long (34902 chars); truncating to 20000 characters
+2025-12-05 09:35:46,544 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:35:46,548 [INFO] (255/322) Scoring ethical clarity for NCT04618770
+2025-12-05 09:35:46,549 [INFO] Extracting text from icf_2\terminated\NCT04618770.pdf
+2025-12-05 09:35:46,702 [WARNING] Cannot set gray non-stroke color because /'P0' is an invalid float value
+2025-12-05 09:35:46,734 [WARNING] Cannot set gray non-stroke color because /'P1' is an invalid float value
+2025-12-05 09:35:46,816 [WARNING] Cannot set gray non-stroke color because /'P0' is an invalid float value
+2025-12-05 09:35:47,312 [WARNING] Cannot set gray non-stroke color because /'P0' is an invalid float value
+2025-12-05 09:35:48,250 [WARNING] Cannot set gray non-stroke color because /'P0' is an invalid float value
+2025-12-05 09:35:49,022 [WARNING] Cannot set gray non-stroke color because /'P0' is an invalid float value
+2025-12-05 09:35:49,687 [WARNING] Cannot set gray non-stroke color because /'P0' is an invalid float value
+2025-12-05 09:35:50,311 [WARNING] Cannot set gray non-stroke color because /'P0' is an invalid float value
+2025-12-05 09:35:50,818 [WARNING] Cannot set gray non-stroke color because /'P0' is an invalid float value
+2025-12-05 09:35:53,709 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:35:53,711 [INFO] (256/322) Scoring ethical clarity for NCT04626947
+2025-12-05 09:35:53,711 [INFO] Extracting text from icf_2\terminated\NCT04626947.pdf
+2025-12-05 09:36:04,114 [INFO] ICF text is very long (46088 chars); truncating to 20000 characters
+2025-12-05 09:36:07,332 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:36:07,336 [INFO] (257/322) Scoring ethical clarity for NCT04631211
+2025-12-05 09:36:07,337 [INFO] Extracting text from icf_2\terminated\NCT04631211.pdf
+2025-12-05 09:36:12,442 [INFO] ICF text is very long (35920 chars); truncating to 20000 characters
+2025-12-05 09:36:15,053 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:36:15,058 [INFO] (258/322) Scoring ethical clarity for NCT04633837
+2025-12-05 09:36:15,059 [INFO] Extracting text from icf_2\terminated\NCT04633837.pdf
+2025-12-05 09:36:21,569 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:36:21,574 [INFO] (259/322) Scoring ethical clarity for NCT04639245
+2025-12-05 09:36:21,576 [INFO] Extracting text from icf_2\terminated\NCT04639245.pdf
+2025-12-05 09:36:27,368 [INFO] ICF text is very long (48049 chars); truncating to 20000 characters
+2025-12-05 09:36:29,898 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:36:29,900 [INFO] (260/322) Scoring ethical clarity for NCT04645797
+2025-12-05 09:36:29,901 [INFO] Extracting text from icf_2\terminated\NCT04645797.pdf
+2025-12-05 09:36:36,695 [INFO] ICF text is very long (61161 chars); truncating to 20000 characters
+2025-12-05 09:36:39,067 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:36:39,070 [INFO] (261/322) Scoring ethical clarity for NCT04661540
+2025-12-05 09:36:39,071 [INFO] Extracting text from icf_2\terminated\NCT04661540.pdf
+2025-12-05 09:36:44,943 [INFO] ICF text is very long (45831 chars); truncating to 20000 characters
+2025-12-05 09:36:47,331 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:36:47,335 [INFO] (262/322) Scoring ethical clarity for NCT04668209
+2025-12-05 09:36:47,336 [INFO] Extracting text from icf_2\terminated\NCT04668209.pdf
+2025-12-05 09:36:50,289 [INFO] ICF text is very long (30395 chars); truncating to 20000 characters
+2025-12-05 09:36:52,606 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:36:52,611 [INFO] (263/322) Scoring ethical clarity for NCT04676126
+2025-12-05 09:36:52,612 [INFO] Extracting text from icf_2\terminated\NCT04676126.pdf
+2025-12-05 09:36:55,974 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:36:55,979 [INFO] (264/322) Scoring ethical clarity for NCT04678661
+2025-12-05 09:36:55,980 [INFO] Extracting text from icf_2\terminated\NCT04678661.pdf
+2025-12-05 09:36:56,068 [INFO] No text extracted from icf_2\terminated\NCT04678661.pdf; attempting OCR
+2025-12-05 09:36:56,070 [WARNING] OCR extraction failed for icf_2\terminated\NCT04678661.pdf: Unable to get page count. Is poppler installed and in PATH?
+2025-12-05 09:36:56,070 [WARNING] Failed to extract any text from icf_2\terminated\NCT04678661.pdf
+2025-12-05 09:36:56,071 [WARNING] No text extracted from icf_2\terminated\NCT04678661.pdf; ethical_clarity_score will be null       
+2025-12-05 09:36:56,071 [INFO] (265/322) Scoring ethical clarity for NCT04703855
+2025-12-05 09:36:56,071 [INFO] Extracting text from icf_2\terminated\NCT04703855.pdf
+2025-12-05 09:36:59,002 [INFO] ICF text is very long (23667 chars); truncating to 20000 characters
+2025-12-05 09:37:01,298 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:37:01,300 [INFO] (266/322) Scoring ethical clarity for NCT04709068
+2025-12-05 09:37:01,301 [INFO] Extracting text from icf_2\terminated\NCT04709068.pdf
+2025-12-05 09:38:27,946 [INFO] No text extracted from icf_2\terminated\NCT04709068.pdf; attempting OCR
+2025-12-05 09:38:27,950 [WARNING] OCR extraction failed for icf_2\terminated\NCT04709068.pdf: Unable to get page count. Is poppler installed and in PATH?
+2025-12-05 09:38:27,951 [WARNING] Failed to extract any text from icf_2\terminated\NCT04709068.pdf
+2025-12-05 09:38:27,951 [WARNING] No text extracted from icf_2\terminated\NCT04709068.pdf; ethical_clarity_score will be null       
+2025-12-05 09:38:27,951 [INFO] (267/322) Scoring ethical clarity for NCT04715230
+2025-12-05 09:38:27,952 [INFO] Extracting text from icf_2\terminated\NCT04715230.pdf
+2025-12-05 09:38:32,557 [INFO] ICF text is very long (40182 chars); truncating to 20000 characters
+2025-12-05 09:38:35,442 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:38:35,444 [INFO] (268/322) Scoring ethical clarity for NCT04725812
+2025-12-05 09:38:35,445 [INFO] Extracting text from icf_2\terminated\NCT04725812.pdf
+2025-12-05 09:44:17,265 [INFO] ICF text is very long (52908 chars); truncating to 20000 characters
+2025-12-05 09:44:19,807 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:44:19,814 [INFO] (269/322) Scoring ethical clarity for NCT04729946
+2025-12-05 09:44:19,815 [INFO] Extracting text from icf_2\terminated\NCT04729946.pdf
+2025-12-05 09:44:19,868 [INFO] No text extracted from icf_2\terminated\NCT04729946.pdf; attempting OCR
+2025-12-05 09:44:19,869 [WARNING] OCR extraction failed for icf_2\terminated\NCT04729946.pdf: Unable to get page count. Is poppler installed and in PATH?
+2025-12-05 09:44:19,869 [WARNING] Failed to extract any text from icf_2\terminated\NCT04729946.pdf
+2025-12-05 09:44:19,869 [WARNING] No text extracted from icf_2\terminated\NCT04729946.pdf; ethical_clarity_score will be null       
+2025-12-05 09:44:19,869 [INFO] (270/322) Scoring ethical clarity for NCT04758403
+2025-12-05 09:44:19,870 [INFO] Extracting text from icf_2\terminated\NCT04758403.pdf
+2025-12-05 09:44:20,909 [INFO] ICF text is very long (33488 chars); truncating to 20000 characters
+2025-12-05 09:44:23,370 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:44:23,374 [INFO] (271/322) Scoring ethical clarity for NCT04780061
+2025-12-05 09:44:23,374 [INFO] Extracting text from icf_2\terminated\NCT04780061.pdf
+2025-12-05 09:44:24,670 [INFO] ICF text is very long (25537 chars); truncating to 20000 characters
+2025-12-05 09:44:26,431 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:44:26,434 [INFO] (272/322) Scoring ethical clarity for NCT04785924
+2025-12-05 09:44:26,435 [INFO] Extracting text from icf_2\terminated\NCT04785924.pdf
+2025-12-05 09:44:26,571 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 09:44:26,573 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 09:44:26,574 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 09:44:26,576 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 09:44:26,578 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 09:44:26,800 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 09:44:26,802 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 09:44:27,166 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 09:44:27,384 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 09:44:28,293 [INFO] ICF text is very long (34240 chars); truncating to 20000 characters
+2025-12-05 09:44:30,036 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:44:30,041 [INFO] (273/322) Scoring ethical clarity for NCT04788953
+2025-12-05 09:44:30,043 [INFO] Extracting text from icf_2\terminated\NCT04788953.pdf
+2025-12-05 09:44:32,074 [INFO] ICF text is very long (45125 chars); truncating to 20000 characters
+2025-12-05 09:44:34,336 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:44:34,339 [INFO] (274/322) Scoring ethical clarity for NCT04809766
+2025-12-05 09:44:34,340 [INFO] Extracting text from icf_2\terminated\NCT04809766.pdf
+2025-12-05 09:44:37,140 [INFO] ICF text is very long (50194 chars); truncating to 20000 characters
+2025-12-05 09:44:39,651 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:44:39,654 [INFO] (275/322) Scoring ethical clarity for NCT04901481
+2025-12-05 09:44:39,655 [INFO] Extracting text from icf_2\terminated\NCT04901481.pdf
+2025-12-05 09:44:41,428 [INFO] ICF text is very long (28118 chars); truncating to 20000 characters
+2025-12-05 09:44:43,651 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:44:43,655 [INFO] (276/322) Scoring ethical clarity for NCT04910152
+2025-12-05 09:44:43,657 [INFO] Extracting text from icf_2\terminated\NCT04910152.pdf
+2025-12-05 09:44:45,798 [INFO] ICF text is very long (42538 chars); truncating to 20000 characters
+2025-12-05 09:44:47,759 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:44:47,763 [INFO] (277/322) Scoring ethical clarity for NCT04918147
+2025-12-05 09:44:47,764 [INFO] Extracting text from icf_2\terminated\NCT04918147.pdf
+2025-12-05 09:44:51,201 [INFO] ICF text is very long (65676 chars); truncating to 20000 characters
+2025-12-05 09:44:53,581 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:44:53,594 [INFO] (278/322) Scoring ethical clarity for NCT04926324
+2025-12-05 09:44:53,595 [INFO] Extracting text from icf_2\terminated\NCT04926324.pdf
+2025-12-05 09:44:56,116 [INFO] ICF text is very long (50708 chars); truncating to 20000 characters
+2025-12-05 09:44:58,265 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:44:58,268 [INFO] (279/322) Scoring ethical clarity for NCT04934670
+2025-12-05 09:44:58,268 [INFO] Extracting text from icf_2\terminated\NCT04934670.pdf
+2025-12-05 09:45:01,710 [INFO] ICF text is very long (49554 chars); truncating to 20000 characters
+2025-12-05 09:45:04,630 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:45:04,634 [INFO] (280/322) Scoring ethical clarity for NCT04951492
+2025-12-05 09:45:04,635 [INFO] Extracting text from icf_2\terminated\NCT04951492.pdf
+2025-12-05 09:45:06,630 [INFO] ICF text is very long (36657 chars); truncating to 20000 characters
+2025-12-05 09:45:08,639 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:45:08,643 [INFO] (281/322) Scoring ethical clarity for NCT05000216
+2025-12-05 09:45:08,644 [INFO] Extracting text from icf_2\terminated\NCT05000216.pdf
+2025-12-05 09:45:12,904 [INFO] ICF text is very long (60998 chars); truncating to 20000 characters
+2025-12-05 09:45:14,990 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:45:14,994 [INFO] (282/322) Scoring ethical clarity for NCT05034874
+2025-12-05 09:45:14,994 [INFO] Extracting text from icf_2\terminated\NCT05034874.pdf
+2025-12-05 09:45:16,716 [INFO] ICF text is very long (29051 chars); truncating to 20000 characters
+2025-12-05 09:45:18,698 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:45:18,726 [INFO] (283/322) Scoring ethical clarity for NCT05038878
+2025-12-05 09:45:18,744 [INFO] Extracting text from icf_2\terminated\NCT05038878.pdf
+2025-12-05 09:45:18,811 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 09:45:18,822 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 09:45:18,824 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 09:45:18,825 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 09:45:18,828 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 09:45:19,521 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 09:45:20,297 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 09:45:20,347 [INFO] ICF text is very long (37945 chars); truncating to 20000 characters
+2025-12-05 09:45:22,484 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:45:22,487 [INFO] (284/322) Scoring ethical clarity for NCT05077969
+2025-12-05 09:45:22,488 [INFO] Extracting text from icf_2\terminated\NCT05077969.pdf
+2025-12-05 09:45:24,266 [INFO] ICF text is very long (29245 chars); truncating to 20000 characters
+2025-12-05 09:45:27,276 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:45:27,280 [INFO] (285/322) Scoring ethical clarity for NCT05101798
+2025-12-05 09:45:27,282 [INFO] Extracting text from icf_2\terminated\NCT05101798.pdf
+2025-12-05 09:45:29,186 [INFO] ICF text is very long (42361 chars); truncating to 20000 characters
+2025-12-05 09:45:31,066 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:45:31,071 [INFO] (286/322) Scoring ethical clarity for NCT05111002
+2025-12-05 09:45:31,073 [INFO] Extracting text from icf_2\terminated\NCT05111002.pdf
+2025-12-05 09:45:32,275 [INFO] ICF text is very long (21385 chars); truncating to 20000 characters
+2025-12-05 09:45:34,426 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:45:34,430 [INFO] (287/322) Scoring ethical clarity for NCT05135650
+2025-12-05 09:45:34,431 [INFO] Extracting text from icf_2\terminated\NCT05135650.pdf
+2025-12-05 09:45:37,588 [INFO] ICF text is very long (46089 chars); truncating to 20000 characters
+2025-12-05 09:45:39,730 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:45:39,736 [INFO] (288/322) Scoring ethical clarity for NCT05191472
+2025-12-05 09:45:39,737 [INFO] Extracting text from icf_2\terminated\NCT05191472.pdf
+2025-12-05 09:45:41,274 [INFO] ICF text is very long (39768 chars); truncating to 20000 characters
+2025-12-05 09:45:43,770 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:45:43,774 [INFO] (289/322) Scoring ethical clarity for NCT05191797
+2025-12-05 09:45:43,775 [INFO] Extracting text from icf_2\terminated\NCT05191797.pdf
+2025-12-05 09:45:45,902 [INFO] ICF text is very long (42182 chars); truncating to 20000 characters
+2025-12-05 09:45:48,562 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:45:48,564 [INFO] (290/322) Scoring ethical clarity for NCT05193370
+2025-12-05 09:45:48,565 [INFO] Extracting text from icf_2\terminated\NCT05193370.pdf
+2025-12-05 09:45:49,552 [INFO] ICF text is very long (24778 chars); truncating to 20000 characters
+2025-12-05 09:45:51,651 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:45:51,656 [INFO] (291/322) Scoring ethical clarity for NCT05243641
+2025-12-05 09:45:51,657 [INFO] Extracting text from icf_2\terminated\NCT05243641.pdf
+2025-12-05 09:45:53,485 [INFO] ICF text is very long (31791 chars); truncating to 20000 characters
+2025-12-05 09:45:56,361 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:45:56,365 [INFO] (292/322) Scoring ethical clarity for NCT05246280
+2025-12-05 09:45:56,366 [INFO] Extracting text from icf_2\terminated\NCT05246280.pdf
+2025-12-05 09:45:57,892 [INFO] ICF text is very long (26403 chars); truncating to 20000 characters
+2025-12-05 09:46:00,355 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:46:00,357 [INFO] (293/322) Scoring ethical clarity for NCT05280158
+2025-12-05 09:46:00,357 [INFO] Extracting text from icf_2\terminated\NCT05280158.pdf
+2025-12-05 09:46:03,051 [INFO] ICF text is very long (48057 chars); truncating to 20000 characters
+2025-12-05 09:46:05,165 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:46:05,170 [INFO] (294/322) Scoring ethical clarity for NCT05310227
+2025-12-05 09:46:05,171 [INFO] Extracting text from icf_2\terminated\NCT05310227.pdf
+2025-12-05 09:46:07,344 [INFO] ICF text is very long (36353 chars); truncating to 20000 characters
+2025-12-05 09:46:09,589 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:46:09,594 [INFO] (295/322) Scoring ethical clarity for NCT05335980
+2025-12-05 09:46:09,595 [INFO] Extracting text from icf_2\terminated\NCT05335980.pdf
+2025-12-05 09:46:10,998 [INFO] ICF text is very long (22271 chars); truncating to 20000 characters
+2025-12-05 09:46:11,066 [INFO] Retrying request to /chat/completions in 0.444816 seconds
+2025-12-05 09:46:13,667 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:46:13,671 [INFO] (296/322) Scoring ethical clarity for NCT05337774
+2025-12-05 09:46:13,672 [INFO] Extracting text from icf_2\terminated\NCT05337774.pdf
+2025-12-05 09:46:16,237 [INFO] ICF text is very long (49038 chars); truncating to 20000 characters
+2025-12-05 09:46:18,472 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:46:18,487 [INFO] (297/322) Scoring ethical clarity for NCT05370521
+2025-12-05 09:46:18,488 [INFO] Extracting text from icf_2\terminated\NCT05370521.pdf
+2025-12-05 09:46:21,530 [INFO] ICF text is very long (54568 chars); truncating to 20000 characters
+2025-12-05 09:46:23,506 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:46:23,510 [INFO] (298/322) Scoring ethical clarity for NCT05376358
+2025-12-05 09:46:23,511 [INFO] Extracting text from icf_2\terminated\NCT05376358.pdf
+2025-12-05 09:46:26,111 [INFO] ICF text is very long (28100 chars); truncating to 20000 characters
+2025-12-05 09:46:28,516 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:46:28,521 [INFO] (299/322) Scoring ethical clarity for NCT05386368
+2025-12-05 09:46:28,522 [INFO] Extracting text from icf_2\terminated\NCT05386368.pdf
+2025-12-05 09:46:30,589 [INFO] ICF text is very long (22830 chars); truncating to 20000 characters
+2025-12-05 09:46:32,828 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:46:32,833 [INFO] (300/322) Scoring ethical clarity for NCT05394545
+2025-12-05 09:46:32,834 [INFO] Extracting text from icf_2\terminated\NCT05394545.pdf
+2025-12-05 09:46:35,638 [INFO] ICF text is very long (22047 chars); truncating to 20000 characters
+2025-12-05 09:46:38,037 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:46:38,043 [INFO] (301/322) Scoring ethical clarity for NCT05418010
+2025-12-05 09:46:38,045 [INFO] Extracting text from icf_2\terminated\NCT05418010.pdf
+2025-12-05 09:46:43,077 [INFO] ICF text is very long (35480 chars); truncating to 20000 characters
+2025-12-05 09:46:46,673 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:46:46,677 [INFO] (302/322) Scoring ethical clarity for NCT05546411
+2025-12-05 09:46:46,678 [INFO] Extracting text from icf_2\terminated\NCT05546411.pdf
+2025-12-05 09:50:15,957 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:50:15,964 [INFO] (303/322) Scoring ethical clarity for NCT05608499
+2025-12-05 09:50:15,965 [INFO] Extracting text from icf_2\terminated\NCT05608499.pdf
+2025-12-05 09:50:23,099 [INFO] ICF text is very long (48693 chars); truncating to 20000 characters
+2025-12-05 09:50:25,790 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:50:25,794 [INFO] (304/322) Scoring ethical clarity for NCT05660421
+2025-12-05 09:50:25,795 [INFO] Extracting text from icf_2\terminated\NCT05660421.pdf
+2025-12-05 09:50:36,229 [INFO] ICF text is very long (37529 chars); truncating to 20000 characters
+2025-12-05 09:50:38,937 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:50:38,941 [INFO] (305/322) Scoring ethical clarity for NCT05687721
+2025-12-05 09:50:38,942 [INFO] Extracting text from icf_2\terminated\NCT05687721.pdf
+2025-12-05 09:50:44,950 [INFO] ICF text is very long (45558 chars); truncating to 20000 characters
+2025-12-05 09:50:47,798 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:50:47,802 [INFO] (306/322) Scoring ethical clarity for NCT05693610
+2025-12-05 09:50:47,803 [INFO] Extracting text from icf_2\terminated\NCT05693610.pdf
+2025-12-05 09:50:50,727 [INFO] ICF text is very long (23977 chars); truncating to 20000 characters
+2025-12-05 09:50:53,334 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:50:53,340 [INFO] (307/322) Scoring ethical clarity for NCT05728736
+2025-12-05 09:50:53,342 [INFO] Extracting text from icf_2\terminated\NCT05728736.pdf
+2025-12-05 09:51:00,929 [INFO] ICF text is very long (53121 chars); truncating to 20000 characters
+2025-12-05 09:51:03,268 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:51:03,274 [INFO] (308/322) Scoring ethical clarity for NCT05733351
+2025-12-05 09:51:03,275 [INFO] Extracting text from icf_2\terminated\NCT05733351.pdf
+2025-12-05 09:51:03,338 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 09:51:03,341 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 09:51:03,350 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 09:51:03,357 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 09:51:08,080 [INFO] ICF text is very long (39517 chars); truncating to 20000 characters
+2025-12-05 09:51:10,275 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:51:10,280 [INFO] (309/322) Scoring ethical clarity for NCT05751772
+2025-12-05 09:51:10,281 [INFO] Extracting text from icf_2\terminated\NCT05751772.pdf
+2025-12-05 09:51:10,491 [INFO] No text extracted from icf_2\terminated\NCT05751772.pdf; attempting OCR
+2025-12-05 09:51:10,497 [WARNING] OCR extraction failed for icf_2\terminated\NCT05751772.pdf: Unable to get page count. Is poppler installed and in PATH?
+2025-12-05 09:51:10,497 [WARNING] Failed to extract any text from icf_2\terminated\NCT05751772.pdf
+2025-12-05 09:51:10,498 [WARNING] No text extracted from icf_2\terminated\NCT05751772.pdf; ethical_clarity_score will be null       
+2025-12-05 09:51:10,499 [INFO] (310/322) Scoring ethical clarity for NCT05780541
+2025-12-05 09:51:10,500 [INFO] Extracting text from icf_2\terminated\NCT05780541.pdf
+2025-12-05 09:51:10,619 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 09:51:10,623 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 09:51:10,629 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 09:51:10,632 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 09:51:10,635 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 09:51:10,637 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 09:51:11,671 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 09:51:13,353 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 09:51:13,752 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 09:51:13,759 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 09:51:13,763 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 09:51:14,205 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 09:51:14,211 [WARNING] Ignoring (part of) ToUnicode map because the PDF data does not conform to the format. This could result in (cid) values in the output. The start and end byte have different lengths.
+2025-12-05 09:51:14,798 [INFO] ICF text is very long (34526 chars); truncating to 20000 characters
+2025-12-05 09:51:18,121 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:51:18,127 [INFO] (311/322) Scoring ethical clarity for NCT05799079
+2025-12-05 09:51:18,128 [INFO] Extracting text from icf_2\terminated\NCT05799079.pdf
+2025-12-05 09:51:37,427 [INFO] ICF text is very long (75125 chars); truncating to 20000 characters
+2025-12-05 09:51:40,954 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:51:40,960 [INFO] (312/322) Scoring ethical clarity for NCT05833100
+2025-12-05 09:51:40,961 [INFO] Extracting text from icf_2\terminated\NCT05833100.pdf
+2025-12-05 09:51:45,655 [INFO] ICF text is very long (24804 chars); truncating to 20000 characters
+2025-12-05 09:51:48,015 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:51:48,019 [INFO] (313/322) Scoring ethical clarity for NCT05879458
+2025-12-05 09:51:48,020 [INFO] Extracting text from icf_2\terminated\NCT05879458.pdf
+2025-12-05 09:51:54,101 [INFO] ICF text is very long (71245 chars); truncating to 20000 characters
+2025-12-05 09:51:58,054 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:51:58,059 [INFO] (314/322) Scoring ethical clarity for NCT06013371
+2025-12-05 09:51:58,061 [INFO] Extracting text from icf_2\terminated\NCT06013371.pdf
+2025-12-05 09:52:03,981 [INFO] ICF text is very long (52087 chars); truncating to 20000 characters
+2025-12-05 09:52:06,247 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:52:06,252 [INFO] (315/322) Scoring ethical clarity for NCT06043713
+2025-12-05 09:52:06,254 [INFO] Extracting text from icf_2\terminated\NCT06043713.pdf
+2025-12-05 09:52:11,277 [INFO] ICF text is very long (49477 chars); truncating to 20000 characters
+2025-12-05 09:52:14,233 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:52:14,238 [INFO] (316/322) Scoring ethical clarity for NCT06046482
+2025-12-05 09:52:14,239 [INFO] Extracting text from icf_2\terminated\NCT06046482.pdf
+2025-12-05 09:52:18,806 [INFO] ICF text is very long (61062 chars); truncating to 20000 characters
+2025-12-05 09:52:21,034 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:52:21,038 [INFO] (317/322) Scoring ethical clarity for NCT06092216
+2025-12-05 09:52:21,040 [INFO] Extracting text from icf_2\terminated\NCT06092216.pdf
+2025-12-05 09:52:25,824 [INFO] ICF text is very long (47190 chars); truncating to 20000 characters
+2025-12-05 09:52:28,126 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:52:28,128 [INFO] (318/322) Scoring ethical clarity for NCT06140407
+2025-12-05 09:52:28,129 [INFO] Extracting text from icf_2\terminated\NCT06140407.pdf
+2025-12-05 09:52:33,546 [INFO] ICF text is very long (48170 chars); truncating to 20000 characters
+2025-12-05 09:53:09,491 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:53:09,647 [INFO] (319/322) Scoring ethical clarity for NCT06263114
+2025-12-05 09:53:09,918 [INFO] Extracting text from icf_2\terminated\NCT06263114.pdf
+2025-12-05 09:53:13,745 [INFO] ICF text is very long (22895 chars); truncating to 20000 characters
+2025-12-05 09:54:39,081 [INFO] Retrying request to /chat/completions in 0.393669 seconds
+2025-12-05 09:54:39,493 [INFO] Retrying request to /chat/completions in 0.912706 seconds
+2025-12-05 09:54:41,351 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:54:41,356 [INFO] (320/322) Scoring ethical clarity for NCT06264479
+2025-12-05 09:54:41,356 [INFO] Extracting text from icf_2\terminated\NCT06264479.pdf
+2025-12-05 09:54:43,516 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:54:43,522 [INFO] (321/322) Scoring ethical clarity for NCT06324344
+2025-12-05 09:54:43,523 [INFO] Extracting text from icf_2\terminated\NCT06324344.pdf
+2025-12-05 09:54:45,732 [INFO] ICF text is very long (210738 chars); truncating to 20000 characters
+2025-12-05 09:54:49,538 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-05 09:54:49,542 [INFO] (322/322) Scoring ethical clarity for NCT06612255
+2025-12-05 09:54:49,556 [INFO] Extracting text from icf_2\terminated\NCT06612255.pdf
+2025-12-05 09:55:02,933 [INFO] ICF text is very long (87163 chars); truncating to 20000 characters
+2025-12-05 09:55:05,568 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"

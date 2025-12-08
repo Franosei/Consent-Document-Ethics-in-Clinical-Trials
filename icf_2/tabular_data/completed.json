@@ -1,0 +1,3235 @@
+[
+  {
+    "nct_id": "NCT03946124",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE4"
+    ],
+    "intervention_types": [
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2023-05",
+      "startDateStruct": "2015-07-25",
+      "primaryCompletionDateStruct": "2017-07-19",
+      "completionDateStruct": "2017-07-19",
+      "studyFirstSubmitDate": "2019-04-17",
+      "studyFirstSubmitQcDate": "2019-05-09",
+      "studyFirstPostDateStruct": "2019-05-10",
+      "resultsFirstSubmitDate": "2019-09-23",
+      "resultsFirstSubmitQcDate": "2019-11-21",
+      "resultsFirstPostDateStruct": "2019-12-11",
+      "lastUpdateSubmitDate": "2023-05-02",
+      "lastUpdatePostDateStruct": "2023-05-06"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 74
+  },
+  {
+    "nct_id": "NCT03963895",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE2"
+    ],
+    "intervention_types": [
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2024-03",
+      "startDateStruct": "2019-07-03",
+      "primaryCompletionDateStruct": "2020-12-29",
+      "completionDateStruct": "2020-12-29",
+      "studyFirstSubmitDate": "2019-05-23",
+      "studyFirstSubmitQcDate": "2019-05-23",
+      "studyFirstPostDateStruct": "2019-05-28",
+      "resultsFirstSubmitDate": "2022-01-18",
+      "resultsFirstSubmitQcDate": "2022-02-16",
+      "resultsFirstPostDateStruct": "2022-03-15",
+      "lastUpdateSubmitDate": "2024-03-05",
+      "lastUpdatePostDateStruct": "2024-03-07"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 40
+  },
+  {
+    "nct_id": "NCT03965130",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE1"
+    ],
+    "intervention_types": [
+      "BIOLOGICAL",
+      "OTHER"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2024-11",
+      "startDateStruct": "2019-06-05",
+      "primaryCompletionDateStruct": "2022-07-07",
+      "completionDateStruct": "2023-07-06",
+      "studyFirstSubmitDate": "2019-05-23",
+      "studyFirstSubmitQcDate": "2019-05-24",
+      "studyFirstPostDateStruct": "2019-05-28",
+      "resultsFirstSubmitDate": "2024-06-12",
+      "resultsFirstSubmitQcDate": "2024-11-18",
+      "resultsFirstPostDateStruct": "2024-11-26",
+      "lastUpdateSubmitDate": "2024-11-18",
+      "lastUpdatePostDateStruct": "2024-11-26"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 10
+  },
+  {
+    "nct_id": "NCT03971643",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE2"
+    ],
+    "intervention_types": [
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2023-09",
+      "startDateStruct": "2019-05-16",
+      "primaryCompletionDateStruct": "2022-01-03",
+      "completionDateStruct": "2022-01-03",
+      "studyFirstSubmitDate": "2019-05-28",
+      "studyFirstSubmitQcDate": "2019-05-31",
+      "studyFirstPostDateStruct": "2019-06-03",
+      "resultsFirstSubmitDate": "2023-07-10",
+      "resultsFirstSubmitQcDate": "2023-09-04",
+      "resultsFirstPostDateStruct": "2023-09-14",
+      "lastUpdateSubmitDate": "2023-09-04",
+      "lastUpdatePostDateStruct": "2023-09-14"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 19
+  },
+  {
+    "nct_id": "NCT03979209",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE1"
+    ],
+    "intervention_types": [
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2024-03",
+      "startDateStruct": "2019-01-14",
+      "primaryCompletionDateStruct": "2021-06-22",
+      "completionDateStruct": "2022-07-28",
+      "studyFirstSubmitDate": "2019-06-05",
+      "studyFirstSubmitQcDate": "2019-06-06",
+      "studyFirstPostDateStruct": "2019-06-07",
+      "resultsFirstSubmitDate": "2022-09-01",
+      "resultsFirstSubmitQcDate": "2024-03-12",
+      "resultsFirstPostDateStruct": "2024-08-12",
+      "lastUpdateSubmitDate": "2024-03-12",
+      "lastUpdatePostDateStruct": "2024-08-12"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 16
+  },
+  {
+    "nct_id": "NCT03980223",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE4"
+    ],
+    "intervention_types": [
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2024-06",
+      "startDateStruct": "2019-11-26",
+      "primaryCompletionDateStruct": "2023-06-12",
+      "completionDateStruct": "2023-06-12",
+      "studyFirstSubmitDate": "2019-06-06",
+      "studyFirstSubmitQcDate": "2019-06-06",
+      "studyFirstPostDateStruct": "2019-06-10",
+      "resultsFirstSubmitDate": "2024-05-01",
+      "resultsFirstSubmitQcDate": "2024-06-18",
+      "resultsFirstPostDateStruct": "2024-07-12",
+      "lastUpdateSubmitDate": "2024-06-18",
+      "lastUpdatePostDateStruct": "2024-07-12"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 641
+  },
+  {
+    "nct_id": "NCT04064905",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE1"
+    ],
+    "intervention_types": [
+      "BIOLOGICAL",
+      "OTHER"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2024-07",
+      "startDateStruct": "2019-07-30",
+      "primaryCompletionDateStruct": "2021-03-22",
+      "completionDateStruct": "2021-03-22",
+      "studyFirstSubmitDate": "2019-08-20",
+      "studyFirstSubmitQcDate": "2019-08-20",
+      "studyFirstPostDateStruct": "2019-08-22",
+      "resultsFirstSubmitDate": "2023-12-22",
+      "resultsFirstSubmitQcDate": "2023-12-22",
+      "resultsFirstPostDateStruct": "2024-06-17",
+      "lastUpdateSubmitDate": "2024-07-30",
+      "lastUpdatePostDateStruct": "2024-08-21"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 120
+  },
+  {
+    "nct_id": "NCT04066114",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE1",
+      "PHASE2"
+    ],
+    "intervention_types": [
+      "BIOLOGICAL",
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2024-10",
+      "startDateStruct": "2019-12-11",
+      "primaryCompletionDateStruct": "2023-09-14",
+      "completionDateStruct": "2023-09-14",
+      "studyFirstSubmitDate": "2019-08-21",
+      "studyFirstSubmitQcDate": "2019-08-21",
+      "studyFirstPostDateStruct": "2019-08-26",
+      "resultsFirstSubmitDate": "2024-05-13",
+      "resultsFirstSubmitQcDate": "2024-10-07",
+      "resultsFirstPostDateStruct": "2024-10-09",
+      "lastUpdateSubmitDate": "2024-10-07",
+      "lastUpdatePostDateStruct": "2024-10-09"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 24
+  },
+  {
+    "nct_id": "NCT04067011",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE2"
+    ],
+    "intervention_types": [
+      "DRUG",
+      "BIOLOGICAL"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2025-08",
+      "startDateStruct": "2019-08-12",
+      "primaryCompletionDateStruct": "2020-03-05",
+      "completionDateStruct": "2020-03-19",
+      "studyFirstSubmitDate": "2019-07-15",
+      "studyFirstSubmitQcDate": "2019-08-21",
+      "studyFirstPostDateStruct": "2019-08-26",
+      "resultsFirstSubmitDate": "2021-05-14",
+      "resultsFirstSubmitQcDate": "2021-06-10",
+      "resultsFirstPostDateStruct": "2021-06-30",
+      "lastUpdateSubmitDate": "2025-08-19",
+      "lastUpdatePostDateStruct": "2025-09-08"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 210
+  },
+  {
+    "nct_id": "NCT04076579",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE2"
+    ],
+    "intervention_types": [
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2025-08",
+      "startDateStruct": "2020-03-17",
+      "primaryCompletionDateStruct": "2023-01-30",
+      "completionDateStruct": "2024-09-26",
+      "studyFirstSubmitDate": "2019-08-29",
+      "studyFirstSubmitQcDate": "2019-08-29",
+      "studyFirstPostDateStruct": "2019-09-03",
+      "resultsFirstSubmitDate": "2024-03-18",
+      "resultsFirstSubmitQcDate": "2024-07-25",
+      "resultsFirstPostDateStruct": "2024-07-29",
+      "lastUpdateSubmitDate": "2025-08-12",
+      "lastUpdatePostDateStruct": "2025-08-29"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 29
+  },
+  {
+    "nct_id": "NCT04077437",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE3"
+    ],
+    "intervention_types": [
+      "BEHAVIORAL",
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2025-05",
+      "startDateStruct": "2020-09-02",
+      "primaryCompletionDateStruct": "2022-10-30",
+      "completionDateStruct": "2022-11-02",
+      "studyFirstSubmitDate": "2019-08-30",
+      "studyFirstSubmitQcDate": "2019-08-30",
+      "studyFirstPostDateStruct": "2019-09-04",
+      "resultsFirstSubmitDate": "2023-09-19",
+      "resultsFirstSubmitQcDate": "2023-09-19",
+      "resultsFirstPostDateStruct": "2023-10-11",
+      "lastUpdateSubmitDate": "2025-05-23",
+      "lastUpdatePostDateStruct": "2025-06-06"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 121
+  },
+  {
+    "nct_id": "NCT04079803",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE2"
+    ],
+    "intervention_types": [
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2021-09",
+      "startDateStruct": "2019-09-09",
+      "primaryCompletionDateStruct": "2020-03-31",
+      "completionDateStruct": "2020-03-31",
+      "studyFirstSubmitDate": "2019-08-26",
+      "studyFirstSubmitQcDate": "2019-09-04",
+      "studyFirstPostDateStruct": "2019-09-06",
+      "resultsFirstSubmitDate": "2021-04-12",
+      "resultsFirstSubmitQcDate": "2021-05-06",
+      "resultsFirstPostDateStruct": "2021-06-01",
+      "lastUpdateSubmitDate": "2021-09-07",
+      "lastUpdatePostDateStruct": "2021-09-29"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 64
+  },
+  {
+    "nct_id": "NCT04090580",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE3"
+    ],
+    "intervention_types": [
+      "DIAGNOSTIC_TEST"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2025-05",
+      "startDateStruct": "2019-10-27",
+      "primaryCompletionDateStruct": "2021-03-06",
+      "completionDateStruct": "2021-03-30",
+      "studyFirstSubmitDate": "2019-09-11",
+      "studyFirstSubmitQcDate": "2019-09-12",
+      "studyFirstPostDateStruct": "2019-09-16",
+      "resultsFirstSubmitDate": "2024-01-19",
+      "resultsFirstSubmitQcDate": "2025-05-20",
+      "resultsFirstPostDateStruct": "2025-05-22",
+      "lastUpdateSubmitDate": "2025-05-20",
+      "lastUpdatePostDateStruct": "2025-05-22"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 88
+  },
+  {
+    "nct_id": "NCT04201496",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE1"
+    ],
+    "intervention_types": [
+      "COMBINATION_PRODUCT",
+      "DEVICE"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2022-08",
+      "startDateStruct": "2020-02-24",
+      "primaryCompletionDateStruct": "2021-09-07",
+      "completionDateStruct": "2021-09-07",
+      "studyFirstSubmitDate": "2019-11-04",
+      "studyFirstSubmitQcDate": "2019-12-13",
+      "studyFirstPostDateStruct": "2019-12-17",
+      "lastUpdateSubmitDate": "2022-08-09",
+      "lastUpdatePostDateStruct": "2022-08-11"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 34
+  },
+  {
+    "nct_id": "NCT04205929",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE4"
+    ],
+    "intervention_types": [
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2024-01",
+      "startDateStruct": "2020-04-15",
+      "primaryCompletionDateStruct": "2022-11-05",
+      "completionDateStruct": "2023-08-01",
+      "studyFirstSubmitDate": "2019-12-16",
+      "studyFirstSubmitQcDate": "2019-12-17",
+      "studyFirstPostDateStruct": "2019-12-20",
+      "resultsFirstSubmitDate": "2023-05-12",
+      "resultsFirstSubmitQcDate": "2024-01-24",
+      "resultsFirstPostDateStruct": "2024-07-03",
+      "lastUpdateSubmitDate": "2024-01-24",
+      "lastUpdatePostDateStruct": "2024-07-03"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 58
+  },
+  {
+    "nct_id": "NCT04225988",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE4"
+    ],
+    "intervention_types": [
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2024-06",
+      "startDateStruct": "2020-01-09",
+      "primaryCompletionDateStruct": "2023-07-11",
+      "completionDateStruct": "2023-07-11",
+      "studyFirstSubmitDate": "2020-01-09",
+      "studyFirstSubmitQcDate": "2020-01-09",
+      "studyFirstPostDateStruct": "2020-01-13",
+      "resultsFirstSubmitDate": "2024-03-06",
+      "resultsFirstSubmitQcDate": "2024-06-18",
+      "resultsFirstPostDateStruct": "2024-07-10",
+      "lastUpdateSubmitDate": "2024-06-18",
+      "lastUpdatePostDateStruct": "2024-07-10"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 20
+  },
+  {
+    "nct_id": "NCT04281498",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE2"
+    ],
+    "intervention_types": [
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2025-01",
+      "startDateStruct": "2021-01-14",
+      "primaryCompletionDateStruct": "2023-05-30",
+      "completionDateStruct": "2023-05-30",
+      "studyFirstSubmitDate": "2020-02-20",
+      "studyFirstSubmitQcDate": "2020-02-20",
+      "studyFirstPostDateStruct": "2020-02-24",
+      "resultsFirstSubmitDate": "2024-11-21",
+      "resultsFirstSubmitQcDate": "2024-11-21",
+      "resultsFirstPostDateStruct": "2024-12-18",
+      "lastUpdateSubmitDate": "2025-01-10",
+      "lastUpdatePostDateStruct": "2025-02-04"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 6
+  },
+  {
+    "nct_id": "NCT04283461",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE1"
+    ],
+    "intervention_types": [
+      "BIOLOGICAL"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2021-08-26",
+      "startDateStruct": "2020-03-16",
+      "primaryCompletionDateStruct": "2022-04-26",
+      "completionDateStruct": "2022-04-26",
+      "studyFirstSubmitDate": "2020-02-21",
+      "studyFirstSubmitQcDate": "2020-02-21",
+      "studyFirstPostDateStruct": "2020-02-25",
+      "resultsFirstSubmitDate": "2023-04-13",
+      "resultsFirstSubmitQcDate": "2023-04-13",
+      "resultsFirstPostDateStruct": "2023-05-09",
+      "lastUpdateSubmitDate": "2024-03-14",
+      "lastUpdatePostDateStruct": "2024-03-18"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 120
+  },
+  {
+    "nct_id": "NCT04312841",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE2"
+    ],
+    "intervention_types": [
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2025-02",
+      "startDateStruct": "2020-09-15",
+      "primaryCompletionDateStruct": "2023-11-24",
+      "completionDateStruct": "2024-04-09",
+      "studyFirstSubmitDate": "2020-03-16",
+      "studyFirstSubmitQcDate": "2020-03-17",
+      "studyFirstPostDateStruct": "2020-03-18",
+      "resultsFirstSubmitDate": "2024-06-03",
+      "resultsFirstSubmitQcDate": "2024-07-15",
+      "resultsFirstPostDateStruct": "2024-07-18",
+      "lastUpdateSubmitDate": "2025-02-07",
+      "lastUpdatePostDateStruct": "2025-02-28"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 6
+  },
+  {
+    "nct_id": "NCT04366713",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE2"
+    ],
+    "intervention_types": [
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2023-01",
+      "startDateStruct": "2020-06-30",
+      "primaryCompletionDateStruct": "2021-12-28",
+      "completionDateStruct": "2021-12-28",
+      "studyFirstSubmitDate": "2020-03-23",
+      "studyFirstSubmitQcDate": "2020-04-24",
+      "studyFirstPostDateStruct": "2020-04-29",
+      "resultsFirstSubmitDate": "2022-11-23",
+      "resultsFirstSubmitQcDate": "2023-01-13",
+      "resultsFirstPostDateStruct": "2023-02-10",
+      "lastUpdateSubmitDate": "2023-01-13",
+      "lastUpdatePostDateStruct": "2023-02-10"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 6
+  },
+  {
+    "nct_id": "NCT04375878",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE2"
+    ],
+    "intervention_types": [
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2021-08",
+      "startDateStruct": "2020-07-20",
+      "primaryCompletionDateStruct": "2021-04-08",
+      "completionDateStruct": "2021-04-08",
+      "studyFirstSubmitDate": "2020-04-30",
+      "studyFirstSubmitQcDate": "2020-05-01",
+      "studyFirstPostDateStruct": "2020-05-06",
+      "resultsFirstSubmitDate": "2022-05-20",
+      "resultsFirstSubmitQcDate": "2022-08-18",
+      "resultsFirstPostDateStruct": "2022-09-13",
+      "lastUpdateSubmitDate": "2022-08-18",
+      "lastUpdatePostDateStruct": "2022-09-13"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 27
+  },
+  {
+    "nct_id": "NCT04382404",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE1"
+    ],
+    "intervention_types": [
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2024-12",
+      "startDateStruct": "2020-10-22",
+      "primaryCompletionDateStruct": "2023-10-16",
+      "completionDateStruct": "2023-10-16",
+      "studyFirstSubmitDate": "2020-02-16",
+      "studyFirstSubmitQcDate": "2020-05-06",
+      "studyFirstPostDateStruct": "2020-05-11",
+      "resultsFirstSubmitDate": "2024-10-15",
+      "resultsFirstSubmitQcDate": "2024-12-04",
+      "resultsFirstPostDateStruct": "2025-01-01",
+      "lastUpdateSubmitDate": "2024-12-04",
+      "lastUpdatePostDateStruct": "2025-01-01"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 11
+  },
+  {
+    "nct_id": "NCT04384523",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE1"
+    ],
+    "intervention_types": [
+      "DRUG",
+      "OTHER"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2021-05",
+      "startDateStruct": "2019-11-04",
+      "primaryCompletionDateStruct": "2020-03-17",
+      "completionDateStruct": "2020-07-13",
+      "studyFirstSubmitDate": "2020-04-13",
+      "studyFirstSubmitQcDate": "2020-05-08",
+      "studyFirstPostDateStruct": "2020-05-12",
+      "resultsFirstSubmitDate": "2021-04-13",
+      "resultsFirstSubmitQcDate": "2021-05-06",
+      "resultsFirstPostDateStruct": "2021-06-01",
+      "lastUpdateSubmitDate": "2021-05-06",
+      "lastUpdatePostDateStruct": "2021-06-01"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 41
+  },
+  {
+    "nct_id": "NCT04386616",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE2"
+    ],
+    "intervention_types": [
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2022-01",
+      "startDateStruct": "2020-06-02",
+      "primaryCompletionDateStruct": "2021-01-08",
+      "completionDateStruct": "2021-02-12",
+      "studyFirstSubmitDate": "2020-05-11",
+      "studyFirstSubmitQcDate": "2020-05-12",
+      "studyFirstPostDateStruct": "2020-05-13",
+      "resultsFirstSubmitDate": "2021-12-16",
+      "resultsFirstSubmitQcDate": "2022-01-05",
+      "resultsFirstPostDateStruct": "2022-01-10",
+      "lastUpdateSubmitDate": "2022-01-05",
+      "lastUpdatePostDateStruct": "2022-01-10"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 396
+  },
+  {
+    "nct_id": "NCT04386876",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE1"
+    ],
+    "intervention_types": [
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2020-11",
+      "startDateStruct": "2020-04-30",
+      "primaryCompletionDateStruct": "2020-05-22",
+      "completionDateStruct": "2020-06-11",
+      "studyFirstSubmitDate": "2020-05-05",
+      "studyFirstSubmitQcDate": "2020-05-12",
+      "studyFirstPostDateStruct": "2020-05-13",
+      "lastUpdateSubmitDate": "2020-11-23",
+      "lastUpdatePostDateStruct": "2020-12-31"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 30
+  },
+  {
+    "nct_id": "NCT04389671",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE2"
+    ],
+    "intervention_types": [
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2023-06",
+      "startDateStruct": "2021-01-05",
+      "primaryCompletionDateStruct": "2022-02-20",
+      "completionDateStruct": "2022-02-20",
+      "studyFirstSubmitDate": "2020-05-13",
+      "studyFirstSubmitQcDate": "2020-05-13",
+      "studyFirstPostDateStruct": "2020-05-15",
+      "resultsFirstSubmitDate": "2023-02-01",
+      "resultsFirstSubmitQcDate": "2023-06-22",
+      "resultsFirstPostDateStruct": "2023-06-23",
+      "lastUpdateSubmitDate": "2023-06-22",
+      "lastUpdatePostDateStruct": "2023-06-23"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 20
+  },
+  {
+    "nct_id": "NCT04396990",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE4"
+    ],
+    "intervention_types": [
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2024-07",
+      "startDateStruct": "2020-06-08",
+      "primaryCompletionDateStruct": "2020-09-28",
+      "completionDateStruct": "2020-09-28",
+      "studyFirstSubmitDate": "2020-05-15",
+      "studyFirstSubmitQcDate": "2020-05-15",
+      "studyFirstPostDateStruct": "2020-05-21",
+      "resultsFirstSubmitDate": "2023-06-29",
+      "resultsFirstSubmitQcDate": "2023-07-26",
+      "resultsFirstPostDateStruct": "2023-08-01",
+      "lastUpdateSubmitDate": "2024-07-09",
+      "lastUpdatePostDateStruct": "2024-07-30"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 20
+  },
+  {
+    "nct_id": "NCT04439006",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE1"
+    ],
+    "intervention_types": [
+      "OTHER",
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2023-12",
+      "startDateStruct": "2020-10-23",
+      "primaryCompletionDateStruct": "2022-09-20",
+      "completionDateStruct": "2022-09-20",
+      "studyFirstSubmitDate": "2020-06-17",
+      "studyFirstSubmitQcDate": "2020-06-18",
+      "studyFirstPostDateStruct": "2020-06-19",
+      "lastUpdateSubmitDate": "2023-12-19",
+      "lastUpdatePostDateStruct": "2023-12-26"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 10
+  },
+  {
+    "nct_id": "NCT04444752",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE2"
+    ],
+    "intervention_types": [
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2023-07",
+      "startDateStruct": "2020-07-17",
+      "primaryCompletionDateStruct": "2021-07-28",
+      "completionDateStruct": "2021-09-22",
+      "studyFirstSubmitDate": "2020-06-15",
+      "studyFirstSubmitQcDate": "2020-06-20",
+      "studyFirstPostDateStruct": "2020-06-24",
+      "resultsFirstSubmitDate": "2022-11-09",
+      "resultsFirstSubmitQcDate": "2023-07-31",
+      "resultsFirstPostDateStruct": "2023-08-01",
+      "lastUpdateSubmitDate": "2023-07-31",
+      "lastUpdatePostDateStruct": "2023-08-01"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 226
+  },
+  {
+    "nct_id": "NCT04452318",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE3"
+    ],
+    "intervention_types": [
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2023-04",
+      "startDateStruct": "2020-07-13",
+      "primaryCompletionDateStruct": "2021-10-04",
+      "completionDateStruct": "2021-10-04",
+      "studyFirstSubmitDate": "2020-06-26",
+      "studyFirstSubmitQcDate": "2020-06-26",
+      "studyFirstPostDateStruct": "2020-06-30",
+      "resultsFirstSubmitDate": "2022-09-29",
+      "resultsFirstSubmitQcDate": "2023-04-20",
+      "resultsFirstPostDateStruct": "2023-05-15",
+      "lastUpdateSubmitDate": "2023-04-20",
+      "lastUpdatePostDateStruct": "2023-05-15"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 3303
+  },
+  {
+    "nct_id": "NCT04457310",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE2"
+    ],
+    "intervention_types": [
+      "DRUG",
+      "OTHER"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2025-09",
+      "startDateStruct": "2021-03-02",
+      "primaryCompletionDateStruct": "2024-03-22",
+      "completionDateStruct": "2024-03-22",
+      "studyFirstSubmitDate": "2020-06-29",
+      "studyFirstSubmitQcDate": "2020-06-29",
+      "studyFirstPostDateStruct": "2020-07-07",
+      "resultsFirstSubmitDate": "2025-08-28",
+      "resultsFirstSubmitQcDate": "2025-09-27",
+      "resultsFirstPostDateStruct": "2025-10-15",
+      "dispFirstSubmitDate": "2025-02-18",
+      "dispFirstPostDateStruct": "2025-10-15",
+      "lastUpdateSubmitDate": "2025-09-27",
+      "lastUpdatePostDateStruct": "2025-10-15"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 112
+  },
+  {
+    "nct_id": "NCT04470427",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE3"
+    ],
+    "intervention_types": [
+      "BIOLOGICAL"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2024-03",
+      "startDateStruct": "2020-07-27",
+      "primaryCompletionDateStruct": "2022-12-29",
+      "completionDateStruct": "2022-12-29",
+      "studyFirstSubmitDate": "2020-07-11",
+      "studyFirstSubmitQcDate": "2020-07-11",
+      "studyFirstPostDateStruct": "2020-07-14",
+      "resultsFirstSubmitDate": "2023-12-21",
+      "resultsFirstSubmitQcDate": "2024-03-19",
+      "resultsFirstPostDateStruct": "2024-03-21",
+      "lastUpdateSubmitDate": "2024-03-19",
+      "lastUpdatePostDateStruct": "2024-03-21"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 30415
+  },
+  {
+    "nct_id": "NCT04477759",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE1"
+    ],
+    "intervention_types": [
+      "RADIATION",
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2025-06",
+      "startDateStruct": "2021-01-26",
+      "primaryCompletionDateStruct": "2024-04-08",
+      "completionDateStruct": "2025-04-14",
+      "studyFirstSubmitDate": "2020-07-15",
+      "studyFirstSubmitQcDate": "2020-07-15",
+      "studyFirstPostDateStruct": "2020-07-20",
+      "resultsFirstSubmitDate": "2025-04-08",
+      "resultsFirstSubmitQcDate": "2025-06-25",
+      "resultsFirstPostDateStruct": "2025-07-15",
+      "lastUpdateSubmitDate": "2025-06-25",
+      "lastUpdatePostDateStruct": "2025-07-15"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 18
+  },
+  {
+    "nct_id": "NCT04521114",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE2"
+    ],
+    "intervention_types": [
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2023-01",
+      "startDateStruct": "2020-12-01",
+      "primaryCompletionDateStruct": "2021-12-29",
+      "completionDateStruct": "2021-12-29",
+      "studyFirstSubmitDate": "2019-11-18",
+      "studyFirstSubmitQcDate": "2020-08-18",
+      "studyFirstPostDateStruct": "2020-08-20",
+      "resultsFirstSubmitDate": "2022-12-09",
+      "resultsFirstSubmitQcDate": "2023-01-31",
+      "resultsFirstPostDateStruct": "2023-03-01",
+      "lastUpdateSubmitDate": "2023-01-31",
+      "lastUpdatePostDateStruct": "2023-03-01"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 87
+  },
+  {
+    "nct_id": "NCT04535453",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE2"
+    ],
+    "intervention_types": [
+      "BIOLOGICAL",
+      "OTHER"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2023-06",
+      "startDateStruct": "2020-08-28",
+      "primaryCompletionDateStruct": "2022-03-09",
+      "completionDateStruct": "2022-03-09",
+      "studyFirstSubmitDate": "2020-08-27",
+      "studyFirstSubmitQcDate": "2020-08-27",
+      "studyFirstPostDateStruct": "2020-09-02",
+      "resultsFirstSubmitDate": "2023-03-09",
+      "resultsFirstSubmitQcDate": "2023-06-16",
+      "resultsFirstPostDateStruct": "2023-06-22",
+      "lastUpdateSubmitDate": "2023-06-16",
+      "lastUpdatePostDateStruct": "2023-06-22"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 635
+  },
+  {
+    "nct_id": "NCT04535947",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE2"
+    ],
+    "intervention_types": [
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2021-05",
+      "startDateStruct": "2020-08-14",
+      "primaryCompletionDateStruct": "2021-02-10",
+      "completionDateStruct": "2021-02-10",
+      "studyFirstSubmitDate": "2020-08-27",
+      "studyFirstSubmitQcDate": "2020-08-27",
+      "studyFirstPostDateStruct": "2020-09-02",
+      "resultsFirstSubmitDate": "2022-05-16",
+      "resultsFirstSubmitQcDate": "2022-08-11",
+      "resultsFirstPostDateStruct": "2022-09-01",
+      "lastUpdateSubmitDate": "2022-08-11",
+      "lastUpdatePostDateStruct": "2022-09-01"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 153
+  },
+  {
+    "nct_id": "NCT04639869",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE1"
+    ],
+    "intervention_types": [
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2020-11",
+      "startDateStruct": "2019-06-26",
+      "primaryCompletionDateStruct": "2019-07-26",
+      "completionDateStruct": "2019-08-27",
+      "studyFirstSubmitDate": "2020-09-29",
+      "studyFirstSubmitQcDate": "2020-11-20",
+      "studyFirstPostDateStruct": "2020-11-23",
+      "lastUpdateSubmitDate": "2023-09-27",
+      "lastUpdatePostDateStruct": "2023-09-28"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 44
+  },
+  {
+    "nct_id": "NCT04646109",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE3"
+    ],
+    "intervention_types": [
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2021-01",
+      "startDateStruct": "2020-05-11",
+      "primaryCompletionDateStruct": "2020-09-02",
+      "completionDateStruct": "2020-09-02",
+      "studyFirstSubmitDate": "2020-11-15",
+      "studyFirstSubmitQcDate": "2020-11-25",
+      "studyFirstPostDateStruct": "2020-11-27",
+      "resultsFirstSubmitDate": "2020-12-03",
+      "resultsFirstSubmitQcDate": "2021-01-25",
+      "resultsFirstPostDateStruct": "2021-01-27",
+      "lastUpdateSubmitDate": "2021-01-25",
+      "lastUpdatePostDateStruct": "2021-01-27"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 66
+  },
+  {
+    "nct_id": "NCT04649151",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE2",
+      "PHASE3"
+    ],
+    "intervention_types": [
+      "BIOLOGICAL"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2025-08",
+      "startDateStruct": "2020-12-09",
+      "primaryCompletionDateStruct": "2024-06-14",
+      "completionDateStruct": "2024-06-14",
+      "studyFirstSubmitDate": "2020-11-30",
+      "studyFirstSubmitQcDate": "2020-11-30",
+      "studyFirstPostDateStruct": "2020-12-02",
+      "resultsFirstSubmitDate": "2025-06-09",
+      "resultsFirstSubmitQcDate": "2025-08-25",
+      "resultsFirstPostDateStruct": "2025-09-15",
+      "lastUpdateSubmitDate": "2025-08-25",
+      "lastUpdatePostDateStruct": "2025-09-15"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 4328
+  },
+  {
+    "nct_id": "NCT04661579",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE2"
+    ],
+    "intervention_types": [
+      "BIOLOGICAL",
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2024-01",
+      "startDateStruct": "2020-11-06",
+      "primaryCompletionDateStruct": "2022-06-22",
+      "completionDateStruct": "2022-08-17",
+      "studyFirstSubmitDate": "2020-10-26",
+      "studyFirstSubmitQcDate": "2020-12-03",
+      "studyFirstPostDateStruct": "2020-12-10",
+      "resultsFirstSubmitDate": "2023-06-30",
+      "resultsFirstSubmitQcDate": "2024-01-19",
+      "resultsFirstPostDateStruct": "2024-07-19",
+      "lastUpdateSubmitDate": "2024-01-19",
+      "lastUpdatePostDateStruct": "2024-07-19"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 620
+  },
+  {
+    "nct_id": "NCT04668274",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE1"
+    ],
+    "intervention_types": [
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2022-06",
+      "startDateStruct": "2021-01-21",
+      "primaryCompletionDateStruct": "2021-02-28",
+      "completionDateStruct": "2021-05-31",
+      "studyFirstSubmitDate": "2020-12-02",
+      "studyFirstSubmitQcDate": "2020-12-09",
+      "studyFirstPostDateStruct": "2020-12-16",
+      "resultsFirstSubmitDate": "2022-06-01",
+      "resultsFirstSubmitQcDate": "2022-07-13",
+      "resultsFirstPostDateStruct": "2022-08-12",
+      "lastUpdateSubmitDate": "2022-07-13",
+      "lastUpdatePostDateStruct": "2022-08-12"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 24
+  },
+  {
+    "nct_id": "NCT04678440",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "EARLY_PHASE1"
+    ],
+    "intervention_types": [
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2025-06",
+      "startDateStruct": "2021-03-31",
+      "primaryCompletionDateStruct": "2023-02-07",
+      "completionDateStruct": "2023-02-07",
+      "studyFirstSubmitDate": "2020-12-16",
+      "studyFirstSubmitQcDate": "2020-12-16",
+      "studyFirstPostDateStruct": "2020-12-22",
+      "resultsFirstSubmitDate": "2025-01-22",
+      "resultsFirstSubmitQcDate": "2025-06-29",
+      "resultsFirstPostDateStruct": "2025-07-02",
+      "lastUpdateSubmitDate": "2025-06-29",
+      "lastUpdatePostDateStruct": "2025-07-02"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 5
+  },
+  {
+    "nct_id": "NCT04682405",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE2"
+    ],
+    "intervention_types": [
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2023-12",
+      "startDateStruct": "2021-05-05",
+      "primaryCompletionDateStruct": "2022-11-11",
+      "completionDateStruct": "2022-11-11",
+      "studyFirstSubmitDate": "2020-12-18",
+      "studyFirstSubmitQcDate": "2020-12-18",
+      "studyFirstPostDateStruct": "2020-12-23",
+      "resultsFirstSubmitDate": "2023-10-31",
+      "resultsFirstSubmitQcDate": "2023-12-13",
+      "resultsFirstPostDateStruct": "2023-12-15",
+      "lastUpdateSubmitDate": "2023-12-13",
+      "lastUpdatePostDateStruct": "2023-12-15"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 51
+  },
+  {
+    "nct_id": "NCT04683926",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE1"
+    ],
+    "intervention_types": [
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2023-03",
+      "startDateStruct": "2021-01-08",
+      "primaryCompletionDateStruct": "2021-01-18",
+      "completionDateStruct": "2021-01-18",
+      "studyFirstSubmitDate": "2020-12-21",
+      "studyFirstSubmitQcDate": "2020-12-23",
+      "studyFirstPostDateStruct": "2020-12-24",
+      "resultsFirstSubmitDate": "2022-10-18",
+      "resultsFirstSubmitQcDate": "2023-03-11",
+      "resultsFirstPostDateStruct": "2023-04-04",
+      "lastUpdateSubmitDate": "2023-03-11",
+      "lastUpdatePostDateStruct": "2023-04-04"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 24
+  },
+  {
+    "nct_id": "NCT04688320",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE3"
+    ],
+    "intervention_types": [
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2025-03",
+      "startDateStruct": "2020-12-15",
+      "primaryCompletionDateStruct": "2023-07-27",
+      "completionDateStruct": "2023-07-27",
+      "studyFirstSubmitDate": "2020-12-18",
+      "studyFirstSubmitQcDate": "2020-12-23",
+      "studyFirstPostDateStruct": "2020-12-29",
+      "resultsFirstSubmitDate": "2024-10-25",
+      "resultsFirstSubmitQcDate": "2025-03-17",
+      "resultsFirstPostDateStruct": "2025-04-02",
+      "lastUpdateSubmitDate": "2025-03-17",
+      "lastUpdatePostDateStruct": "2025-04-02"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 310
+  },
+  {
+    "nct_id": "NCT04706091",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE4"
+    ],
+    "intervention_types": [
+      "DRUG",
+      "OTHER"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2023-12",
+      "startDateStruct": "2021-08-12",
+      "primaryCompletionDateStruct": "2023-10-20",
+      "completionDateStruct": "2023-10-20",
+      "studyFirstSubmitDate": "2021-01-09",
+      "studyFirstSubmitQcDate": "2021-01-09",
+      "studyFirstPostDateStruct": "2021-01-12",
+      "resultsFirstSubmitDate": "2023-11-30",
+      "resultsFirstSubmitQcDate": "2023-12-20",
+      "resultsFirstPostDateStruct": "2024-01-16",
+      "lastUpdateSubmitDate": "2023-12-20",
+      "lastUpdatePostDateStruct": "2024-01-16"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 46
+  },
+  {
+    "nct_id": "NCT04714359",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE3"
+    ],
+    "intervention_types": [
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2025-05",
+      "startDateStruct": "2021-03-08",
+      "primaryCompletionDateStruct": "2023-11-01",
+      "completionDateStruct": "2023-11-06",
+      "studyFirstSubmitDate": "2021-01-14",
+      "studyFirstSubmitQcDate": "2021-01-14",
+      "studyFirstPostDateStruct": "2021-01-19",
+      "resultsFirstSubmitDate": "2024-10-22",
+      "resultsFirstSubmitQcDate": "2024-11-21",
+      "resultsFirstPostDateStruct": "2024-11-29",
+      "lastUpdateSubmitDate": "2025-05-23",
+      "lastUpdatePostDateStruct": "2025-06-06"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 87
+  },
+  {
+    "nct_id": "NCT04870606",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE3"
+    ],
+    "intervention_types": [
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2023-12",
+      "startDateStruct": "2021-03-05",
+      "primaryCompletionDateStruct": "2022-01-24",
+      "completionDateStruct": "2022-04-06",
+      "studyFirstSubmitDate": "2021-04-27",
+      "studyFirstSubmitQcDate": "2021-04-29",
+      "studyFirstPostDateStruct": "2021-05-03",
+      "resultsFirstSubmitDate": "2023-08-14",
+      "resultsFirstSubmitQcDate": "2023-12-11",
+      "resultsFirstPostDateStruct": "2024-01-02",
+      "lastUpdateSubmitDate": "2023-12-11",
+      "lastUpdatePostDateStruct": "2024-01-02"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 733
+  },
+  {
+    "nct_id": "NCT04871815",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE2",
+      "PHASE3"
+    ],
+    "intervention_types": [
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2022-03",
+      "startDateStruct": "2021-04-27",
+      "primaryCompletionDateStruct": "2022-03-07",
+      "completionDateStruct": "2022-03-07",
+      "studyFirstSubmitDate": "2021-04-27",
+      "studyFirstSubmitQcDate": "2021-04-30",
+      "studyFirstPostDateStruct": "2021-05-04",
+      "resultsFirstSubmitDate": "2021-09-27",
+      "resultsFirstSubmitQcDate": "2021-10-05",
+      "resultsFirstPostDateStruct": "2021-10-07",
+      "lastUpdateSubmitDate": "2022-03-07",
+      "lastUpdatePostDateStruct": "2022-03-09"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 22
+  },
+  {
+    "nct_id": "NCT04884763",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE2"
+    ],
+    "intervention_types": [
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2025-07",
+      "startDateStruct": "2021-11-15",
+      "primaryCompletionDateStruct": "2024-01-04",
+      "completionDateStruct": "2024-01-04",
+      "studyFirstSubmitDate": "2021-05-04",
+      "studyFirstSubmitQcDate": "2021-05-07",
+      "studyFirstPostDateStruct": "2021-05-13",
+      "resultsFirstSubmitDate": "2025-02-17",
+      "resultsFirstSubmitQcDate": "2025-07-31",
+      "resultsFirstPostDateStruct": "2025-08-19",
+      "lastUpdateSubmitDate": "2025-07-31",
+      "lastUpdatePostDateStruct": "2025-08-19"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 30
+  },
+  {
+    "nct_id": "NCT04896593",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "NA"
+    ],
+    "intervention_types": [
+      "BEHAVIORAL"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2023-03",
+      "startDateStruct": "2021-07-12",
+      "primaryCompletionDateStruct": "2022-05-25",
+      "completionDateStruct": "2022-05-25",
+      "studyFirstSubmitDate": "2021-05-14",
+      "studyFirstSubmitQcDate": "2021-05-20",
+      "studyFirstPostDateStruct": "2021-05-21",
+      "resultsFirstSubmitDate": "2023-01-20",
+      "resultsFirstSubmitQcDate": "2023-03-29",
+      "resultsFirstPostDateStruct": "2023-03-30",
+      "lastUpdateSubmitDate": "2023-03-29",
+      "lastUpdatePostDateStruct": "2023-03-30"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 22
+  },
+  {
+    "nct_id": "NCT04908280",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE2"
+    ],
+    "intervention_types": [
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2025-05",
+      "startDateStruct": "2022-05-04",
+      "primaryCompletionDateStruct": "2024-03-04",
+      "completionDateStruct": "2024-03-04",
+      "studyFirstSubmitDate": "2021-05-26",
+      "studyFirstSubmitQcDate": "2021-05-26",
+      "studyFirstPostDateStruct": "2021-06-01",
+      "resultsFirstSubmitDate": "2024-11-25",
+      "resultsFirstSubmitQcDate": "2025-05-02",
+      "resultsFirstPostDateStruct": "2025-05-20",
+      "lastUpdateSubmitDate": "2025-05-02",
+      "lastUpdatePostDateStruct": "2025-05-20"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 10
+  },
+  {
+    "nct_id": "NCT04917861",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE2"
+    ],
+    "intervention_types": [
+      "BIOLOGICAL"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2025-08",
+      "startDateStruct": "2021-06-07",
+      "primaryCompletionDateStruct": "2024-07-26",
+      "completionDateStruct": "2024-07-26",
+      "studyFirstSubmitDate": "2021-06-02",
+      "studyFirstSubmitQcDate": "2021-06-02",
+      "studyFirstPostDateStruct": "2021-06-08",
+      "resultsFirstSubmitDate": "2025-07-25",
+      "resultsFirstSubmitQcDate": "2025-09-05",
+      "resultsFirstPostDateStruct": "2025-09-25",
+      "lastUpdateSubmitDate": "2025-09-05",
+      "lastUpdatePostDateStruct": "2025-09-25"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 808
+  },
+  {
+    "nct_id": "NCT04970342",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE1"
+    ],
+    "intervention_types": [
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2022-08",
+      "startDateStruct": "2021-07-16",
+      "primaryCompletionDateStruct": "2021-08-21",
+      "completionDateStruct": "2021-08-21",
+      "studyFirstSubmitDate": "2021-06-24",
+      "studyFirstSubmitQcDate": "2021-07-09",
+      "studyFirstPostDateStruct": "2021-07-21",
+      "resultsFirstSubmitDate": "2021-10-28",
+      "resultsFirstSubmitQcDate": "2022-08-29",
+      "resultsFirstPostDateStruct": "2023-07-25",
+      "lastUpdateSubmitDate": "2022-08-29",
+      "lastUpdatePostDateStruct": "2023-07-25"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 13
+  },
+  {
+    "nct_id": "NCT04983901",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE2"
+    ],
+    "intervention_types": [
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2024-07",
+      "startDateStruct": "2021-09-14",
+      "primaryCompletionDateStruct": "2023-10-06",
+      "completionDateStruct": "2023-10-06",
+      "studyFirstSubmitDate": "2021-07-21",
+      "studyFirstSubmitQcDate": "2021-07-21",
+      "studyFirstPostDateStruct": "2021-07-30",
+      "resultsFirstSubmitDate": "2023-12-20",
+      "resultsFirstSubmitQcDate": "2024-02-14",
+      "resultsFirstPostDateStruct": "2024-03-12",
+      "lastUpdateSubmitDate": "2024-10-23",
+      "lastUpdatePostDateStruct": "2024-11-04"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 100
+  },
+  {
+    "nct_id": "NCT05033743",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE2",
+      "PHASE3"
+    ],
+    "intervention_types": [
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2024-02",
+      "startDateStruct": "2021-07-09",
+      "primaryCompletionDateStruct": "2022-10-07",
+      "completionDateStruct": "2022-10-07",
+      "studyFirstSubmitDate": "2021-08-09",
+      "studyFirstSubmitQcDate": "2021-08-30",
+      "studyFirstPostDateStruct": "2021-09-05",
+      "resultsFirstSubmitDate": "2023-10-23",
+      "resultsFirstSubmitQcDate": "2024-02-02",
+      "resultsFirstPostDateStruct": "2024-02-05",
+      "lastUpdateSubmitDate": "2024-02-02",
+      "lastUpdatePostDateStruct": "2024-02-05"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 24
+  },
+  {
+    "nct_id": "NCT05038904",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE2"
+    ],
+    "intervention_types": [
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2023-09",
+      "startDateStruct": "2021-12-16",
+      "primaryCompletionDateStruct": "2022-12-08",
+      "completionDateStruct": "2022-12-31",
+      "studyFirstSubmitDate": "2021-08-26",
+      "studyFirstSubmitQcDate": "2021-09-02",
+      "studyFirstPostDateStruct": "2021-09-09",
+      "resultsFirstSubmitDate": "2023-08-29",
+      "resultsFirstSubmitQcDate": "2023-09-27",
+      "resultsFirstPostDateStruct": "2023-09-28",
+      "lastUpdateSubmitDate": "2023-09-27",
+      "lastUpdatePostDateStruct": "2023-09-28"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 10
+  },
+  {
+    "nct_id": "NCT05038982",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE2"
+    ],
+    "intervention_types": [
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2023-06",
+      "startDateStruct": "2021-09-09",
+      "primaryCompletionDateStruct": "2022-07-11",
+      "completionDateStruct": "2022-07-11",
+      "studyFirstSubmitDate": "2021-08-23",
+      "studyFirstSubmitQcDate": "2021-09-02",
+      "studyFirstPostDateStruct": "2021-09-09",
+      "resultsFirstSubmitDate": "2023-05-08",
+      "resultsFirstSubmitQcDate": "2023-06-12",
+      "resultsFirstPostDateStruct": "2023-07-03",
+      "lastUpdateSubmitDate": "2023-06-12",
+      "lastUpdatePostDateStruct": "2023-07-03"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 20
+  },
+  {
+    "nct_id": "NCT05043883",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "NA"
+    ],
+    "intervention_types": [
+      "DEVICE"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2024-03",
+      "startDateStruct": "2021-09-15",
+      "primaryCompletionDateStruct": "2022-06-22",
+      "completionDateStruct": "2022-06-22",
+      "studyFirstSubmitDate": "2021-08-03",
+      "studyFirstSubmitQcDate": "2021-09-09",
+      "studyFirstPostDateStruct": "2021-09-14",
+      "resultsFirstSubmitDate": "2023-03-30",
+      "resultsFirstSubmitQcDate": "2024-03-04",
+      "resultsFirstPostDateStruct": "2024-08-09",
+      "lastUpdateSubmitDate": "2024-03-04",
+      "lastUpdatePostDateStruct": "2024-08-09"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 101
+  },
+  {
+    "nct_id": "NCT05065983",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE2"
+    ],
+    "intervention_types": [
+      "BIOLOGICAL"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2023-06",
+      "startDateStruct": "2021-10-11",
+      "primaryCompletionDateStruct": "2022-05-05",
+      "completionDateStruct": "2022-05-05",
+      "studyFirstSubmitDate": "2021-09-23",
+      "studyFirstSubmitQcDate": "2021-09-23",
+      "studyFirstPostDateStruct": "2021-10-04",
+      "resultsFirstSubmitDate": "2023-01-30",
+      "resultsFirstSubmitQcDate": "2023-01-30",
+      "resultsFirstPostDateStruct": "2023-02-28",
+      "lastUpdateSubmitDate": "2023-06-29",
+      "lastUpdatePostDateStruct": "2023-07-03"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 25
+  },
+  {
+    "nct_id": "NCT05091307",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE3"
+    ],
+    "intervention_types": [
+      "BIOLOGICAL",
+      "OTHER"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2025-05",
+      "startDateStruct": "2021-11-02",
+      "primaryCompletionDateStruct": "2022-06-17",
+      "completionDateStruct": "2022-11-15",
+      "studyFirstSubmitDate": "2021-10-01",
+      "studyFirstSubmitQcDate": "2021-10-22",
+      "studyFirstPostDateStruct": "2021-10-25",
+      "resultsFirstSubmitDate": "2023-06-16",
+      "resultsFirstSubmitQcDate": "2023-07-21",
+      "resultsFirstPostDateStruct": "2023-08-08",
+      "lastUpdateSubmitDate": "2025-05-22",
+      "lastUpdatePostDateStruct": "2025-05-25"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 861
+  },
+  {
+    "nct_id": "NCT05096117",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE2"
+    ],
+    "intervention_types": [
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2024-11",
+      "startDateStruct": "2021-12-13",
+      "primaryCompletionDateStruct": "2023-03-22",
+      "completionDateStruct": "2023-03-22",
+      "studyFirstSubmitDate": "2021-10-19",
+      "studyFirstSubmitQcDate": "2021-10-19",
+      "studyFirstPostDateStruct": "2021-10-27",
+      "resultsFirstSubmitDate": "2024-07-01",
+      "resultsFirstSubmitQcDate": "2024-11-13",
+      "resultsFirstPostDateStruct": "2024-12-03",
+      "lastUpdateSubmitDate": "2024-11-13",
+      "lastUpdatePostDateStruct": "2024-12-03"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 60
+  },
+  {
+    "nct_id": "NCT05101122",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE1",
+      "PHASE2"
+    ],
+    "intervention_types": [
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2022-10",
+      "startDateStruct": "2021-10-19",
+      "primaryCompletionDateStruct": "2022-04-18",
+      "completionDateStruct": "2022-04-18",
+      "studyFirstSubmitDate": "2021-10-07",
+      "studyFirstSubmitQcDate": "2021-10-19",
+      "studyFirstPostDateStruct": "2021-11-01",
+      "resultsFirstSubmitDate": "2023-03-16",
+      "resultsFirstSubmitQcDate": "2023-03-16",
+      "resultsFirstPostDateStruct": "2023-04-07",
+      "lastUpdateSubmitDate": "2023-03-16",
+      "lastUpdatePostDateStruct": "2023-04-07"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 15
+  },
+  {
+    "nct_id": "NCT05108805",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE4"
+    ],
+    "intervention_types": [
+      "PROCEDURE",
+      "BIOLOGICAL",
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2025-03",
+      "startDateStruct": "2021-12-02",
+      "primaryCompletionDateStruct": "2023-12-08",
+      "completionDateStruct": "2023-12-08",
+      "studyFirstSubmitDate": "2021-10-29",
+      "studyFirstSubmitQcDate": "2021-10-29",
+      "studyFirstPostDateStruct": "2021-11-05",
+      "resultsFirstSubmitDate": "2024-12-11",
+      "resultsFirstSubmitQcDate": "2025-03-25",
+      "resultsFirstPostDateStruct": "2025-03-27",
+      "lastUpdateSubmitDate": "2025-03-25",
+      "lastUpdatePostDateStruct": "2025-03-27"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 25
+  },
+  {
+    "nct_id": "NCT05142306",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE1"
+    ],
+    "intervention_types": [
+      "BIOLOGICAL"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2025-05",
+      "startDateStruct": "2021-12-07",
+      "primaryCompletionDateStruct": "2022-03-28",
+      "completionDateStruct": "2022-05-31",
+      "studyFirstSubmitDate": "2021-11-30",
+      "studyFirstSubmitQcDate": "2021-11-30",
+      "studyFirstPostDateStruct": "2021-12-02",
+      "resultsFirstSubmitDate": "2023-02-15",
+      "resultsFirstSubmitQcDate": "2023-12-12",
+      "resultsFirstPostDateStruct": "2024-05-20",
+      "lastUpdateSubmitDate": "2025-05-28",
+      "lastUpdatePostDateStruct": "2025-06-08"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 23
+  },
+  {
+    "nct_id": "NCT05172544",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE1"
+    ],
+    "intervention_types": [
+      "BIOLOGICAL",
+      "OTHER"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2025-09",
+      "startDateStruct": "2022-01-13",
+      "primaryCompletionDateStruct": "2023-04-24",
+      "completionDateStruct": "2023-04-24",
+      "studyFirstSubmitDate": "2021-12-07",
+      "studyFirstSubmitQcDate": "2021-12-28",
+      "studyFirstPostDateStruct": "2021-12-29",
+      "resultsFirstSubmitDate": "2024-03-20",
+      "resultsFirstSubmitQcDate": "2024-04-17",
+      "resultsFirstPostDateStruct": "2024-05-16",
+      "lastUpdateSubmitDate": "2025-09-08",
+      "lastUpdatePostDateStruct": "2025-09-18"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 26
+  },
+  {
+    "nct_id": "NCT05205941",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE1"
+    ],
+    "intervention_types": [
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2024-10",
+      "startDateStruct": "2022-03-30",
+      "primaryCompletionDateStruct": "2022-09-02",
+      "completionDateStruct": "2022-09-02",
+      "studyFirstSubmitDate": "2021-08-31",
+      "studyFirstSubmitQcDate": "2022-01-12",
+      "studyFirstPostDateStruct": "2022-01-25",
+      "resultsFirstSubmitDate": "2023-12-01",
+      "resultsFirstSubmitQcDate": "2024-10-14",
+      "resultsFirstPostDateStruct": "2024-12-02",
+      "lastUpdateSubmitDate": "2024-10-14",
+      "lastUpdatePostDateStruct": "2024-12-02"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 9
+  },
+  {
+    "nct_id": "NCT05247866",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE4"
+    ],
+    "intervention_types": [
+      "DIETARY_SUPPLEMENT",
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2025-10",
+      "startDateStruct": "2022-06-16",
+      "primaryCompletionDateStruct": "2025-01-21",
+      "completionDateStruct": "2025-01-21",
+      "studyFirstSubmitDate": "2021-12-21",
+      "studyFirstSubmitQcDate": "2022-02-09",
+      "studyFirstPostDateStruct": "2022-02-21",
+      "resultsFirstSubmitDate": "2025-08-28",
+      "resultsFirstSubmitQcDate": "2025-10-27",
+      "resultsFirstPostDateStruct": "2025-11-10",
+      "lastUpdateSubmitDate": "2025-10-27",
+      "lastUpdatePostDateStruct": "2025-11-10"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 21
+  },
+  {
+    "nct_id": "NCT05276804",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE3"
+    ],
+    "intervention_types": [
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2024-02",
+      "startDateStruct": "2022-04-13",
+      "primaryCompletionDateStruct": "2024-09-03",
+      "completionDateStruct": "2024-09-03",
+      "studyFirstSubmitDate": "2022-03-01",
+      "studyFirstSubmitQcDate": "2022-03-09",
+      "studyFirstPostDateStruct": "2022-03-11",
+      "resultsFirstSubmitDate": "2025-05-14",
+      "resultsFirstSubmitQcDate": "2025-06-18",
+      "resultsFirstPostDateStruct": "2025-07-09",
+      "lastUpdateSubmitDate": "2025-06-18",
+      "lastUpdatePostDateStruct": "2025-07-09"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 171
+  },
+  {
+    "nct_id": "NCT05293717",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE1",
+      "PHASE2"
+    ],
+    "intervention_types": [
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2025-02",
+      "startDateStruct": "2022-07-11",
+      "primaryCompletionDateStruct": "2023-06-21",
+      "completionDateStruct": "2024-12-31",
+      "studyFirstSubmitDate": "2022-03-07",
+      "studyFirstSubmitQcDate": "2022-03-22",
+      "studyFirstPostDateStruct": "2022-03-24",
+      "resultsFirstSubmitDate": "2024-03-19",
+      "resultsFirstSubmitQcDate": "2024-10-11",
+      "resultsFirstPostDateStruct": "2024-10-15",
+      "lastUpdateSubmitDate": "2025-02-06",
+      "lastUpdatePostDateStruct": "2025-02-25"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 16
+  },
+  {
+    "nct_id": "NCT05332340",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE1"
+    ],
+    "intervention_types": [
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2025-02",
+      "startDateStruct": "2022-11-16",
+      "primaryCompletionDateStruct": "2022-11-30",
+      "completionDateStruct": "2022-11-30",
+      "studyFirstSubmitDate": "2022-02-22",
+      "studyFirstSubmitQcDate": "2022-04-11",
+      "studyFirstPostDateStruct": "2022-04-18",
+      "resultsFirstSubmitDate": "2023-05-17",
+      "resultsFirstSubmitQcDate": "2025-02-14",
+      "resultsFirstPostDateStruct": "2025-03-07",
+      "lastUpdateSubmitDate": "2025-02-14",
+      "lastUpdatePostDateStruct": "2025-03-07"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 12
+  },
+  {
+    "nct_id": "NCT05408663",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE1"
+    ],
+    "intervention_types": [
+      "DRUG",
+      "OTHER"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2025-01",
+      "startDateStruct": "2022-07-21",
+      "primaryCompletionDateStruct": "2023-06-13",
+      "completionDateStruct": "2023-06-13",
+      "studyFirstSubmitDate": "2022-05-31",
+      "studyFirstSubmitQcDate": "2022-06-03",
+      "studyFirstPostDateStruct": "2022-06-07",
+      "resultsFirstSubmitDate": "2024-11-27",
+      "resultsFirstSubmitQcDate": "2025-01-11",
+      "resultsFirstPostDateStruct": "2025-02-04",
+      "lastUpdateSubmitDate": "2025-01-11",
+      "lastUpdatePostDateStruct": "2025-02-04"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 24
+  },
+  {
+    "nct_id": "NCT05420012",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE4"
+    ],
+    "intervention_types": [
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2025-09",
+      "startDateStruct": "2023-05-01",
+      "primaryCompletionDateStruct": "2024-10-24",
+      "completionDateStruct": "2024-10-24",
+      "studyFirstSubmitDate": "2022-06-11",
+      "studyFirstSubmitQcDate": "2022-06-11",
+      "studyFirstPostDateStruct": "2022-06-15",
+      "resultsFirstSubmitDate": "2025-08-05",
+      "resultsFirstSubmitQcDate": "2025-09-22",
+      "resultsFirstPostDateStruct": "2025-10-08",
+      "lastUpdateSubmitDate": "2025-09-22",
+      "lastUpdatePostDateStruct": "2025-10-08"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 26
+  },
+  {
+    "nct_id": "NCT05506956",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE1"
+    ],
+    "intervention_types": [
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2025-08",
+      "startDateStruct": "2022-10-20",
+      "primaryCompletionDateStruct": "2024-06-18",
+      "completionDateStruct": "2024-06-18",
+      "studyFirstSubmitDate": "2022-08-16",
+      "studyFirstSubmitQcDate": "2022-08-16",
+      "studyFirstPostDateStruct": "2022-08-18",
+      "resultsFirstSubmitDate": "2025-06-25",
+      "resultsFirstSubmitQcDate": "2025-08-22",
+      "resultsFirstPostDateStruct": "2025-09-12",
+      "lastUpdateSubmitDate": "2025-08-22",
+      "lastUpdatePostDateStruct": "2025-09-12"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 3
+  },
+  {
+    "nct_id": "NCT05515562",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE4"
+    ],
+    "intervention_types": [
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2024-02",
+      "startDateStruct": "2023-03-20",
+      "primaryCompletionDateStruct": "2023-07-11",
+      "completionDateStruct": "2023-07-11",
+      "studyFirstSubmitDate": "2022-08-23",
+      "studyFirstSubmitQcDate": "2022-08-23",
+      "studyFirstPostDateStruct": "2022-08-25",
+      "resultsFirstSubmitDate": "2025-02-28",
+      "resultsFirstSubmitQcDate": "2025-02-28",
+      "resultsFirstPostDateStruct": "2025-03-17",
+      "lastUpdateSubmitDate": "2025-02-28",
+      "lastUpdatePostDateStruct": "2025-03-17"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 8
+  },
+  {
+    "nct_id": "NCT05522153",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE1"
+    ],
+    "intervention_types": [
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2024-04",
+      "startDateStruct": "2021-05-01",
+      "primaryCompletionDateStruct": "2023-06-08",
+      "completionDateStruct": "2023-06-08",
+      "studyFirstSubmitDate": "2022-04-25",
+      "studyFirstSubmitQcDate": "2022-08-26",
+      "studyFirstPostDateStruct": "2022-08-30",
+      "resultsFirstSubmitDate": "2023-10-24",
+      "resultsFirstSubmitQcDate": "2024-04-22",
+      "resultsFirstPostDateStruct": "2024-09-19",
+      "lastUpdateSubmitDate": "2024-04-22",
+      "lastUpdatePostDateStruct": "2024-09-19"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 61
+  },
+  {
+    "nct_id": "NCT05549726",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE4"
+    ],
+    "intervention_types": [
+      "DRUG",
+      "OTHER"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2025-01",
+      "startDateStruct": "2023-01-02",
+      "primaryCompletionDateStruct": "2023-12-18",
+      "completionDateStruct": "2025-01-30",
+      "studyFirstSubmitDate": "2022-09-16",
+      "studyFirstSubmitQcDate": "2022-09-16",
+      "studyFirstPostDateStruct": "2022-09-22",
+      "resultsFirstSubmitDate": "2024-12-18",
+      "resultsFirstSubmitQcDate": "2025-01-22",
+      "resultsFirstPostDateStruct": "2025-01-24",
+      "lastUpdateSubmitDate": "2025-01-30",
+      "lastUpdatePostDateStruct": "2025-02-20"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 984
+  },
+  {
+    "nct_id": "NCT05552027",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE2"
+    ],
+    "intervention_types": [
+      "DEVICE"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2024-04",
+      "startDateStruct": "2022-06-15",
+      "primaryCompletionDateStruct": "2022-11-17",
+      "completionDateStruct": "2022-11-17",
+      "studyFirstSubmitDate": "2022-08-05",
+      "studyFirstSubmitQcDate": "2022-09-22",
+      "studyFirstPostDateStruct": "2022-09-23",
+      "resultsFirstSubmitDate": "2023-09-18",
+      "resultsFirstSubmitQcDate": "2024-04-23",
+      "resultsFirstPostDateStruct": "2024-09-19",
+      "lastUpdateSubmitDate": "2024-04-23",
+      "lastUpdatePostDateStruct": "2024-09-19"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 92
+  },
+  {
+    "nct_id": "NCT05573672",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE2"
+    ],
+    "intervention_types": [
+      "COMBINATION_PRODUCT"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2025-03",
+      "startDateStruct": "2022-08-12",
+      "primaryCompletionDateStruct": "2023-11-30",
+      "completionDateStruct": "2023-11-30",
+      "studyFirstSubmitDate": "2022-10-04",
+      "studyFirstSubmitQcDate": "2022-10-06",
+      "studyFirstPostDateStruct": "2022-10-10",
+      "resultsFirstSubmitDate": "2024-11-26",
+      "resultsFirstSubmitQcDate": "2025-03-18",
+      "resultsFirstPostDateStruct": "2025-04-04",
+      "lastUpdateSubmitDate": "2025-03-18",
+      "lastUpdatePostDateStruct": "2025-04-04"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 50
+  },
+  {
+    "nct_id": "NCT05592223",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE1"
+    ],
+    "intervention_types": [
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2025-03",
+      "startDateStruct": "2022-12-06",
+      "primaryCompletionDateStruct": "2023-08-23",
+      "completionDateStruct": "2023-12-01",
+      "studyFirstSubmitDate": "2022-10-13",
+      "studyFirstSubmitQcDate": "2022-10-19",
+      "studyFirstPostDateStruct": "2022-10-24",
+      "resultsFirstSubmitDate": "2025-03-04",
+      "resultsFirstSubmitQcDate": "2025-03-04",
+      "resultsFirstPostDateStruct": "2025-03-25",
+      "lastUpdateSubmitDate": "2025-03-04",
+      "lastUpdatePostDateStruct": "2025-03-25"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 20
+  },
+  {
+    "nct_id": "NCT05604794",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE4"
+    ],
+    "intervention_types": [
+      "COMBINATION_PRODUCT"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2024-02",
+      "startDateStruct": "2020-03-13",
+      "primaryCompletionDateStruct": "2022-06-16",
+      "completionDateStruct": "2022-06-16",
+      "studyFirstSubmitDate": "2022-10-12",
+      "studyFirstSubmitQcDate": "2022-10-30",
+      "studyFirstPostDateStruct": "2022-11-03",
+      "resultsFirstSubmitDate": "2023-04-14",
+      "resultsFirstSubmitQcDate": "2023-04-19",
+      "resultsFirstPostDateStruct": "2023-05-12",
+      "lastUpdateSubmitDate": "2024-02-22",
+      "lastUpdatePostDateStruct": "2024-03-20"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 1806
+  },
+  {
+    "nct_id": "NCT05673876",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE1"
+    ],
+    "intervention_types": [
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2025-05",
+      "startDateStruct": "2023-04-06",
+      "primaryCompletionDateStruct": "2024-01-15",
+      "completionDateStruct": "2024-01-15",
+      "studyFirstSubmitDate": "2022-12-21",
+      "studyFirstSubmitQcDate": "2022-12-21",
+      "studyFirstPostDateStruct": "2023-01-06",
+      "resultsFirstSubmitDate": "2025-04-07",
+      "resultsFirstSubmitQcDate": "2025-04-07",
+      "resultsFirstPostDateStruct": "2025-04-24",
+      "lastUpdateSubmitDate": "2025-05-16",
+      "lastUpdatePostDateStruct": "2025-05-28"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 7
+  },
+  {
+    "nct_id": "NCT05780268",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE3"
+    ],
+    "intervention_types": [
+      "BIOLOGICAL"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2023-12",
+      "startDateStruct": "2020-08-05",
+      "primaryCompletionDateStruct": "2021-02-01",
+      "completionDateStruct": "2021-02-01",
+      "studyFirstSubmitDate": "2023-03-20",
+      "studyFirstSubmitQcDate": "2023-03-20",
+      "studyFirstPostDateStruct": "2023-03-22",
+      "resultsFirstSubmitDate": "2023-07-21",
+      "resultsFirstSubmitQcDate": "2023-09-12",
+      "resultsFirstPostDateStruct": "2023-10-10",
+      "lastUpdateSubmitDate": "2023-12-22",
+      "lastUpdatePostDateStruct": "2023-12-27"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 314
+  },
+  {
+    "nct_id": "NCT05780281",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE3"
+    ],
+    "intervention_types": [
+      "BIOLOGICAL"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2023-12",
+      "startDateStruct": "2020-12-16",
+      "primaryCompletionDateStruct": "2021-06-09",
+      "completionDateStruct": "2022-10-04",
+      "studyFirstSubmitDate": "2023-03-20",
+      "studyFirstSubmitQcDate": "2023-03-20",
+      "studyFirstPostDateStruct": "2023-03-22",
+      "resultsFirstSubmitDate": "2023-10-26",
+      "resultsFirstSubmitQcDate": "2023-10-26",
+      "resultsFirstPostDateStruct": "2023-11-18",
+      "lastUpdateSubmitDate": "2023-12-22",
+      "lastUpdatePostDateStruct": "2023-12-27"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 367
+  },
+  {
+    "nct_id": "NCT05780424",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE3"
+    ],
+    "intervention_types": [
+      "BIOLOGICAL"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2024-02",
+      "startDateStruct": "2020-12-16",
+      "primaryCompletionDateStruct": "2021-06-08",
+      "completionDateStruct": "2022-10-10",
+      "studyFirstSubmitDate": "2023-03-20",
+      "studyFirstSubmitQcDate": "2023-03-20",
+      "studyFirstPostDateStruct": "2023-03-22",
+      "resultsFirstSubmitDate": "2024-01-08",
+      "resultsFirstSubmitQcDate": "2024-02-02",
+      "resultsFirstPostDateStruct": "2024-02-05",
+      "lastUpdateSubmitDate": "2024-02-02",
+      "lastUpdatePostDateStruct": "2024-02-05"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 353
+  },
+  {
+    "nct_id": "NCT05780437",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE3"
+    ],
+    "intervention_types": [
+      "BIOLOGICAL"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2025-01",
+      "startDateStruct": "2021-02-10",
+      "primaryCompletionDateStruct": "2022-01-28",
+      "completionDateStruct": "2023-06-09",
+      "studyFirstSubmitDate": "2023-03-20",
+      "studyFirstSubmitQcDate": "2023-03-20",
+      "studyFirstPostDateStruct": "2023-03-22",
+      "resultsFirstSubmitDate": "2024-01-31",
+      "resultsFirstSubmitQcDate": "2024-07-08",
+      "resultsFirstPostDateStruct": "2024-07-30",
+      "lastUpdateSubmitDate": "2025-01-10",
+      "lastUpdatePostDateStruct": "2025-02-04"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 1455
+  },
+  {
+    "nct_id": "NCT05780463",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE3"
+    ],
+    "intervention_types": [
+      "DRUG",
+      "BIOLOGICAL"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2024-02",
+      "startDateStruct": "2021-06-11",
+      "primaryCompletionDateStruct": "2022-02-23",
+      "completionDateStruct": "2023-06-08",
+      "studyFirstSubmitDate": "2023-03-20",
+      "studyFirstSubmitQcDate": "2023-03-20",
+      "studyFirstPostDateStruct": "2023-03-22",
+      "resultsFirstSubmitDate": "2024-01-09",
+      "resultsFirstSubmitQcDate": "2024-02-02",
+      "resultsFirstPostDateStruct": "2024-02-05",
+      "lastUpdateSubmitDate": "2024-02-02",
+      "lastUpdatePostDateStruct": "2024-02-05"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 485
+  },
+  {
+    "nct_id": "NCT05787860",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE2"
+    ],
+    "intervention_types": [
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2025-05",
+      "startDateStruct": "2022-11-15",
+      "primaryCompletionDateStruct": "2024-01-26",
+      "completionDateStruct": "2024-01-26",
+      "studyFirstSubmitDate": "2023-03-15",
+      "studyFirstSubmitQcDate": "2023-03-15",
+      "studyFirstPostDateStruct": "2023-03-28",
+      "resultsFirstSubmitDate": "2025-04-11",
+      "resultsFirstSubmitQcDate": "2025-05-05",
+      "resultsFirstPostDateStruct": "2025-05-06",
+      "lastUpdateSubmitDate": "2025-05-05",
+      "lastUpdatePostDateStruct": "2025-05-06"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 45
+  },
+  {
+    "nct_id": "NCT05789875",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "NA"
+    ],
+    "intervention_types": [
+      "OTHER"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2024-08",
+      "startDateStruct": "2023-01-31",
+      "primaryCompletionDateStruct": "2023-08-24",
+      "completionDateStruct": "2023-09-08",
+      "studyFirstSubmitDate": "2023-03-16",
+      "studyFirstSubmitQcDate": "2023-03-16",
+      "studyFirstPostDateStruct": "2023-03-29",
+      "resultsFirstSubmitDate": "2024-05-28",
+      "resultsFirstSubmitQcDate": "2024-08-01",
+      "resultsFirstPostDateStruct": "2024-08-26",
+      "lastUpdateSubmitDate": "2024-08-01",
+      "lastUpdatePostDateStruct": "2024-08-26"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 28
+  },
+  {
+    "nct_id": "NCT05797155",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "NA"
+    ],
+    "intervention_types": [
+      "BEHAVIORAL"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2025-11",
+      "startDateStruct": "2023-12-01",
+      "primaryCompletionDateStruct": "2025-03-15",
+      "completionDateStruct": "2025-03-15",
+      "studyFirstSubmitDate": "2023-03-09",
+      "studyFirstSubmitQcDate": "2023-03-21",
+      "studyFirstPostDateStruct": "2023-04-04",
+      "resultsFirstSubmitDate": "2025-09-16",
+      "resultsFirstSubmitQcDate": "2025-11-11",
+      "resultsFirstPostDateStruct": "2025-11-24",
+      "lastUpdateSubmitDate": "2025-11-11",
+      "lastUpdatePostDateStruct": "2025-11-24"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 437
+  },
+  {
+    "nct_id": "NCT05906368",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "NA"
+    ],
+    "intervention_types": [
+      "DIAGNOSTIC_TEST"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2025-08",
+      "startDateStruct": "2024-04-18",
+      "primaryCompletionDateStruct": "2024-08-29",
+      "completionDateStruct": "2024-08-29",
+      "studyFirstSubmitDate": "2023-05-08",
+      "studyFirstSubmitQcDate": "2023-06-06",
+      "studyFirstPostDateStruct": "2023-06-15",
+      "resultsFirstSubmitDate": "2025-08-28",
+      "resultsFirstSubmitQcDate": "2025-10-10",
+      "resultsFirstPostDateStruct": "2025-11-04",
+      "lastUpdateSubmitDate": "2025-10-10",
+      "lastUpdatePostDateStruct": "2025-11-04"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 34
+  },
+  {
+    "nct_id": "NCT05908344",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "NA"
+    ],
+    "intervention_types": [
+      "DEVICE"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2024-05",
+      "startDateStruct": "2023-07-21",
+      "primaryCompletionDateStruct": "2024-05-10",
+      "completionDateStruct": "2024-05-10",
+      "studyFirstSubmitDate": "2023-06-01",
+      "studyFirstSubmitQcDate": "2023-06-09",
+      "studyFirstPostDateStruct": "2023-06-18",
+      "resultsFirstSubmitDate": "2024-10-22",
+      "resultsFirstSubmitQcDate": "2024-12-12",
+      "resultsFirstPostDateStruct": "2024-12-16",
+      "lastUpdateSubmitDate": "2024-12-12",
+      "lastUpdatePostDateStruct": "2024-12-16"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 10
+  },
+  {
+    "nct_id": "NCT05908526",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE2"
+    ],
+    "intervention_types": [
+      "BEHAVIORAL",
+      "DEVICE",
+      "DRUG",
+      "OTHER"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2025-09",
+      "startDateStruct": "2023-10-09",
+      "primaryCompletionDateStruct": "2024-08-08",
+      "completionDateStruct": "2024-08-08",
+      "studyFirstSubmitDate": "2023-05-11",
+      "studyFirstSubmitQcDate": "2023-06-09",
+      "studyFirstPostDateStruct": "2023-06-18",
+      "resultsFirstSubmitDate": "2025-08-25",
+      "resultsFirstSubmitQcDate": "2025-10-02",
+      "resultsFirstPostDateStruct": "2025-10-30",
+      "lastUpdateSubmitDate": "2025-10-02",
+      "lastUpdatePostDateStruct": "2025-10-30"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 40
+  },
+  {
+    "nct_id": "NCT06023082",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "NA"
+    ],
+    "intervention_types": [
+      "DIETARY_SUPPLEMENT"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2024-11",
+      "startDateStruct": "2023-07-26",
+      "primaryCompletionDateStruct": "2023-11-06",
+      "completionDateStruct": "2023-11-26",
+      "studyFirstSubmitDate": "2023-08-28",
+      "studyFirstSubmitQcDate": "2023-08-28",
+      "studyFirstPostDateStruct": "2023-09-05",
+      "resultsFirstSubmitDate": "2024-02-22",
+      "resultsFirstSubmitQcDate": "2024-11-26",
+      "resultsFirstPostDateStruct": "2025-01-13",
+      "lastUpdateSubmitDate": "2024-11-26",
+      "lastUpdatePostDateStruct": "2025-01-13"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 120
+  },
+  {
+    "nct_id": "NCT06027619",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE2"
+    ],
+    "intervention_types": [
+      "DRUG",
+      "DEVICE"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2025-08",
+      "startDateStruct": "2023-10-02",
+      "primaryCompletionDateStruct": "2024-07-08",
+      "completionDateStruct": "2024-07-08",
+      "studyFirstSubmitDate": "2023-08-31",
+      "studyFirstSubmitQcDate": "2023-08-31",
+      "studyFirstPostDateStruct": "2023-09-07",
+      "resultsFirstSubmitDate": "2025-06-30",
+      "resultsFirstSubmitQcDate": "2025-10-08",
+      "resultsFirstPostDateStruct": "2025-10-23",
+      "lastUpdateSubmitDate": "2025-10-08",
+      "lastUpdatePostDateStruct": "2025-10-23"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 30
+  },
+  {
+    "nct_id": "NCT06072170",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE1"
+    ],
+    "intervention_types": [
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2025-09",
+      "startDateStruct": "2023-08-16",
+      "primaryCompletionDateStruct": "2024-01-23",
+      "completionDateStruct": "2024-01-23",
+      "studyFirstSubmitDate": "2023-09-19",
+      "studyFirstSubmitQcDate": "2023-10-02",
+      "studyFirstPostDateStruct": "2023-10-10",
+      "resultsFirstSubmitDate": "2025-08-14",
+      "resultsFirstSubmitQcDate": "2025-09-09",
+      "resultsFirstPostDateStruct": "2025-09-29",
+      "lastUpdateSubmitDate": "2025-09-09",
+      "lastUpdatePostDateStruct": "2025-09-29"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 40
+  },
+  {
+    "nct_id": "NCT06083506",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "NA"
+    ],
+    "intervention_types": [
+      "DEVICE"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2025-07",
+      "startDateStruct": "2019-01-03",
+      "primaryCompletionDateStruct": "2023-05-15",
+      "completionDateStruct": "2023-05-15",
+      "studyFirstSubmitDate": "2023-10-03",
+      "studyFirstSubmitQcDate": "2023-10-03",
+      "studyFirstPostDateStruct": "2023-10-16",
+      "resultsFirstSubmitDate": "2024-11-13",
+      "resultsFirstSubmitQcDate": "2025-07-17",
+      "resultsFirstPostDateStruct": "2025-07-20",
+      "lastUpdateSubmitDate": "2025-07-17",
+      "lastUpdatePostDateStruct": "2025-07-20"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 17
+  },
+  {
+    "nct_id": "NCT06098729",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "NA"
+    ],
+    "intervention_types": [
+      "BEHAVIORAL"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2025-08",
+      "startDateStruct": "2023-11-02",
+      "primaryCompletionDateStruct": "2024-10-11",
+      "completionDateStruct": "2024-10-25",
+      "studyFirstSubmitDate": "2023-10-19",
+      "studyFirstSubmitQcDate": "2023-10-19",
+      "studyFirstPostDateStruct": "2023-10-24",
+      "resultsFirstSubmitDate": "2025-08-06",
+      "resultsFirstSubmitQcDate": "2025-08-28",
+      "resultsFirstPostDateStruct": "2025-09-17",
+      "lastUpdateSubmitDate": "2025-08-28",
+      "lastUpdatePostDateStruct": "2025-09-17"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 24
+  },
+  {
+    "nct_id": "NCT06128954",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE1"
+    ],
+    "intervention_types": [
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2025-08",
+      "startDateStruct": "2024-01-16",
+      "primaryCompletionDateStruct": "2024-02-08",
+      "completionDateStruct": "2024-02-16",
+      "studyFirstSubmitDate": "2023-11-02",
+      "studyFirstSubmitQcDate": "2023-11-07",
+      "studyFirstPostDateStruct": "2023-11-13",
+      "resultsFirstSubmitDate": "2025-05-12",
+      "resultsFirstSubmitQcDate": "2025-08-13",
+      "resultsFirstPostDateStruct": "2025-08-15",
+      "lastUpdateSubmitDate": "2025-08-13",
+      "lastUpdatePostDateStruct": "2025-08-15"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 26
+  },
+  {
+    "nct_id": "NCT06142578",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "NA"
+    ],
+    "intervention_types": [
+      "DEVICE"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2025-04",
+      "startDateStruct": "2022-11-14",
+      "primaryCompletionDateStruct": "2023-01-12",
+      "completionDateStruct": "2024-01-31",
+      "studyFirstSubmitDate": "2023-11-02",
+      "studyFirstSubmitQcDate": "2023-11-16",
+      "studyFirstPostDateStruct": "2023-11-21",
+      "resultsFirstSubmitDate": "2025-02-18",
+      "resultsFirstSubmitQcDate": "2025-04-07",
+      "resultsFirstPostDateStruct": "2025-04-25",
+      "lastUpdateSubmitDate": "2025-04-07",
+      "lastUpdatePostDateStruct": "2025-04-25"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 68
+  },
+  {
+    "nct_id": "NCT06142643",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "NA"
+    ],
+    "intervention_types": [
+      "DEVICE"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2025-08",
+      "startDateStruct": "2023-12-08",
+      "primaryCompletionDateStruct": "2024-08-20",
+      "completionDateStruct": "2024-08-20",
+      "studyFirstSubmitDate": "2023-11-02",
+      "studyFirstSubmitQcDate": "2023-11-16",
+      "studyFirstPostDateStruct": "2023-11-21",
+      "resultsFirstSubmitDate": "2025-02-18",
+      "resultsFirstSubmitQcDate": "2025-08-26",
+      "resultsFirstPostDateStruct": "2025-08-27",
+      "lastUpdateSubmitDate": "2025-08-26",
+      "lastUpdatePostDateStruct": "2025-08-27"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 86
+  },
+  {
+    "nct_id": "NCT06191393",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "NA"
+    ],
+    "intervention_types": [
+      "DIAGNOSTIC_TEST"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2025-04",
+      "startDateStruct": "2023-11-20",
+      "primaryCompletionDateStruct": "2024-03-03",
+      "completionDateStruct": "2025-03-11",
+      "studyFirstSubmitDate": "2023-08-25",
+      "studyFirstSubmitQcDate": "2024-01-02",
+      "studyFirstPostDateStruct": "2024-01-05",
+      "resultsFirstSubmitDate": "2025-04-08",
+      "resultsFirstSubmitQcDate": "2025-04-25",
+      "resultsFirstPostDateStruct": "2025-05-13",
+      "lastUpdateSubmitDate": "2025-04-25",
+      "lastUpdatePostDateStruct": "2025-05-13"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 614
+  },
+  {
+    "nct_id": "NCT06281171",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "NA"
+    ],
+    "intervention_types": [
+      "OTHER"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2025-05",
+      "startDateStruct": "2024-03-01",
+      "primaryCompletionDateStruct": "2024-08-31",
+      "completionDateStruct": "2024-08-31",
+      "studyFirstSubmitDate": "2024-02-20",
+      "studyFirstSubmitQcDate": "2024-02-20",
+      "studyFirstPostDateStruct": "2024-02-28",
+      "resultsFirstSubmitDate": "2025-02-26",
+      "resultsFirstSubmitQcDate": "2025-05-02",
+      "resultsFirstPostDateStruct": "2025-05-21",
+      "lastUpdateSubmitDate": "2025-05-02",
+      "lastUpdatePostDateStruct": "2025-05-21"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 115
+  },
+  {
+    "nct_id": "NCT06316973",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE1"
+    ],
+    "intervention_types": [
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2025-10",
+      "startDateStruct": "2024-02-07",
+      "primaryCompletionDateStruct": "2024-05-30",
+      "completionDateStruct": "2024-06-06",
+      "studyFirstSubmitDate": "2024-03-05",
+      "studyFirstSubmitQcDate": "2024-03-12",
+      "studyFirstPostDateStruct": "2024-03-19",
+      "resultsFirstSubmitDate": "2025-09-17",
+      "resultsFirstSubmitQcDate": "2025-10-28",
+      "resultsFirstPostDateStruct": "2025-11-10",
+      "lastUpdateSubmitDate": "2025-10-28",
+      "lastUpdatePostDateStruct": "2025-11-10"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 32
+  },
+  {
+    "nct_id": "NCT06359080",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "NA"
+    ],
+    "intervention_types": [
+      "DEVICE"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2024-04",
+      "startDateStruct": "2022-05-08",
+      "primaryCompletionDateStruct": "2022-12-11",
+      "completionDateStruct": "2022-12-11",
+      "studyFirstSubmitDate": "2024-04-02",
+      "studyFirstSubmitQcDate": "2024-04-08",
+      "studyFirstPostDateStruct": "2024-04-11",
+      "resultsFirstSubmitDate": "2024-04-11",
+      "resultsFirstSubmitQcDate": "2024-06-04",
+      "resultsFirstPostDateStruct": "2024-06-06",
+      "lastUpdateSubmitDate": "2024-06-04",
+      "lastUpdatePostDateStruct": "2024-06-06"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 25
+  },
+  {
+    "nct_id": "NCT06366087",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE1"
+    ],
+    "intervention_types": [
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2025-04",
+      "startDateStruct": "2024-04-15",
+      "primaryCompletionDateStruct": "2024-05-15",
+      "completionDateStruct": "2024-05-22",
+      "studyFirstSubmitDate": "2024-04-11",
+      "studyFirstSubmitQcDate": "2024-04-11",
+      "studyFirstPostDateStruct": "2024-04-15",
+      "resultsFirstSubmitDate": "2024-11-14",
+      "resultsFirstSubmitQcDate": "2025-04-02",
+      "resultsFirstPostDateStruct": "2025-04-04",
+      "lastUpdateSubmitDate": "2025-04-02",
+      "lastUpdatePostDateStruct": "2025-04-04"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 46
+  },
+  {
+    "nct_id": "NCT06377358",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "NA"
+    ],
+    "intervention_types": [
+      "DEVICE"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2025-07",
+      "startDateStruct": "2022-05-09",
+      "primaryCompletionDateStruct": "2022-07-25",
+      "completionDateStruct": "2023-06-22",
+      "studyFirstSubmitDate": "2024-02-27",
+      "studyFirstSubmitQcDate": "2024-04-17",
+      "studyFirstPostDateStruct": "2024-04-22",
+      "resultsFirstSubmitDate": "2025-03-10",
+      "resultsFirstSubmitQcDate": "2025-07-16",
+      "resultsFirstPostDateStruct": "2025-07-17",
+      "lastUpdateSubmitDate": "2025-07-16",
+      "lastUpdatePostDateStruct": "2025-07-17"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 20
+  },
+  {
+    "nct_id": "NCT06393088",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "NA"
+    ],
+    "intervention_types": [
+      "DEVICE"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2024-10",
+      "startDateStruct": "2024-07-22",
+      "primaryCompletionDateStruct": "2024-08-30",
+      "completionDateStruct": "2024-08-30",
+      "studyFirstSubmitDate": "2024-04-26",
+      "studyFirstSubmitQcDate": "2024-04-26",
+      "studyFirstPostDateStruct": "2024-05-01",
+      "resultsFirstSubmitDate": "2025-02-10",
+      "resultsFirstSubmitQcDate": "2025-03-10",
+      "resultsFirstPostDateStruct": "2025-03-18",
+      "lastUpdateSubmitDate": "2025-03-10",
+      "lastUpdatePostDateStruct": "2025-03-18"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 31
+  },
+  {
+    "nct_id": "NCT06400979",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "NA"
+    ],
+    "intervention_types": [
+      "DEVICE"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2025-03",
+      "startDateStruct": "2020-12-01",
+      "primaryCompletionDateStruct": "2022-05-01",
+      "completionDateStruct": "2022-05-01",
+      "studyFirstSubmitDate": "2024-01-06",
+      "studyFirstSubmitQcDate": "2024-05-01",
+      "studyFirstPostDateStruct": "2024-05-06",
+      "resultsFirstSubmitDate": "2024-09-24",
+      "resultsFirstSubmitQcDate": "2025-03-31",
+      "resultsFirstPostDateStruct": "2025-04-18",
+      "lastUpdateSubmitDate": "2025-03-31",
+      "lastUpdatePostDateStruct": "2025-04-18"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 94
+  },
+  {
+    "nct_id": "NCT06633965",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "NA"
+    ],
+    "intervention_types": [
+      "DEVICE"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2025-07",
+      "startDateStruct": "2024-11-20",
+      "primaryCompletionDateStruct": "2024-12-16",
+      "completionDateStruct": "2024-12-18",
+      "studyFirstSubmitDate": "2024-10-04",
+      "studyFirstSubmitQcDate": "2024-10-07",
+      "studyFirstPostDateStruct": "2024-10-09",
+      "resultsFirstSubmitDate": "2025-07-28",
+      "resultsFirstSubmitQcDate": "2025-07-28",
+      "resultsFirstPostDateStruct": "2025-08-14",
+      "lastUpdateSubmitDate": "2025-07-28",
+      "lastUpdatePostDateStruct": "2025-08-14"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 8
+  },
+  {
+    "nct_id": "NCT06665919",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "NA"
+    ],
+    "intervention_types": [
+      "OTHER"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2025-09",
+      "startDateStruct": "2023-06-15",
+      "primaryCompletionDateStruct": "2025-05-15",
+      "completionDateStruct": "2025-07-05",
+      "studyFirstSubmitDate": "2024-09-29",
+      "studyFirstSubmitQcDate": "2024-10-28",
+      "studyFirstPostDateStruct": "2024-10-30",
+      "resultsFirstSubmitDate": "2025-07-05",
+      "resultsFirstSubmitQcDate": "2025-09-06",
+      "resultsFirstPostDateStruct": "2025-09-26",
+      "lastUpdateSubmitDate": "2025-09-06",
+      "lastUpdatePostDateStruct": "2025-09-26"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 283
+  },
+  {
+    "nct_id": "NCT06704178",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "NA"
+    ],
+    "intervention_types": [
+      "DIETARY_SUPPLEMENT"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2025-07",
+      "startDateStruct": "2024-06-12",
+      "primaryCompletionDateStruct": "2025-02-16",
+      "completionDateStruct": "2025-02-16",
+      "studyFirstSubmitDate": "2024-08-07",
+      "studyFirstSubmitQcDate": "2024-11-22",
+      "studyFirstPostDateStruct": "2024-11-26",
+      "resultsFirstSubmitDate": "2025-05-23",
+      "resultsFirstSubmitQcDate": "2025-07-07",
+      "resultsFirstPostDateStruct": "2025-07-24",
+      "lastUpdateSubmitDate": "2025-07-07",
+      "lastUpdatePostDateStruct": "2025-07-24"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 60
+  },
+  {
+    "nct_id": "NCT06729593",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE3"
+    ],
+    "intervention_types": [
+      "BIOLOGICAL",
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2025-09",
+      "startDateStruct": "2021-04-20",
+      "primaryCompletionDateStruct": "2022-08-22",
+      "completionDateStruct": "2022-11-20",
+      "studyFirstSubmitDate": "2024-12-10",
+      "studyFirstSubmitQcDate": "2024-12-10",
+      "studyFirstPostDateStruct": "2024-12-11",
+      "resultsFirstSubmitDate": "2025-05-29",
+      "resultsFirstSubmitQcDate": "2025-09-23",
+      "resultsFirstPostDateStruct": "2025-10-09",
+      "lastUpdateSubmitDate": "2025-09-23",
+      "lastUpdatePostDateStruct": "2025-10-09"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 87
+  },
+  {
+    "nct_id": "NCT06729606",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "PHASE3"
+    ],
+    "intervention_types": [
+      "BIOLOGICAL",
+      "DRUG"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2025-09",
+      "startDateStruct": "2021-04-20",
+      "primaryCompletionDateStruct": "2022-08-22",
+      "completionDateStruct": "2022-11-20",
+      "studyFirstSubmitDate": "2024-12-10",
+      "studyFirstSubmitQcDate": "2024-12-10",
+      "studyFirstPostDateStruct": "2024-12-11",
+      "resultsFirstSubmitDate": "2025-05-29",
+      "resultsFirstSubmitQcDate": "2025-09-23",
+      "resultsFirstPostDateStruct": "2025-10-09",
+      "lastUpdateSubmitDate": "2025-09-23",
+      "lastUpdatePostDateStruct": "2025-10-09"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 471
+  },
+  {
+    "nct_id": "NCT06988800",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "NA"
+    ],
+    "intervention_types": [
+      "DEVICE"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2025-09",
+      "startDateStruct": "2024-01-21",
+      "primaryCompletionDateStruct": "2024-05-09",
+      "completionDateStruct": "2024-05-09",
+      "studyFirstSubmitDate": "2025-05-16",
+      "studyFirstSubmitQcDate": "2025-05-16",
+      "studyFirstPostDateStruct": "2025-05-25",
+      "resultsFirstSubmitDate": "2025-05-27",
+      "resultsFirstSubmitQcDate": "2025-09-23",
+      "resultsFirstPostDateStruct": "2025-10-14",
+      "lastUpdateSubmitDate": "2025-09-23",
+      "lastUpdatePostDateStruct": "2025-10-14"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 213
+  },
+  {
+    "nct_id": "NCT07025837",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "NA"
+    ],
+    "intervention_types": [
+      "DEVICE"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2025-09",
+      "startDateStruct": "2024-10-14",
+      "primaryCompletionDateStruct": "2025-02-05",
+      "completionDateStruct": "2025-02-05",
+      "studyFirstSubmitDate": "2025-06-10",
+      "studyFirstSubmitQcDate": "2025-06-10",
+      "studyFirstPostDateStruct": "2025-06-18",
+      "resultsFirstSubmitDate": "2025-07-04",
+      "resultsFirstSubmitQcDate": "2025-09-22",
+      "resultsFirstPostDateStruct": "2025-10-14",
+      "lastUpdateSubmitDate": "2025-09-22",
+      "lastUpdatePostDateStruct": "2025-10-14"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 38
+  },
+  {
+    "nct_id": "NCT07072962",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "NA"
+    ],
+    "intervention_types": [
+      "DEVICE"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2025-07",
+      "startDateStruct": "2021-03-21",
+      "primaryCompletionDateStruct": "2022-01-31",
+      "completionDateStruct": "2022-01-31",
+      "studyFirstSubmitDate": "2025-06-25",
+      "studyFirstSubmitQcDate": "2025-07-09",
+      "studyFirstPostDateStruct": "2025-07-18",
+      "resultsFirstSubmitDate": "2025-07-22",
+      "resultsFirstSubmitQcDate": "2025-07-22",
+      "resultsFirstPostDateStruct": "2025-08-03",
+      "lastUpdateSubmitDate": "2025-07-22",
+      "lastUpdatePostDateStruct": "2025-08-03"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 15
+  },
+  {
+    "nct_id": "NCT07145541",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "NA"
+    ],
+    "intervention_types": [
+      "DEVICE"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2025-11",
+      "startDateStruct": "2024-01-31",
+      "primaryCompletionDateStruct": "2024-10-10",
+      "completionDateStruct": "2024-10-10",
+      "studyFirstSubmitDate": "2025-07-28",
+      "studyFirstSubmitQcDate": "2025-08-21",
+      "studyFirstPostDateStruct": "2025-08-28",
+      "resultsFirstSubmitDate": "2025-10-02",
+      "resultsFirstSubmitQcDate": "2025-11-05",
+      "resultsFirstPostDateStruct": "2025-11-19",
+      "lastUpdateSubmitDate": "2025-11-05",
+      "lastUpdatePostDateStruct": "2025-11-19"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 72
+  },
+  {
+    "nct_id": "NCT07182617",
+    "overall_status": "COMPLETED",
+    "phases": [
+      "NA"
+    ],
+    "intervention_types": [
+      "BEHAVIORAL"
+    ],
+    "dates": {
+      "statusVerifiedDate": "2025-09",
+      "startDateStruct": "2024-02-05",
+      "primaryCompletionDateStruct": "2025-04-01",
+      "completionDateStruct": "2025-04-01",
+      "studyFirstSubmitDate": "2025-08-26",
+      "studyFirstSubmitQcDate": "2025-09-16",
+      "studyFirstPostDateStruct": "2025-09-19",
+      "lastUpdateSubmitDate": "2025-09-16",
+      "lastUpdatePostDateStruct": "2025-09-19"
+    },
+    "termination_reason": null,
+    "planned_enrollment": null,
+    "actual_enrollment": 200
+  }
+]
